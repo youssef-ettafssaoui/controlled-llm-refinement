@@ -1,0 +1,35 @@
+Model checking and theorem proving are two prominent methods in formal verification, each with its own strengths, weaknesses, and applicability to different types of systems.
+
+### Scalability Constraints
+
+**Model Checking:**
+- **Scalability:** Model checking is generally more scalable for finite-state systems or those that can be reduced to a finite state space. However, as the size of the system increases, the state explosion problem can make it infeasible to exhaustively explore all states.
+- **Constraint:** The scalability issue arises because model checkers must explore every possible state transition, which grows exponentially with the number of variables and their domains.
+
+**Theorem Proving:**
+- **Scalability:** Theorem proving is more scalable for infinite-state systems or those that have a complex structure but can be described by mathematical logic. Automated theorem provers often use heuristic methods to guide the search process.
+- **Constraint:** The scalability issue in theorem proving lies in the complexity of the logical formulas and the difficulty of finding proofs, especially as the problem size increases.
+
+### Safety Guarantees
+
+**Model Checking:**
+- **Guarantees:** Model checking provides strong safety guarantees by exhaustively verifying that a system meets its specification for all possible states. This is particularly useful for systems with a finite state space.
+- **Limitations:** It cannot handle infinite-state systems directly, and the verification may be impractical for very large or complex systems.
+
+**Theorem Proving:**
+- **Guarantees:** Theorem proving offers strong safety guarantees by mathematically proving that certain properties hold. This method is more flexible and can handle both finite and infinite state spaces.
+- **Limitations:** It requires a formal specification of the system, which may be difficult to obtain for complex systems. Additionally, automated theorem provers often struggle with very large or undecidable problems.
+
+### Where Formal Verification Provides Strongest Safety Guarantees
+
+**Model Checking:**
+- **Best Suited For:** Model checking is best suited for verifying small to medium-sized systems where the state space can be feasibly explored. It excels in ensuring that all possible behaviors of a system adhere to safety properties.
+- **Examples:** Real-time systems, embedded systems with limited states, and simple concurrent systems.
+
+**Theorem Proving:**
+- **Best Suited For:** Theorem proving is best suited for verifying complex systems where the state space is too large or infinite. It excels in providing rigorous mathematical proofs of correctness and can handle a wide range of logical properties.
+- **Examples:** Cryptographic protocols, software security, and systems with complex temporal logic requirements.
+
+### Conclusion
+
+Both model checking and theorem proving provide strong safety guarantees but are constrained by the scalability issues related to their respective domains. Model checking excels in verifying finite-state systems exhaustively, while theorem proving is more flexible and can handle a broader range of logical properties, albeit with limitations in terms of complexity and automation. The choice between these methods depends on the specific requirements and characteristics of the system being verified.

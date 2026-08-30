@@ -1,0 +1,32 @@
+Here is a medium-level Sudoku puzzle:
+
+```
++-------+-------+-------+
+| . . . | . . . | . . . |
+| . . . | . . . | . . . |
+| . . . | . . . | . . . |
++-------+-------+-------+
+| . . . | . . . | . . . |
+| . . . | . . . | . . . |
+| . . . | . . . | . . . |
++-------+-------+-------+
+| . . . | . . . | . . . |
+| . . . | . . . | . . . |
+| . . . | . . . | . . . |
++-------+-------+-------+
+
+Clues:
+5 3 . | . 7 . | . . .
+6 . . | . 9 5 | . . .
+. 9 8 | . . . | . 6 .
+-------------------
+8 . . | . 6 . | . . 3
+4 . . | 8 . 3 | . . 1
+7 . . | . 2 . | . . 6
+-------------------
+. 6 . | . . . | 2 8 7
+. . . | 1 9 6 | . . 5
+. . . | . . . | . . 9
+```
+
+This puzzle is designed with a moderate number of given clues to challenge solvers while maintaining a logical path to the solution. The clues are strategically placed to ensure a unique solution and to require various solving techniques, including basic elimination and some level of pattern analysis.

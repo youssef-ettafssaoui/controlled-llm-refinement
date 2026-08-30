@@ -1,0 +1,71 @@
+{
+  "question_index": 20,
+  "run_id": 2,
+  "domain": "['Technology']",
+  "split": "public_benchmark",
+  "question": "Predict the discourse marker continuation\\n\"Preferably, an amplifier within a current sensor is used to control the rate that a switch can charge an external capacitor....\"\n    \"Namely, an amplifier within a current sensor is used to control the rate that a switch can charge an external capacitor....\"\n    \"Absolutely, an amplifier within a current sensor is used to control the rate that a switch can charge an external capacitor....\"\n    \"In the end, an amplifier within a current sensor is used to control the rate that a switch can charge an external capacitor....\"\n    \"Secondly, an amplifier within a current sensor is used to control the rate that a switch can charge an external capacitor....\"\n    \"Normally, an amplifier within a current sensor is used to control the rate that a switch can charge an external capacitor....\"\n    \"Frequently, an amplifier within a current sensor is used to control the rate that a switch can charge an external capacitor....\"\n    \"Technically, an amplifier within a current sensor is used to control the rate that a switch can charge an external capacitor....\"\n    \"Eventually, an amplifier within a current sensor is used to control the rate that a switch can charge an external capacitor....\"\n    \"Meaning, an amplifier within a current sensor is used to control the rate that a switch can charge an external capacitor....\"",
+  "block_seed": 20044,
+  "comparison_seed_requested": 30345,
+  "suite_label": "factorial",
+  "benchmark": "flask_hard",
+  "benchmark_id": "20",
+  "benchmark_source_file": "/Users/yettafssaoui/Desktop/Paretoo/benchmark_cache/flask_hard.jsonl",
+  "benchmark_source_sha256": "9830d65b2a137b9184039850c748f52dde369377a0ae06c00ccb6d464d5ebb48",
+  "benchmark_source_url": "https://raw.githubusercontent.com/kaistAI/FLASK/main/evaluation_set/flask_hard_evaluation.jsonl",
+  "benchmark_protocol": "prompt_set_transfer_with_fixed_blind_rubric;not_the_official_benchmark_judge",
+  "difficulty": "expert level knowledge",
+  "skills": "[\"Comprehension\", \"Insightfulness\", \"Readability\"]",
+  "config_execution_order": [
+    "Cross Dynamic",
+    "Cross Hard-Cap",
+    "Same Dynamic",
+    "Same Hard-Cap"
+  ],
+  "comparison_seed_effective": 30345,
+  "measurement_round": 1,
+  "measurement_round_audit": [
+    {
+      "round": 1,
+      "seed": 30345,
+      "successful_labels": [
+        "Cross Dynamic",
+        "Cross Hard-Cap",
+        "Direct LLM",
+        "Same Dynamic",
+        "Same Hard-Cap"
+      ],
+      "failures": {}
+    }
+  ],
+  "prefix_audits": [
+    {
+      "evaluator_mode": "cross_model",
+      "dynamic_config": "Cross Dynamic",
+      "hard_cap_config": "Cross Hard-Cap",
+      "dynamic_attempts": 3,
+      "hard_cap_attempts": 8,
+      "compared_attempts": 3,
+      "prefix_match": true,
+      "first_mismatch_iteration": null
+    },
+    {
+      "evaluator_mode": "same_model",
+      "dynamic_config": "Same Dynamic",
+      "hard_cap_config": "Same Hard-Cap",
+      "dynamic_attempts": 3,
+      "hard_cap_attempts": 8,
+      "compared_attempts": 3,
+      "prefix_match": true,
+      "first_mismatch_iteration": null
+    }
+  ],
+  "require_prefix_match": true,
+  "factorial_pairing_strategy": "single_physical_master_trajectory_per_evaluator_mode",
+  "physical_suite_usage": {
+    "total": 44198,
+    "prompt": 32880,
+    "completion": 11318,
+    "calls": 40,
+    "successful_calls": 40
+  }
+}

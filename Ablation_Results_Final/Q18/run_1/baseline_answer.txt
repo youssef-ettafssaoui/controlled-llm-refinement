@@ -1,0 +1,22 @@
+P versus NP is a fundamental question in theoretical computer science that asks whether every problem whose solution can be quickly verified by a computer can also be quickly solved by a computer. Formally, it asks if the complexity classes P (problems solvable in polynomial time) and NP (problems verifiable in polynomial time) are equal.
+
+### Implications for Cryptography
+If P = NP, many cryptographic systems would become vulnerable because many encryption algorithms rely on problems that are believed to be hard to solve but easy to verify. For example, the security of RSA encryption depends on the difficulty of factoring large integers, which is an NP problem. If such problems could be solved quickly (i.e., in P), then these cryptographic systems would fail.
+
+Conversely, if P ≠ NP, it supports the current security models used in cryptography, as the assumption that certain problems are hard to solve provides a basis for secure encryption and authentication mechanisms.
+
+### Evidence for P not equal to NP
+There is no definitive proof that P ≠ NP. However, there is strong empirical evidence suggesting this might be true:
+1. **Problem-Specific Complexity Proofs**: Many specific problems have been proven to be NP-hard or NP-complete under certain complexity assumptions.
+2. **Algorithmic Techniques**: No polynomial-time algorithms have been found for many well-known NP-hard problems despite extensive research efforts.
+
+### Relativization Barrier
+Relativization is a technique in computational complexity theory that involves adding an oracle (a black box solution) to both P and NP, which can sometimes make them equal or unequal depending on the oracle. This barrier shows that certain proof techniques are insufficient for resolving P vs. NP because they fail when relativized.
+
+### Natural-Proofs Barrier
+The natural-proofs barrier, introduced by Alexander Razborov and Steven Rudich, suggests that any proof technique that is "natural" (i.e., based on a simple property of functions) cannot prove that P ≠ NP. This barrier arises from the fact that proving such separations often requires techniques that are not naturally expressible.
+
+### Algebrization Barrier
+The algebrization barrier was introduced by Scott Aaronson and Avi Wigderson to address limitations of relativization and natural proofs. It shows that any proof technique that can be "algebrized" (i.e., extended to an algebraic setting) cannot resolve P vs. NP.
+
+In summary, while there is no definitive proof that P ≠ NP, the evidence strongly suggests it might be true, with barriers like relativization, natural proofs, and algebrization highlighting the challenges in resolving this question definitively.

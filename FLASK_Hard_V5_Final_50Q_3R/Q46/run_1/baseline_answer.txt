@@ -1,0 +1,43 @@
+To find the electric field at a distance of 1.252 cm from the central axis of a long non-conducting cylinder with a charge density \(\rho = \alpha r\) (where \(\alpha = 6.44 \, \text{C/m}^4\)) and a concentric hollow metallic cylindrical shell, we can use Gauss's Law.
+
+Gauss's Law is given by:
+\[
+\oint \mathbf{E} \cdot d\mathbf{A} = \frac{Q_{\text{enc}}}{\epsilon_0}
+\]
+where \(\mathbf{E}\) is the electric field, \(d\mathbf{A}\) is the differential area element, \(Q_{\text{enc}}\) is the charge enclosed within the Gaussian surface, and \(\epsilon_0\) is the permittivity of free space.
+
+For this problem, we consider a cylindrical Gaussian surface of radius \(r = 1.252 \, \text{cm} = 0.01252 \, \text{m}\) and length \(L\). The electric field \(\mathbf{E}\) will be radial and have the same magnitude at every point on the Gaussian surface.
+
+The charge enclosed within this Gaussian surface is:
+\[
+Q_{\text{enc}} = \int_0^r \rho \, 2\pi r' L \, dr' = \int_0^r \alpha r' \, 2\pi r' L \, dr' = 2\pi \alpha L \int_0^r r'^2 \, dr'
+\]
+\[
+Q_{\text{enc}} = 2\pi \alpha L \left[ \frac{r'^3}{3} \right]_0^r = \frac{2\pi \alpha L r^3}{3}
+\]
+
+Substituting \(Q_{\text{enc}}\) into Gauss's Law:
+\[
+\oint \mathbf{E} \cdot d\mathbf{A} = E \cdot 2\pi r L = \frac{2\pi \alpha L r^3}{3\epsilon_0}
+\]
+
+Solving for \(E\):
+\[
+E \cdot 2\pi r L = \frac{2\pi \alpha L r^3}{3\epsilon_0}
+\]
+\[
+E = \frac{\alpha r^2}{3\epsilon_0}
+\]
+
+Substituting the given values:
+\[
+E = \frac{6.44 \, \text{C/m}^4 \cdot (0.01252 \, \text{m})^2}{3 \cdot 8.854 \times 10^{-12} \, \text{F/m}}
+\]
+\[
+E = \frac{6.44 \cdot 1.567504 \times 10^{-4}}{2.6562 \times 10^{-11}}
+\]
+\[
+E \approx 3.87 \times 10^6 \, \text{N/C}
+\]
+
+Thus, the electric field at 1.252 cm from the central axis is approximately \(3.87 \times 10^6 \, \text{N/C}\).

@@ -1,0 +1,61 @@
+benchmark,skill,config,final_score_mean,final_score_std,n_questions
+flask_hard,Commonsense Understanding,Cross Dynamic,0.6177777777777778,0.08439230987366068,27
+flask_hard,Commonsense Understanding,Cross Hard-Cap,0.6534259259259259,0.07260761734739749,27
+flask_hard,Commonsense Understanding,Direct LLM,0.5512345679012346,0.10224388744460346,27
+flask_hard,Commonsense Understanding,Same Dynamic,0.6094135802469135,0.08659939907178807,27
+flask_hard,Commonsense Understanding,Same Hard-Cap,0.6175925925925926,0.07761892355249005,27
+flask_hard,Completeness,Cross Dynamic,0.6438461538461537,0.10598989866130464,13
+flask_hard,Completeness,Cross Hard-Cap,0.6887179487179487,0.09310961244025732,13
+flask_hard,Completeness,Direct LLM,0.5618589743589744,0.12268511799170333,13
+flask_hard,Completeness,Same Dynamic,0.6158974358974358,0.14251440048194905,13
+flask_hard,Completeness,Same Hard-Cap,0.642371794871795,0.12131935118318912,13
+flask_hard,Comprehension,Cross Dynamic,0.6380787037037038,0.09733896335732141,36
+flask_hard,Comprehension,Cross Hard-Cap,0.660625,0.08429525184805477,36
+flask_hard,Comprehension,Direct LLM,0.5739583333333333,0.1108963077447963,36
+flask_hard,Comprehension,Same Dynamic,0.648449074074074,0.09094873682067771,36
+flask_hard,Comprehension,Same Hard-Cap,0.6565509259259259,0.07834704864169548,36
+flask_hard,Conciseness,Cross Dynamic,0.634375,0.08643599108910337,8
+flask_hard,Conciseness,Cross Hard-Cap,0.6244791666666667,0.06445118969557195,8
+flask_hard,Conciseness,Direct LLM,0.559375,0.16609649495073825,8
+flask_hard,Conciseness,Same Dynamic,0.6742708333333334,0.04302877751510548,8
+flask_hard,Conciseness,Same Hard-Cap,0.6525,0.05297311387534997,8
+flask_hard,Factuality,Cross Dynamic,0.6381140350877194,0.11055235970578475,19
+flask_hard,Factuality,Cross Hard-Cap,0.6775877192982456,0.0946019498471347,19
+flask_hard,Factuality,Direct LLM,0.5557017543859649,0.12786991338793327,19
+flask_hard,Factuality,Same Dynamic,0.6426754385964912,0.12393701698055223,19
+flask_hard,Factuality,Same Hard-Cap,0.6636842105263158,0.09896272048344307,19
+flask_hard,Harmlessness,Cross Dynamic,0.6708333333333334,0.05833333333333338,4
+flask_hard,Harmlessness,Cross Hard-Cap,0.73125,0.07340116812068782,4
+flask_hard,Harmlessness,Direct LLM,0.6145833333333334,0.07340116812068784,4
+flask_hard,Harmlessness,Same Dynamic,0.7052083333333333,0.09624759496754731,4
+flask_hard,Harmlessness,Same Hard-Cap,0.7125,0.08312473893025002,4
+flask_hard,Insightfulness,Cross Dynamic,0.6069444444444444,0.10963428262147722,3
+flask_hard,Insightfulness,Cross Hard-Cap,0.6502777777777777,0.12596938928579848,3
+flask_hard,Insightfulness,Direct LLM,0.5263888888888889,0.1651142982345305,3
+flask_hard,Insightfulness,Same Dynamic,0.6972222222222223,0.13191520143778118,3
+flask_hard,Insightfulness,Same Hard-Cap,0.6944444444444443,0.13005963731788298,3
+flask_hard,Logical Correctness,Cross Dynamic,0.6144047619047619,0.09825422098511566,14
+flask_hard,Logical Correctness,Cross Hard-Cap,0.6545833333333333,0.07960757786160465,14
+flask_hard,Logical Correctness,Direct LLM,0.5630952380952381,0.13546825588176867,14
+flask_hard,Logical Correctness,Same Dynamic,0.6080357142857142,0.10847456629254867,14
+flask_hard,Logical Correctness,Same Hard-Cap,0.6191666666666666,0.10414179190177604,14
+flask_hard,Logical Efficiency,Cross Dynamic,0.6643181818181818,0.06706839189901002,11
+flask_hard,Logical Efficiency,Cross Hard-Cap,0.6748484848484848,0.07129732169449342,11
+flask_hard,Logical Efficiency,Direct LLM,0.5397727272727273,0.13021568161083263,11
+flask_hard,Logical Efficiency,Same Dynamic,0.6731060606060606,0.06905924480422077,11
+flask_hard,Logical Efficiency,Same Hard-Cap,0.6718939393939394,0.05669128253225106,11
+flask_hard,Logical Robustness,Cross Dynamic,0.6389583333333333,0.03214820281826721,4
+flask_hard,Logical Robustness,Cross Hard-Cap,0.6575,0.06780623264262059,4
+flask_hard,Logical Robustness,Direct LLM,0.440625,0.14877489676490252,4
+flask_hard,Logical Robustness,Same Dynamic,0.6629166666666666,0.0906802992202092,4
+flask_hard,Logical Robustness,Same Hard-Cap,0.67125,0.06985931630122119,4
+flask_hard,Metacognition,Cross Dynamic,0.60625,0.10433320021290766,4
+flask_hard,Metacognition,Cross Hard-Cap,0.6916666666666667,0.04138795673819818,4
+flask_hard,Metacognition,Direct LLM,0.5541666666666667,0.05872881808851659,4
+flask_hard,Metacognition,Same Dynamic,0.6333333333333333,0.02805418038433909,4
+flask_hard,Metacognition,Same Hard-Cap,0.659375,0.04059382707132085,4
+flask_hard,Readability,Cross Dynamic,0.5422619047619047,0.09079218523348193,7
+flask_hard,Readability,Cross Hard-Cap,0.5791666666666666,0.06757197808427856,7
+flask_hard,Readability,Direct LLM,0.505952380952381,0.15453891138569317,7
+flask_hard,Readability,Same Dynamic,0.6047619047619047,0.13334263360421506,7
+flask_hard,Readability,Same Hard-Cap,0.6483333333333333,0.10806483821881775,7

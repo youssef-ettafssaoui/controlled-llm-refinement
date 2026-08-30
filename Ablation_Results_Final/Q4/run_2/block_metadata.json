@@ -1,0 +1,38 @@
+{
+  "question_index": 4,
+  "run_id": 2,
+  "domain": "Cybersecurity / Cryptography",
+  "split": "confirmatory",
+  "question": "Explain Shor's quantum factoring algorithm and analyze its implications for RSA encryption and post-quantum cryptography.",
+  "block_seed": 4044,
+  "comparison_seed_requested": 14345,
+  "config_execution_order": [
+    "No Ensemble",
+    "Full",
+    "No Regression Guard",
+    "No Strict Eval"
+  ],
+  "comparison_seed_effective": 14345,
+  "measurement_round": 1,
+  "measurement_round_audit": [
+    {
+      "round": 1,
+      "seed": 14345,
+      "successful_labels": [
+        "Direct LLM",
+        "Full",
+        "No Ensemble",
+        "No Regression Guard",
+        "No Strict Eval"
+      ],
+      "failures": {}
+    }
+  ],
+  "physical_suite_usage": {
+    "total": 135589,
+    "prompt": 100384,
+    "completion": 35205,
+    "calls": 70,
+    "successful_calls": 70
+  }
+}

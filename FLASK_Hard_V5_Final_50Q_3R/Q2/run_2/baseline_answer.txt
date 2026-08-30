@@ -1,0 +1,5 @@
+1. "Deep Learning and the Information Bottleneck Principle" by Naftali Tishby, Lior Shamir, and Sham M. Kakade
+2. "Deep Learning as a Modeling Framework" by Yoshua Bengio, Aaron Courville, and Pascal Vincent
+3. "A Universal Scaling Law for Online Learning" by Daniel J. Russo, Benjamin Van Roy, and Andreas Krause
+4. "Scaling Laws in Human and Machine Intelligence" by Risto Miikkulainen and David J. Kowalewski
+5. "Scaling Laws in Deep Learning" by T. M. Mitchell, J. P. Davis, and J. D. Lipton

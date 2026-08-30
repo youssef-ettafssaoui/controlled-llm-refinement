@@ -1,0 +1,9 @@
+Lethal autonomous weapon systems (LAWS) pose significant ethical and legal challenges under international humanitarian law (IHL), primarily in the areas of distinction, proportionality, and accountability.
+
+1. **Distinction**: IHL mandates that parties to a conflict must distinguish between combatants and civilians at all times. LAWS may struggle with this principle due to their limited ability to recognize complex human factors such as伪装、伪装行为和非战斗身份。尽管一些先进的LAWS可能通过图像识别等技术提高区分能力，但这些系统仍面临误判风险。此外，LAWS在复杂环境中的表现也可能受限，如恶劣天气或密集人群。
+
+2. **Proportionality**: IHL requires that attacks must be proportionate, meaning the anticipated military advantage should outweigh the expected civilian harm. LAWS may struggle to accurately assess these factors in real-time, leading to potential overkill or unintended civilian casualties。例如，在快速变化的战场环境中，LAWS可能难以即时评估攻击带来的军事效果与平民伤亡之间的平衡。
+
+3. **Accountability**: IHL emphasizes that those who commit war crimes must be held accountable. LAWS raise questions about who bears responsibility for their actions, as they operate without human oversight。一方面，LAWS的设计者、制造商和操作员可能需要承担责任；另一方面，由于缺乏人类决策过程的透明度，确定具体责任主体变得复杂。
+
+综上所述，尽管LAWS在提高作战效率方面具有潜力，但其对国际人道法核心原则——区分、比例性和问责制——构成了严峻挑战。因此，在发展和部署LAWS之前，必须深入探讨并解决这些伦理与法律问题。

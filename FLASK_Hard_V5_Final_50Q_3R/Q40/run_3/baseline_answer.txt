@@ -1,0 +1,5 @@
+In the given chess position, the checkmate-in-one move is:
+
+35... Rh6#
+
+This move attacks the king on h3 and the knight on g3, leaving the black rook unguarded. The knight on g3 cannot move to h3 to block the check because the king is on h3, and the only other square (f4) is controlled by the white bishop on c4. Thus, the king must move to g3, but then the rook can recapture the knight with Rh6, checkmating the white king.

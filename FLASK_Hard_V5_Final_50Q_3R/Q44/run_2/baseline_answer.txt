@@ -1,0 +1,3 @@
+22. Qg5#
+
+The checkmate-in-one move is 22. Qg5#. This move attacks the king on h8 and also threatens to win the d4 knight, forcing the checkmate.

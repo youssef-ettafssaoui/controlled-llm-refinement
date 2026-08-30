@@ -1,0 +1,33 @@
+To find the electric field at the origin due to a line of charge with a linear charge density given by \(\lambda = \lambda_0 \frac{x_0}{x}\), we can use the formula for the electric field due to a continuous charge distribution. Specifically, the electric field \(E\) at a point due to a line of charge can be found by integrating the contributions from each infinitesimal segment of the charge.
+
+The formula for the electric field \(dE\) due to an infinitesimal segment of charge \(dq\) at a distance \(r\) is:
+
+\[ dE = \frac{1}{4\pi\epsilon_0} \frac{dq}{r^2} \]
+
+Since \(dq = \lambda \, dx\), where \(\lambda\) is the linear charge density and \(dx\) is the length of the infinitesimal segment, we can substitute \(\lambda\) into the equation:
+
+\[ dE = \frac{1}{4\pi\epsilon_0} \frac{\lambda \, dx}{x^2} \]
+
+Given \(\lambda = \lambda_0 \frac{x_0}{x}\), we substitute this into the equation:
+
+\[ dE = \frac{1}{4\pi\epsilon_0} \frac{\lambda_0 \frac{x_0}{x} \, dx}{x^2} = \frac{\lambda_0 x_0}{4\pi\epsilon_0} \frac{dx}{x^3} \]
+
+To find the total electric field \(E\) at the origin, we integrate \(dE\) from \(x = x_0\) to \(x = \infty\):
+
+\[ E = \int_{x_0}^{\infty} \frac{\lambda_0 x_0}{4\pi\epsilon_0} \frac{dx}{x^3} \]
+
+This integral can be solved as follows:
+
+\[ E = \frac{\lambda_0 x_0}{4\pi\epsilon_0} \int_{x_0}^{\infty} x^{-3} \, dx \]
+
+The integral of \(x^{-3}\) is \(-\frac{1}{2x^2}\), so:
+
+\[ E = \frac{\lambda_0 x_0}{4\pi\epsilon_0} \left[ -\frac{1}{2x^2} \right]_{x_0}^{\infty} \]
+
+Evaluating the limits of integration:
+
+\[ E = \frac{\lambda_0 x_0}{4\pi\epsilon_0} \left( 0 - \left( -\frac{1}{2x_0^2} \right) \right) = \frac{\lambda_0 x_0}{4\pi\epsilon_0} \cdot \frac{1}{2x_0^2} = \frac{\lambda_0}{8\pi\epsilon_0 x_0} \]
+
+Thus, the formula most useful for finding the electric field at the origin is:
+
+\[ E = \frac{\lambda_0}{8\pi\epsilon_0 x_0} \]

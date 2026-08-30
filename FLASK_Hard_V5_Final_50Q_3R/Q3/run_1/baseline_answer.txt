@@ -1,0 +1,57 @@
+Here is an example of a GitHub Actions workflow that demonstrates CI/CD features:
+
+```yaml
+name: CI/CD Pipeline
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+  schedule:
+    - cron: '0 0 * * *'  # Run daily at midnight
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v2
+
+    - name: Set up Node.js
+      uses: actions/setup-node@v2
+      with:
+        node-version: '14'
+
+    - name: Install dependencies
+      run: npm install
+
+    - name: Lint code
+      run: npm run lint
+
+    - name: Run tests
+      run: npm run test
+
+    - name: Build application
+      run: npm run build
+
+    - name: Deploy to production
+      if: github.ref == 'refs/heads/main'
+      uses: akhileshns/heroku-deploy@v3.12.12
+      with:
+        heroku_api_key: ${{ secrets.HEROKU_API_KEY }}
+        heroku_app_name: my-production-app
+        heroku_email: myemail@example.com
+```
+
+This workflow demonstrates several CI/CD features:
+
+1. **Event Triggers**: The workflow is triggered by a `push` event to the `main` branch and a `pull_request` event.
+2. **Scheduled Triggers**: The workflow is also scheduled to run daily at midnight.
+3. **Job Execution**: The `build` job is defined to run on an `ubuntu-latest` runner.
+4. **Steps**: The job includes steps to checkout code, set up Node.js, install dependencies, lint code, run tests, and build the application.
+5. **Conditional Execution**: The `Deploy to production` step is conditionally executed only if the `main` branch is pushed to.
+6. **Secrets Management**: Secrets like `HEROKU_API_KEY` are used securely.
+7. **Deployment**: The workflow includes a step to deploy the application to Heroku.
+
+This example workflow showcases how GitHub Actions can be used to automate the entire CI/CD pipeline, from testing and building to deploying to production.

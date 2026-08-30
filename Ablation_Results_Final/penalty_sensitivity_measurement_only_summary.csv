@@ -1,0 +1,16 @@
+config,penalty_multiplier,scope,score_mean,score_std,n_questions
+Direct LLM,0.5,measurement_only_fixed_outputs_not_full_loop,0.6508333333333333,0.059236430331026664,20
+Direct LLM,1.0,measurement_only_fixed_outputs_not_full_loop,0.6295833333333334,0.06369328689368792,20
+Direct LLM,1.5,measurement_only_fixed_outputs_not_full_loop,0.6083333333333333,0.06867187214130552,20
+Full,0.5,measurement_only_fixed_outputs_not_full_loop,0.6757708333333333,0.05458630884483852,20
+Full,1.0,measurement_only_fixed_outputs_not_full_loop,0.6554583333333334,0.059869787433800205,20
+Full,1.5,measurement_only_fixed_outputs_not_full_loop,0.6351458333333333,0.06558501288002988,20
+No Ensemble,0.5,measurement_only_fixed_outputs_not_full_loop,0.6857916666666667,0.06352505894554597,20
+No Ensemble,1.0,measurement_only_fixed_outputs_not_full_loop,0.66725,0.0717920669516694,20
+No Ensemble,1.5,measurement_only_fixed_outputs_not_full_loop,0.6487083333333333,0.08031722785706237,20
+No Regression Guard,0.5,measurement_only_fixed_outputs_not_full_loop,0.6811666666666667,0.0517944797121756,20
+No Regression Guard,1.0,measurement_only_fixed_outputs_not_full_loop,0.6624166666666667,0.05768683097411623,20
+No Regression Guard,1.5,measurement_only_fixed_outputs_not_full_loop,0.6436666666666666,0.06406599530473216,20
+No Strict Eval,0.5,measurement_only_fixed_outputs_not_full_loop,0.6769999999999999,0.055529021441244775,20
+No Strict Eval,1.0,measurement_only_fixed_outputs_not_full_loop,0.65825,0.06144096914973327,20
+No Strict Eval,1.5,measurement_only_fixed_outputs_not_full_loop,0.6395,0.06780923318592502,20

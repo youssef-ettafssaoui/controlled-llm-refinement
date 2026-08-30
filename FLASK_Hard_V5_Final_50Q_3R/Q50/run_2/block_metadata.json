@@ -1,0 +1,71 @@
+{
+  "question_index": 50,
+  "run_id": 2,
+  "domain": "['Technology', 'History']",
+  "split": "public_benchmark",
+  "question": "For the text below, a word may have been replaced to produce a potential hallucination. Read the text below, determine if there is a hallucination, and identify the word if one exists.\\n\\nin the mid - 1920s new imperial were producing 300 machines a month and continuing to expand the great depression of the early 1930s . like many manufacturers of the era , new imperial found it very difficult to maintain production through the 1930s and even bob foster ’ a win on a unit - construction machine in the 1936 isle of man tt ( the last time that great britain had a lightweight bicycle ) failed to lead to the much needed sales . after the tt win all 1937 machines were fitted with the same basic unit construction engine , although the case was modified so that there were separate slots within the frame for engine and frame . the engine was a 500 cubic centimetres cc ( 29 . 3 cu in ) overhead valve unit parallel twin with a single - cylinder engine . a range of different transmission systems options were offered the model 76 was available in either standard trim , with a hand operated six speed gearbox , or from 1937 as a de - luxe model , with a hand - operated twin - turbo . new imperial ceased production in 1937 , and sold the company to william smiths , founder of triumph and sons ltd . surviving photographs prove that limited production continued even after the company was liquidated , however , being sourced from spare parts right up to the outbreak of war , when a former director of new imperial , john walker , negotiated the sale of the company and shipped the machine to the triumph factory in bristol to return it to production for a short while and the model 76 was finally discontinued .",
+  "block_seed": 50044,
+  "comparison_seed_requested": 60345,
+  "suite_label": "factorial",
+  "benchmark": "flask_hard",
+  "benchmark_id": "50",
+  "benchmark_source_file": "/Users/yettafssaoui/Desktop/Paretoo/benchmark_cache/flask_hard.jsonl",
+  "benchmark_source_sha256": "9830d65b2a137b9184039850c748f52dde369377a0ae06c00ccb6d464d5ebb48",
+  "benchmark_source_url": "https://raw.githubusercontent.com/kaistAI/FLASK/main/evaluation_set/flask_hard_evaluation.jsonl",
+  "benchmark_protocol": "prompt_set_transfer_with_fixed_blind_rubric;not_the_official_benchmark_judge",
+  "difficulty": "expert level knowledge",
+  "skills": "[\"Completeness\", \"Commonsense Understanding\", \"Factuality\"]",
+  "config_execution_order": [
+    "Cross Dynamic",
+    "Cross Hard-Cap",
+    "Same Dynamic",
+    "Same Hard-Cap"
+  ],
+  "comparison_seed_effective": 60345,
+  "measurement_round": 1,
+  "measurement_round_audit": [
+    {
+      "round": 1,
+      "seed": 60345,
+      "successful_labels": [
+        "Cross Dynamic",
+        "Cross Hard-Cap",
+        "Direct LLM",
+        "Same Dynamic",
+        "Same Hard-Cap"
+      ],
+      "failures": {}
+    }
+  ],
+  "prefix_audits": [
+    {
+      "evaluator_mode": "cross_model",
+      "dynamic_config": "Cross Dynamic",
+      "hard_cap_config": "Cross Hard-Cap",
+      "dynamic_attempts": 5,
+      "hard_cap_attempts": 8,
+      "compared_attempts": 5,
+      "prefix_match": true,
+      "first_mismatch_iteration": null
+    },
+    {
+      "evaluator_mode": "same_model",
+      "dynamic_config": "Same Dynamic",
+      "hard_cap_config": "Same Hard-Cap",
+      "dynamic_attempts": 3,
+      "hard_cap_attempts": 8,
+      "compared_attempts": 3,
+      "prefix_match": true,
+      "first_mismatch_iteration": null
+    }
+  ],
+  "require_prefix_match": true,
+  "factorial_pairing_strategy": "single_physical_master_trajectory_per_evaluator_mode",
+  "physical_suite_usage": {
+    "total": 58623,
+    "prompt": 44229,
+    "completion": 14394,
+    "calls": 40,
+    "successful_calls": 40
+  }
+}

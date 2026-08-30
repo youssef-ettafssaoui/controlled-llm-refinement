@@ -1,0 +1,41 @@
+To find the electric field at the origin due to a line of charge with a linear charge density \(\lambda = \lambda_0 \frac{x_0}{x}\), we can use the formula for the electric field due to a continuous charge distribution. The relevant formula is:
+
+\[
+dE = \frac{1}{4\pi\epsilon_0} \frac{dQ}{r^2}
+\]
+
+where \(dQ\) is the differential charge element, and \(r\) is the distance from the charge element to the point where the field is being calculated. For a line of charge along the x-axis, \(dQ = \lambda \, dx\), and at the origin, \(r = x\).
+
+Given \(\lambda = \lambda_0 \frac{x_0}{x}\), we can substitute \(dQ = \lambda \, dx = \lambda_0 \frac{x_0}{x} \, dx\).
+
+The electric field \(E\) at the origin is then:
+
+\[
+E = \int_{x_0}^{\infty} \frac{1}{4\pi\epsilon_0} \frac{\lambda_0 \frac{x_0}{x} \, dx}{x^2}
+\]
+
+Simplifying the integral:
+
+\[
+E = \frac{\lambda_0 x_0}{4\pi\epsilon_0} \int_{x_0}^{\infty} \frac{dx}{x^3}
+\]
+
+The integral evaluates to:
+
+\[
+\int_{x_0}^{\infty} \frac{dx}{x^3} = \left[ -\frac{1}{2x^2} \right]_{x_0}^{\infty} = \frac{1}{2x_0^2}
+\]
+
+Thus, the electric field at the origin is:
+
+\[
+E = \frac{\lambda_0 x_0}{4\pi\epsilon_0} \cdot \frac{1}{2x_0^2} = \frac{\lambda_0}{8\pi\epsilon_0 x_0}
+\]
+
+So, the most useful formula for finding the electric field at the origin is the integral form of the electric field due to a continuous charge distribution, specifically:
+
+\[
+E = \frac{1}{4\pi\epsilon_0} \int_{x_0}^{\infty} \frac{\lambda(x) \, dx}{x^2}
+\]
+
+where \(\lambda(x) = \lambda_0 \frac{x_0}{x}\).

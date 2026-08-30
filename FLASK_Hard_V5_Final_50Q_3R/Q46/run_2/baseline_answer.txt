@@ -1,0 +1,43 @@
+To find the electric field at a distance of 1.252 cm from the central axis of a long non-conducting cylinder with a charge density \(\rho = \alpha r\) (where \(\alpha = 6.44 \, \text{C/m}^4\)), and a concentric hollow metallic cylindrical shell, we can use Gauss's Law.
+
+The relevant formula is Gauss's Law:
+\[
+\oint \mathbf{E} \cdot d\mathbf{A} = \frac{Q_{\text{enc}}}{\epsilon_0}
+\]
+where \(\mathbf{E}\) is the electric field, \(d\mathbf{A}\) is the area element, \(Q_{\text{enc}}\) is the charge enclosed by the Gaussian surface, and \(\epsilon_0\) is the permittivity of free space.
+
+For a cylindrical Gaussian surface of radius \(r = 1.252 \, \text{cm} = 0.01252 \, \text{m}\), the charge enclosed \(Q_{\text{enc}}\) can be calculated by integrating the charge density \(\rho\) over the volume inside the Gaussian surface:
+\[
+Q_{\text{enc}} = \int_0^r \rho \, 2\pi z r' \, dr' = \int_0^r \alpha r' \, 2\pi z r' \, dr' = 2\pi z \alpha \int_0^r r'^2 \, dr'
+\]
+\[
+Q_{\text{enc}} = 2\pi z \alpha \left[ \frac{r'^3}{3} \right]_0^r = 2\pi z \alpha \frac{r^3}{3}
+\]
+where \(z\) is the length of the cylinder, which we can assume to be very large or infinite for a long cylinder.
+
+Substituting \(Q_{\text{enc}}\) into Gauss's Law:
+\[
+\oint \mathbf{E} \cdot d\mathbf{A} = E \cdot 2\pi r z = \frac{2\pi z \alpha r^3}{3 \epsilon_0}
+\]
+\[
+E \cdot 2\pi r = \frac{2\pi z \alpha r^3}{3 \epsilon_0}
+\]
+\[
+E = \frac{\alpha r^2}{3 \epsilon_0}
+\]
+
+Given \(\alpha = 6.44 \, \text{C/m}^4\) and \(r = 0.01252 \, \text{m}\), we can substitute these values to find the electric field \(E\):
+\[
+E = \frac{6.44 \, \text{C/m}^4 \cdot (0.01252 \, \text{m})^2}{3 \cdot 8.854 \times 10^{-12} \, \text{F/m}}
+\]
+\[
+E = \frac{6.44 \cdot 0.0001567504}{2.6562 \times 10^{-11}}
+\]
+\[
+E \approx \frac{1.0137 \times 10^{-3}}{2.6562 \times 10^{-11}} \approx 3.81 \times 10^7 \, \text{N/C}
+\]
+
+Thus, the most useful formula for finding the electric field at 1.252 cm from the central axis is Gauss's Law, specifically in the form:
+\[
+E = \frac{\alpha r^2}{3 \epsilon_0}
+\]

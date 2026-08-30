@@ -1,0 +1,23 @@
+The General Data Protection Regulation (GDPR) includes a "right to be forgotten," which allows individuals to request that personal data about them be deleted under certain conditions. This right is balanced against other rights, particularly freedom of expression and the public's interest in information.
+
+### Right to Be Forgotten
+
+Under GDPR, individuals have the right to obtain from the controller the erasure of their personal data without undue delay and the right to obtain from the controller the rectification of inaccurate personal data concerning them. However, this right is not absolute; it must be balanced against other rights and interests.
+
+### Tension with Expression and Public Interest
+
+1. **Freedom of Expression**: Article 8(2) of the European Convention on Human Rights (ECHR) protects freedom of expression, which includes the right to impart information and ideas through any medium as well as receiving such information and ideas. This right is often invoked in cases where individuals seek to retain data that they believe serves a public interest.
+
+2. **Public Interest Information**: Public figures and entities engaged in public affairs often argue that their personal data should not be deleted if it serves the public interest, such as historical records or investigative journalism. The European Court of Human Rights (ECtHR) has recognized the importance of balancing privacy rights with freedom of expression and access to information.
+
+### Balancing by European Courts
+
+- **ECtHR Case Law**: In cases like *Svetic v. Croatia* (2019), the ECtHR emphasized that while individuals have a right to be forgotten, this must be balanced against the public interest in accessing information. The court found that the deletion of personal data should not be ordered if it would significantly harm the public interest.
+
+- **GDPR Case Law**: In *Google Spain SL, Google Inc. v. Agencia Española de Protección de Datos (AEPD) and Mario Costeja González* (2014), the Court of Justice of the European Union (CJEU) ruled that search engines must comply with requests to remove links to personal data if they are inaccurate, irrelevant, or no longer relevant. However, this decision also acknowledged that such removals should not be ordered where it would harm the public interest.
+
+- **National Courts**: National courts in Europe often apply these principles when balancing individual rights against public interests. For example, in *Schrems II* (2020), the CJEU ruled on data transfers to the United States, but also reaffirmed that national supervisory authorities must consider the balance between individuals' rights and the public interest.
+
+### Conclusion
+
+European courts balance the right to be forgotten under GDPR with freedom of expression and the public's interest by considering the specific context and impact of each case. While individuals have a strong right to request data deletion, this is often subject to limitations that protect broader societal values such as free speech and access to information. The nuanced approach taken by courts reflects the complex interplay between privacy rights and public interests in modern digital societies.

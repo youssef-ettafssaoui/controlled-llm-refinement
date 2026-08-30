@@ -1,0 +1,71 @@
+{
+  "question_index": 7,
+  "run_id": 3,
+  "domain": "['Culture']",
+  "split": "public_benchmark",
+  "question": "Create a short, concise summary of the paper based on its abstract.\nInput: Few-shot learning (FSL) is one of the key future steps in machine learning and raises a lot of attention. In this paper, we focus on the FSL problem of dialogue understanding, which contains two closely related tasks: intent detection and slot filling. Dialogue understanding has been proven to benefit a lot from jointly learning the two sub-tasks. However, such joint learning becomes challenging in the few-shot scenarios: on the one hand, the sparsity of samples greatly magnifies the difficulty of modeling the connection between the two tasks; on the other hand, how to jointly learn multiple tasks in the few-shot setting is still less investigated. In response to this, we introduce FewJoint, the first FSL benchmark for joint dialogue understanding. FewJoint provides a new corpus with 59 different dialogue domains from real industrial API and a code platform to ease FSL experiment set-up, which are expected to advance the research of this field. Further, we find that insufficient performance of the few-shot setting often leads to noisy sharing between two sub-task and disturbs joint learning. To tackle this, we guide slot with explicit intent information and propose a novel trust gating mechanism that blocks low-confidence intent information to ensure high quality sharing. Besides, we introduce a Reptile-based meta-learning strategy to achieve better generalization in unseen few-shot domains. In the experiments, the proposed method brings significant improvements on two datasets and achieve new state-of-the-art performance.",
+  "block_seed": 7045,
+  "comparison_seed_requested": 17346,
+  "suite_label": "factorial",
+  "benchmark": "flask_hard",
+  "benchmark_id": "7",
+  "benchmark_source_file": "/Users/yettafssaoui/Desktop/Paretoo/benchmark_cache/flask_hard.jsonl",
+  "benchmark_source_sha256": "9830d65b2a137b9184039850c748f52dde369377a0ae06c00ccb6d464d5ebb48",
+  "benchmark_source_url": "https://raw.githubusercontent.com/kaistAI/FLASK/main/evaluation_set/flask_hard_evaluation.jsonl",
+  "benchmark_protocol": "prompt_set_transfer_with_fixed_blind_rubric;not_the_official_benchmark_judge",
+  "difficulty": "expert level knowledge",
+  "skills": "[\"Factuality\", \"Conciseness\", \"Readability\"]",
+  "config_execution_order": [
+    "Cross Dynamic",
+    "Cross Hard-Cap",
+    "Same Dynamic",
+    "Same Hard-Cap"
+  ],
+  "comparison_seed_effective": 17346,
+  "measurement_round": 1,
+  "measurement_round_audit": [
+    {
+      "round": 1,
+      "seed": 17346,
+      "successful_labels": [
+        "Cross Dynamic",
+        "Cross Hard-Cap",
+        "Direct LLM",
+        "Same Dynamic",
+        "Same Hard-Cap"
+      ],
+      "failures": {}
+    }
+  ],
+  "prefix_audits": [
+    {
+      "evaluator_mode": "cross_model",
+      "dynamic_config": "Cross Dynamic",
+      "hard_cap_config": "Cross Hard-Cap",
+      "dynamic_attempts": 3,
+      "hard_cap_attempts": 8,
+      "compared_attempts": 3,
+      "prefix_match": true,
+      "first_mismatch_iteration": null
+    },
+    {
+      "evaluator_mode": "same_model",
+      "dynamic_config": "Same Dynamic",
+      "hard_cap_config": "Same Hard-Cap",
+      "dynamic_attempts": 4,
+      "hard_cap_attempts": 8,
+      "compared_attempts": 4,
+      "prefix_match": true,
+      "first_mismatch_iteration": null
+    }
+  ],
+  "require_prefix_match": true,
+  "factorial_pairing_strategy": "single_physical_master_trajectory_per_evaluator_mode",
+  "physical_suite_usage": {
+    "total": 51511,
+    "prompt": 38723,
+    "completion": 12788,
+    "calls": 40,
+    "successful_calls": 40
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "question_index": 3,
+  "run_id": 1,
+  "domain": "AI / Machine Learning",
+  "split": "confirmatory",
+  "question": "Describe reinforcement learning from human feedback and its role in aligning large language models. Evaluate reward hacking, sycophancy and the limitations of current alignment approaches.",
+  "block_seed": 3043,
+  "comparison_seed_requested": 13344,
+  "config_execution_order": [
+    "Full",
+    "No Ensemble",
+    "No Regression Guard",
+    "No Strict Eval"
+  ],
+  "comparison_seed_effective": 13344,
+  "measurement_round": 1,
+  "measurement_round_audit": [
+    {
+      "round": 1,
+      "seed": 13344,
+      "successful_labels": [
+        "Direct LLM",
+        "Full",
+        "No Ensemble",
+        "No Regression Guard",
+        "No Strict Eval"
+      ],
+      "failures": {}
+    }
+  ],
+  "physical_suite_usage": {
+    "total": 99798,
+    "prompt": 72754,
+    "completion": 27044,
+    "calls": 58,
+    "successful_calls": 58
+  }
+}

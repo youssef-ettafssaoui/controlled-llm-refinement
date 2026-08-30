@@ -1,0 +1,71 @@
+{
+  "question_index": 47,
+  "run_id": 2,
+  "domain": "['Culture']",
+  "split": "public_benchmark",
+  "question": "In the following chess position, find a checkmate-in-one move.\\n1. d3 d5 2. Bd2 Nf6 3. e3 e5 4. f4 e4 5. d4 Bd7 6. Be2 Bc6 7. Nc3 Bb4 8. h3 Bxc3 9. Bxc3 Qd6 10. Bg4 a5 11. a3 b5 12. Ne2 b4 13. axb4 axb4 14. Rxa8 Bxa8 15. Bd2 Bc6 16. Ng3 Bb5 17. Nf5 Qb6 18. Nxg7+ Kf8 19. Nf5 Rg8 20. Kf2 Nxg4+ 21. hxg4 Qg6 22. Rh4 Nd7 23. g3 Nf6 24. Qh1 Nxg4+ 25. Rxg4 Qxg4 26. Nh4 Qe2+ 27. Kg1 Qxd2 28. Qg2 Qxe3+ 29. Kh2 Qxd4 30. Nf5 Qxb2 31. Qh3 Qxc2+ 32. Kh1 Qd1+ 33. Kh2 Qe2+ 34. Kh1 Qf3+ 35. Kh2 Qf2+ 36. Kh1 Bf1 37. Qh6+ Ke8 38. Ng7+ Rxg7 39. Qxg7",
+  "block_seed": 47044,
+  "comparison_seed_requested": 57345,
+  "suite_label": "factorial",
+  "benchmark": "flask_hard",
+  "benchmark_id": "47",
+  "benchmark_source_file": "/Users/yettafssaoui/Desktop/Paretoo/benchmark_cache/flask_hard.jsonl",
+  "benchmark_source_sha256": "9830d65b2a137b9184039850c748f52dde369377a0ae06c00ccb6d464d5ebb48",
+  "benchmark_source_url": "https://raw.githubusercontent.com/kaistAI/FLASK/main/evaluation_set/flask_hard_evaluation.jsonl",
+  "benchmark_protocol": "prompt_set_transfer_with_fixed_blind_rubric;not_the_official_benchmark_judge",
+  "difficulty": "expert level knowledge",
+  "skills": "[\"Commonsense Understanding\", \"Logical Correctness\", \"Comprehension\"]",
+  "config_execution_order": [
+    "Cross Dynamic",
+    "Cross Hard-Cap",
+    "Same Dynamic",
+    "Same Hard-Cap"
+  ],
+  "comparison_seed_effective": 57345,
+  "measurement_round": 1,
+  "measurement_round_audit": [
+    {
+      "round": 1,
+      "seed": 57345,
+      "successful_labels": [
+        "Cross Dynamic",
+        "Cross Hard-Cap",
+        "Direct LLM",
+        "Same Dynamic",
+        "Same Hard-Cap"
+      ],
+      "failures": {}
+    }
+  ],
+  "prefix_audits": [
+    {
+      "evaluator_mode": "cross_model",
+      "dynamic_config": "Cross Dynamic",
+      "hard_cap_config": "Cross Hard-Cap",
+      "dynamic_attempts": 4,
+      "hard_cap_attempts": 8,
+      "compared_attempts": 4,
+      "prefix_match": true,
+      "first_mismatch_iteration": null
+    },
+    {
+      "evaluator_mode": "same_model",
+      "dynamic_config": "Same Dynamic",
+      "hard_cap_config": "Same Hard-Cap",
+      "dynamic_attempts": 3,
+      "hard_cap_attempts": 8,
+      "compared_attempts": 3,
+      "prefix_match": true,
+      "first_mismatch_iteration": null
+    }
+  ],
+  "require_prefix_match": true,
+  "factorial_pairing_strategy": "single_physical_master_trajectory_per_evaluator_mode",
+  "physical_suite_usage": {
+    "total": 51525,
+    "prompt": 39262,
+    "completion": 12263,
+    "calls": 40,
+    "successful_calls": 40
+  }
+}

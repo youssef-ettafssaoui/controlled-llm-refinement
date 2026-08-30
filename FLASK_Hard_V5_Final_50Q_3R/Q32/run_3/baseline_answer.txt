@@ -1,0 +1,61 @@
+```java
+public class ApplicationReleaseBinding {
+    private String fcLink;
+    private String techStack;
+    private String fcKey;
+    private ApplicationID id;
+    private List<ApplicationReleaseBinding> structure;
+
+    public ApplicationReleaseBinding() {
+        this.structure = new ArrayList<>();
+    }
+
+    public String getFcLink() {
+        return fcLink;
+    }
+
+    public void setFcLink(String fcLink) {
+        this.fcLink = fcLink;
+    }
+
+    public String getTechStack() {
+        return techStack;
+    }
+
+    public void setTechStack(String techStack) {
+        this.techStack = techStack;
+    }
+
+    public String getFcKey() {
+        return fcKey;
+    }
+
+    public void setFcKey(String fcKey) {
+        this.fcKey = fcKey;
+    }
+
+    public ApplicationID getId() {
+        return id;
+    }
+
+    public void setId(ApplicationID id) {
+        this.id = id;
+    }
+
+    public List<ApplicationReleaseBinding> getStructure() {
+        return structure;
+    }
+
+    public void addStructure(ApplicationReleaseBinding newitem) {
+        structure.add(newitem);
+    }
+
+    public String getOutOfServiceByRelease() {
+        return outOfServiceByRelease;
+    }
+
+    public void setOutOfServiceByRelease(String outOfServiceByRelease) {
+        this.outOfServiceByRelease = outOfServiceByRelease;
+    }
+}
+```

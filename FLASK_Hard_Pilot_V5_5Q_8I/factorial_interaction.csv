@@ -1,0 +1,2 @@
+estimand,statistical_unit,n_questions,mean_interaction,wilcoxon_stat,p_value_two_sided,note,cohens_dz,rank_biserial_r,ci95_low,ci95_high
+(Cross Dynamic - Same Dynamic) - (Cross Hard-Cap - Same Hard-Cap),question_mean_across_runs,5,-0.020499999999999984,4.0,0.875,,-0.17093723302001673,-0.2,-0.11649999999999998,0.07000000000000002

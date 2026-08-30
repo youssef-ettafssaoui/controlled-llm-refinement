@@ -1,0 +1,42 @@
+Modern software supply-chain attacks exploit vulnerabilities in third-party software or services to compromise a system. Two prominent examples are the SolarWinds hack and the Log4Shell vulnerability.
+
+### SolarWinds Attack
+
+**Technical Mitigation:**
+The SolarWinds attack targeted the Orion Platform, which is widely used by organizations for network monitoring. The attackers injected malicious code into updates of the software, allowing them to gain access to affected systems. To mitigate such attacks:
+- **Code Signing:** Ensure all third-party components are signed and verified.
+- **Dependency Management:** Regularly update dependencies and monitor for known vulnerabilities.
+- **Network Segmentation:** Limit the spread of malware by isolating critical systems.
+
+**Organizational Mitigation:**
+- **Vendor Risk Assessment:** Conduct thorough risk assessments before integrating new vendors or software into your environment.
+- **Incident Response Plan:** Develop a robust incident response plan to quickly detect and mitigate supply-chain attacks.
+- **Third-Party Audits:** Regularly audit third-party vendors for security practices.
+
+### Log4Shell (CVE-2021-44228)
+
+**Technical Mitigation:**
+Log4Shell is a critical vulnerability in the Apache Log4j logging library, which can be exploited to execute arbitrary code. To mitigate this:
+- **Patch Management:** Apply patches and updates as soon as they become available.
+- **Logging Configuration:** Configure logging to minimize potential impact if an attacker gains access.
+
+**Organizational Mitigation:**
+- **Dependency Tracking:** Maintain a detailed inventory of all third-party components used in your software stack.
+- **Security Training:** Educate developers about the importance of secure coding practices and the risks associated with third-party libraries.
+- **Continuous Monitoring:** Implement continuous monitoring tools to detect unusual activity or unauthorized access.
+
+### General Mitigation Strategies
+
+1. **Vendor Management:**
+   - Establish clear vendor management policies to ensure that all third-party components are vetted for security.
+   
+2. **Security Audits and Penetration Testing:**
+   - Regularly conduct security audits and penetration testing of both internal systems and third-party software.
+
+3. **Incident Response Plan:**
+   - Develop and maintain an incident response plan that includes procedures for identifying, containing, and mitigating supply-chain attacks.
+
+4. **Supply-Chain Security Frameworks:**
+   - Adopt frameworks such as the National Institute of Standards and Technology (NIST) Supply Chain Risk Management Framework to guide security practices.
+
+In conclusion, while both SolarWinds and Log4Shell highlight the critical nature of software supply-chain security, a combination of technical and organizational mitigations can significantly reduce the risk of such attacks. Regular updates, robust vendor management, and proactive security measures are essential in protecting against modern supply-chain threats.

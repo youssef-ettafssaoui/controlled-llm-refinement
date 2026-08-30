@@ -1,0 +1,34 @@
+### Central-Bank Rates and Their Effects
+
+#### Inflation
+Central bank interest rates directly influence inflation through the quantity theory of money (QTM). According to this theory, an increase in the money supply leads to higher prices if demand for goods remains constant. When central banks raise interest rates, borrowing becomes more expensive, reducing consumer spending and investment, which can dampen inflationary pressures. Conversely, lowering interest rates makes borrowing cheaper, stimulating spending and potentially leading to higher inflation.
+
+#### Unemployment
+The relationship between interest rates and unemployment is often described by the Phillips curve, which suggests an inverse relationship between inflation and unemployment in the short term. Lowering interest rates can stimulate economic activity, reducing unemployment as businesses expand and hire more workers. However, this relationship is not always stable or direct, and other factors such as structural changes in the economy also play a role.
+
+#### Exchange Rates
+Central bank interest rates affect exchange rates through the interest rate parity (IRP) theory. Higher domestic interest rates make holding domestic currency more attractive to foreign investors, increasing demand for that currency and potentially raising its value. Lower interest rates can lead to depreciation of the domestic currency as foreign investors seek higher returns elsewhere.
+
+### Quantitative Easing After 2008
+
+Quantitative easing (QE) is a monetary policy tool where central banks purchase large quantities of government bonds or other securities from commercial banks, thereby increasing the money supply and lowering long-term interest rates. After the 2008 financial crisis, major central banks like the Federal Reserve in the U.S., the Bank of England, and the European Central Bank implemented QE programs to stimulate their economies.
+
+- **Impact on Inflation**: Initially, QE was expected to increase inflation by boosting aggregate demand. However, its direct impact on inflation has been mixed; while some countries saw modest increases, others experienced little change.
+  
+- **Impact on Unemployment**: By supporting financial markets and encouraging lending, QE helped stabilize the economy and supported employment levels. However, the effectiveness in reducing unemployment was limited due to structural factors.
+
+- **Impact on Exchange Rates**: QE programs often led to depreciation of domestic currencies as investors sought higher returns elsewhere, potentially making exports more competitive but also increasing import prices.
+
+### Quantitative Easing During COVID-19
+
+During the 2020 global pandemic, central banks again turned to QE and other unconventional monetary policies. The primary goals were to support financial stability, maintain liquidity in markets, and provide economic stimulus.
+
+- **Inflation**: The immediate impact on inflation was uncertain due to widespread lockdowns and reduced economic activity. However, as economies reopened, concerns about inflationary pressures began to rise.
+  
+- **Unemployment**: QE helped stabilize financial markets and supported credit flows, which indirectly supported employment by maintaining business operations and preventing layoffs.
+
+- **Exchange Rates**: The effects varied; for instance, the U.S. dollar weakened due to increased liquidity, while other currencies strengthened as investors sought safe havens.
+
+### Evaluation
+
+Quantitative easing has been a critical tool in managing economic crises but its effectiveness can be limited by structural factors and market conditions. While it can provide short-term stability and support, long-term solutions often require broader economic reforms and policies addressing underlying issues such as productivity growth and labor market flexibility.

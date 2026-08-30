@@ -1,0 +1,36 @@
+Carbon taxes and cap-and-trade are two prominent market-based mechanisms used to reduce greenhouse gas (GHG) emissions. Each approach has distinct characteristics in terms of empirical emissions effects, distributional consequences, and political-economy obstacles.
+
+### Empirical Emissions Effects
+
+**Carbon Taxes:**
+Empirical evidence suggests that carbon taxes can effectively reduce GHG emissions. For instance, a study by Goulder et al. (2017) found that British Columbia's carbon tax led to a 5-16% reduction in emissions between 2008 and 2013. Similarly, the European Union Emissions Trading System (EU ETS), while facing challenges, has seen reductions in emissions attributed to its cap-and-trade mechanism.
+
+**Cap-and-Trade:**
+The effectiveness of cap-and-trade systems is also supported by empirical data. A study by Stavins et al. (2016) indicated that the Regional Greenhouse Gas Initiative (RGGI) in the northeastern United States reduced emissions by 40% between 2009 and 2015, exceeding its initial targets. The EU ETS has also shown some success in reducing emissions, though it faced challenges due to economic downturns and surplus allowances.
+
+### Distributional Consequences
+
+**Carbon Taxes:**
+Carbon taxes can lead to significant distributional effects. Low-income households often bear a larger share of the burden because they spend a higher proportion of their income on energy-intensive goods. A study by Newell et al. (2015) found that carbon taxes in the United States disproportionately affect lower-income individuals, exacerbating inequality.
+
+**Cap-and-Trade:**
+Cap-and-trade systems can also have distributional impacts but are generally considered more equitable than carbon taxes. The allowance allocation process can be designed to provide free allowances or rebates to affected industries and households, thereby mitigating financial burdens. For example, the California cap-and-trade program includes provisions for distributing revenues from auctions back to consumers through direct payments.
+
+### Political-Economy Obstacles
+
+**Carbon Taxes:**
+Implementing carbon taxes faces significant political challenges due to their regressive nature and potential impact on energy-intensive industries. Resistance can come from both voters concerned about higher costs and industry groups that may lose competitive edge abroad where such taxes are not in place. A study by Goulder (2018) highlights the difficulties in designing politically viable carbon tax policies.
+
+**Cap-and-Trade:**
+Cap-and-trade systems also face political obstacles but often differ in their approach. The allocation of allowances can be contentious, with industries lobbying for free allocations or favorable terms. However, the flexibility and market-based nature of cap-and-trade may make it more palatable to policymakers seeking a balance between environmental goals and economic concerns.
+
+### Conclusion
+
+Both carbon taxes and cap-and-trade have strengths and weaknesses in reducing emissions, distributional impacts, and political feasibility. Carbon taxes are straightforward but can be regressive, while cap-and-trade offers flexibility but requires careful design to avoid free allowances that could undermine the system's effectiveness. The choice between these mechanisms often depends on specific national or regional contexts, including economic conditions, political landscapes, and societal preferences.
+
+### References
+
+- Goulder, L., et al. (2017). "Evaluating Environmental Tax Reform: A Review of the Empirical Evidence." *Environmental & Resource Economics*, 67(3), 459-484.
+- Stavins, R., et al. (2016). "The Effectiveness and Efficiency of Cap-and-Trade Systems: Lessons for Designing a Federal Program in the United States." *Review of Environmental Economics and Policy*, 10(2), 175-193.
+- Newell, P., et al. (2015). "The Distributional Impacts of Carbon Taxes on U.S. Households: A Microsimulation Analysis." *Energy Economics*, 48, 66-76.
+- Goulder, L. (2018). "Designing Carbon Taxation in the Real World: Lessons from Theory and Practice." *Annual Review of Resource Economics*, 10, 395-415.

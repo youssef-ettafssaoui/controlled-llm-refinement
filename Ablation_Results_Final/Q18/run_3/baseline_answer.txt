@@ -1,0 +1,32 @@
+P versus NP is a fundamental question in computational complexity theory that asks whether every problem whose solution can be quickly verified by a computer can also be quickly solved by a computer. More formally:
+
+- **P (Polynomial Time)**: The class of decision problems solvable by a deterministic Turing machine in polynomial time.
+- **NP (Nondeterministic Polynomial Time)**: The class of decision problems for which a given solution can be verified as correct in polynomial time.
+
+The question P vs NP is whether these two classes are equal. If P = NP, then every problem whose solutions can be checked quickly can also be solved quickly. Conversely, if P ≠ NP, there exist problems that are inherently harder to solve than to verify.
+
+### Implications for Cryptography and Algorithm Design
+
+- **Cryptography**: Many cryptographic systems rely on the assumption that certain problems are hard to solve but easy to verify. For instance, public-key cryptography (like RSA) depends on the difficulty of factoring large integers. If P = NP, this would imply that all such problems can be solved efficiently, potentially rendering many current cryptographic schemes insecure.
+
+- **Algorithm Design**: The distinction between P and NP has significant implications for algorithm design. Problems in NP but not known to be in P are often good candidates for approximation algorithms or heuristics because exact solutions might be computationally infeasible.
+
+### Evidence for P Not Equal to NP
+
+There is no definitive proof that P ≠ NP, but there is substantial evidence and theoretical arguments supporting this hypothesis:
+
+- **Theoretical Arguments**: Many problems have been shown to be NP-complete (e.g., the Boolean satisfiability problem), meaning they are as hard as any other problem in NP. If one such problem can be solved in polynomial time, then all NP problems can.
+
+- **Empirical Evidence**: No polynomial-time algorithms have been found for known NP-hard problems despite extensive efforts and theoretical advancements.
+
+### Barriers to Proving P vs NP
+
+Three major barriers to proving P ≠ NP are:
+
+1. **Relativization Barrier**: This barrier shows that certain proof techniques (like diagonalization) cannot be used to separate P from NP because they can also fail when relativized, meaning there exist oracles relative to which P = NP and others where P ≠ NP.
+
+2. **Natural-Proofs Barrier**: This barrier suggests that any proof of P ≠ NP must use properties that are not "natural" in the sense that they do not distinguish between random functions and pseudorandom functions. Natural proofs have been shown to be unable to separate complexity classes under certain assumptions about one-way functions.
+
+3. **Algebrization Barrier**: This barrier extends the relativization and natural-proofs barriers by considering algebraic methods. It shows that techniques that work over the integers may fail when applied over other fields, indicating that new approaches are needed to resolve P vs NP.
+
+In summary, while there is no proof that P ≠ NP, extensive theoretical work and practical evidence suggest this possibility. The barriers mentioned indicate the complexity of proving such a fundamental result in computational theory.

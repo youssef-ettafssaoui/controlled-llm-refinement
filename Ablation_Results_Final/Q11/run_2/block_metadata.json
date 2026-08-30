@@ -1,0 +1,38 @@
+{
+  "question_index": 11,
+  "run_id": 2,
+  "domain": "Law / Governance",
+  "split": "confirmatory",
+  "question": "Analyze the GDPR right to be forgotten and its tension with expression and public-interest information, including how European courts balance the rights.",
+  "block_seed": 11044,
+  "comparison_seed_requested": 21345,
+  "config_execution_order": [
+    "No Strict Eval",
+    "No Ensemble",
+    "Full",
+    "No Regression Guard"
+  ],
+  "comparison_seed_effective": 21345,
+  "measurement_round": 1,
+  "measurement_round_audit": [
+    {
+      "round": 1,
+      "seed": 21345,
+      "successful_labels": [
+        "Direct LLM",
+        "Full",
+        "No Ensemble",
+        "No Regression Guard",
+        "No Strict Eval"
+      ],
+      "failures": {}
+    }
+  ],
+  "physical_suite_usage": {
+    "total": 98808,
+    "prompt": 72089,
+    "completion": 26719,
+    "calls": 58,
+    "successful_calls": 58
+  }
+}

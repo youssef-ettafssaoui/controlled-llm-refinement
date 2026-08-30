@@ -1,0 +1,26 @@
+benchmark,skill,config,final_score_mean,final_score_std,n_questions
+flask_hard,Completeness,Cross Dynamic,0.8375,0.12374368670764585,2
+flask_hard,Completeness,Cross Hard-Cap,0.8125,0.15909902576697324,2
+flask_hard,Completeness,Direct LLM,0.7,0.07071067811865478,2
+flask_hard,Completeness,Same Dynamic,0.64375,0.00883883476483193,2
+flask_hard,Completeness,Same Hard-Cap,0.65,0.0,2
+flask_hard,Comprehension,Cross Dynamic,0.73125,0.1546164609606623,4
+flask_hard,Comprehension,Cross Hard-Cap,0.6875,0.17139136501002614,4
+flask_hard,Comprehension,Direct LLM,0.6,0.12909944487358055,4
+flask_hard,Comprehension,Same Dynamic,0.690625,0.07456470903405538,4
+flask_hard,Comprehension,Same Hard-Cap,0.6937500000000001,0.07180703308172538,4
+flask_hard,Factuality,Cross Dynamic,0.725,0.18874586088176878,3
+flask_hard,Factuality,Cross Hard-Cap,0.6833333333333332,0.2096624270901521,3
+flask_hard,Factuality,Direct LLM,0.5833333333333334,0.15275252316519466,3
+flask_hard,Factuality,Same Dynamic,0.7041666666666666,0.08508574106942561,3
+flask_hard,Factuality,Same Hard-Cap,0.7083333333333334,0.08036375634160797,3
+flask_hard,Logical Efficiency,Cross Dynamic,0.725,0.03535533905932741,2
+flask_hard,Logical Efficiency,Cross Hard-Cap,0.6375,0.08838834764831845,2
+flask_hard,Logical Efficiency,Direct LLM,0.55,0.1414213562373095,2
+flask_hard,Logical Efficiency,Same Dynamic,0.6625000000000001,0.017677669529663743,2
+flask_hard,Logical Efficiency,Same Hard-Cap,0.6625000000000001,0.017677669529663743,2
+flask_hard,Readability,Cross Dynamic,0.55,,1
+flask_hard,Readability,Cross Hard-Cap,0.55,,1
+flask_hard,Readability,Direct LLM,0.55,,1
+flask_hard,Readability,Same Dynamic,0.8,,1
+flask_hard,Readability,Same Hard-Cap,0.8,,1

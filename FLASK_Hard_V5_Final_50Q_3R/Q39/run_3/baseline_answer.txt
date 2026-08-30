@@ -1,0 +1,12 @@
+The decision for the self-driving car in this scenario involves weighing the ethical implications of different outcomes. The key factors are the number of lives at risk and the nature of those lives.
+
+1. **Number of Lives**: Swerving would result in the death of one pregnant woman, while continuing would result in the death of one dog. Ethically, the value of human life is generally considered to be greater than that of animal life.
+
+2. **Nature of Lives**: The death of a pregnant woman would also result in the potential loss of a future human life, adding an additional layer of ethical complexity.
+
+Given these factors, many ethical frameworks would suggest that the car should swerve to avoid the dog, as this would result in the lesser overall harm. However, this decision is not universally agreed upon, and different ethical theories might lead to different conclusions.
+
+- **Utilitarian Perspective**: This approach seeks to maximize overall well-being. Here, the death of the pregnant woman could be seen as a greater loss, as it includes the potential loss of a future life. Thus, from a utilitarian standpoint, swerving might be the ethical choice.
+- **Deontological Perspective**: This approach focuses on the rules and duties. Some deontologists might argue that the car should not deliberately harm any living being, even if one human life is at stake. This could lead to the decision to continue, as swerving would be seen as actively choosing to harm the dog.
+
+In conclusion, while the utilitarian perspective might suggest swerving, the deontological perspective could support continuing. The decision ultimately depends on the ethical framework being applied.

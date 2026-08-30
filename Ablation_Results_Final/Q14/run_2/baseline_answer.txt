@@ -1,0 +1,18 @@
+Central-bank interest rates have significant effects on inflation, unemployment, and exchange rates:
+
+Inflation:
+Raising interest rates typically reduces inflation by making borrowing more expensive, which can decrease spending and investment. Lower interest rates may stimulate economic activity but could also lead to higher inflation if demand outpaces supply.
+
+Unemployment:
+Lower interest rates encourage borrowing for both consumers and businesses, potentially boosting consumption and investment. This can reduce unemployment by increasing job creation. Higher rates may slow the economy, leading to increased unemployment in some sectors.
+
+Exchange Rates:
+Central bank rate changes affect exchange rates through various channels. Higher domestic interest rates make a currency more attractive to foreign investors, potentially appreciating its value. Conversely, lower rates may depreciate a currency. Additionally, expectations of future rate changes can influence current exchange rates.
+
+Quantitative Easing (QE) after 2008 and during the COVID-19 pandemic:
+Quantitative easing involves central banks purchasing large quantities of government bonds or other securities to lower long-term interest rates and increase money supply. After the 2008 financial crisis, QE was used to support financial markets, reduce borrowing costs, and stimulate economic activity. During the 2020-21 pandemic, QE was employed again to maintain liquidity in financial markets and encourage lending.
+
+Effects of QE:
+QE typically leads to lower long-term interest rates, which can boost asset prices and consumption. However, it may also contribute to higher inflation expectations over time if money supply growth exceeds economic activity. The impact on exchange rates is mixed but often results in a weaker domestic currency due to increased money supply.
+
+In summary, central-bank rate adjustments aim to balance economic growth with price stability, employment levels, and financial market health. QE has been used as an unconventional tool during crises to support economies, though its long-term effects remain subject to debate among economists.

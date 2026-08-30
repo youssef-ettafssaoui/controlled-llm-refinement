@@ -1,0 +1,21 @@
+domain,config,final_score_mean,final_score_std,n_questions
+"['Coding', 'Technology']",Cross Dynamic,0.925,,1
+"['Coding', 'Technology']",Cross Hard-Cap,0.925,,1
+"['Coding', 'Technology']",Direct LLM,0.75,,1
+"['Coding', 'Technology']",Same Dynamic,0.75,,1
+"['Coding', 'Technology']",Same Hard-Cap,0.65,,1
+"['Math', 'Technology']",Cross Dynamic,0.7,,1
+"['Math', 'Technology']",Cross Hard-Cap,0.575,,1
+"['Math', 'Technology']",Direct LLM,0.45,,1
+"['Math', 'Technology']",Same Dynamic,0.6,,1
+"['Math', 'Technology']",Same Hard-Cap,0.6,,1
+['Math'],Cross Dynamic,0.6125,,1
+['Math'],Cross Hard-Cap,0.79,,1
+['Math'],Direct LLM,0.5,,1
+['Math'],Same Dynamic,0.5125,,1
+['Math'],Same Hard-Cap,0.5125,,1
+"['Technology', 'Coding']",Cross Dynamic,0.65,0.14142135623730948,2
+"['Technology', 'Coding']",Cross Hard-Cap,0.625,0.10606601717798207,2
+"['Technology', 'Coding']",Direct LLM,0.6000000000000001,0.0707106781186547,2
+"['Technology', 'Coding']",Same Dynamic,0.7,0.0707106781186547,2
+"['Technology', 'Coding']",Same Hard-Cap,0.7,0.0707106781186547,2

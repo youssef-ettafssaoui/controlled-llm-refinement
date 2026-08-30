@@ -1,0 +1,34 @@
+Privity of contract is a fundamental principle in common law that restricts the enforcement of contractual obligations to the parties who have entered into the agreement. Historically, this meant that third parties had no direct rights or remedies under a contract unless they were explicitly included as parties within it.
+
+### Common Law Framework
+
+1. **Historical Context**: Under traditional common law, third-party rights were severely limited. For instance, in *Balfour v Balfour* (1919), the court held that a husband's promise to pay his wife an allowance was not enforceable by her as a third party because she was not a party to the contract.
+
+2. **Enforcement of Contracts**: Third parties could only benefit from a contract if they were specifically named or included within it. This exclusionary nature of contracts meant that any rights or obligations arising under them were confined strictly between the contracting parties.
+
+### The UK Contracts (Rights of Third Parties) Act 1999
+
+The 1999 Act was introduced to address these limitations by allowing third parties to enforce certain types of contractual provisions. Specifically, the Act provides that a person who is not a party to a contract may have rights under it if:
+
+- The contract expressly or impliedly confers a benefit on them (Section 1).
+- The contract does not provide that its terms are to be enforceable only by or against the parties to it (Section 2).
+
+### Changes and Impact
+
+1. **Expansion of Third-Party Rights**: The Act significantly expanded third-party rights, enabling individuals who were not part of a contract to benefit from certain provisions within it. This has been particularly useful in areas such as consumer protection, employment law, and environmental agreements.
+
+2. **Implied Terms and Benefits**: The inclusion of implied terms under Section 1 allows for the creation of benefits that can be enforced by third parties, even if not explicitly stated in the contract. For example, a customer could potentially enforce an implied term regarding safety standards provided in a service agreement.
+
+### Remaining Limits
+
+Despite these changes, several limitations persist:
+
+1. **Express Terms**: The Act does not apply to contracts where all terms are expressly made unenforceable by third parties (Section 2). This means that if the contract explicitly states that no third-party rights will be granted, such provisions remain unaffected.
+
+2. **Nature of Benefits**: Not all benefits conferred under a contract can be enforced by third parties. The Act only applies to those benefits that are capable of being assigned or transferred (Section 3(1)). This excludes certain types of personal services and other non-assignable rights.
+
+3. **Scope of Application**: The Act primarily addresses commercial contracts, which may exclude residential leases, family agreements, and some employment contracts where specific statutory protections apply.
+
+4. **Judicial Interpretation**: While the Act has broadened third-party rights, courts still retain significant discretion in interpreting what constitutes a benefit under Section 1. This can lead to varying interpretations depending on the context of each case.
+
+In summary, while the UK Contracts (Rights of Third Parties) Act 1999 significantly expanded the scope for third parties to enforce certain contractual provisions, it remains subject to several limitations that continue to restrict its application in specific contexts and types of contracts.

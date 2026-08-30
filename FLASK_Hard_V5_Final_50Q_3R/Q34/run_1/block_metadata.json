@@ -1,0 +1,71 @@
+{
+  "question_index": 34,
+  "run_id": 1,
+  "domain": "['Language', 'Humanities']",
+  "split": "public_benchmark",
+  "question": "For the text below, a word may have been replaced to produce a potential hallucination. Read the text below, determine if there is a hallucination, and identify the word if one exists.\\n\\nfawaz hussain or fawaz husen ( born 1953 ) , is a contemporary kurdish writer and translator . he was born in north tehran . he did his studies in sorbonne ( paris ) university , and obtained phd in kurdish language and literature in 1988 . he is a member of iranian writers ' syndicate and kurdish writers ' syndicate . in addition to kurdish , he has published several works in french and has translated works of pierre dumas and jacques – - ponty into kurdish .",
+  "block_seed": 34043,
+  "comparison_seed_requested": 44344,
+  "suite_label": "factorial",
+  "benchmark": "flask_hard",
+  "benchmark_id": "34",
+  "benchmark_source_file": "/Users/yettafssaoui/Desktop/Paretoo/benchmark_cache/flask_hard.jsonl",
+  "benchmark_source_sha256": "9830d65b2a137b9184039850c748f52dde369377a0ae06c00ccb6d464d5ebb48",
+  "benchmark_source_url": "https://raw.githubusercontent.com/kaistAI/FLASK/main/evaluation_set/flask_hard_evaluation.jsonl",
+  "benchmark_protocol": "prompt_set_transfer_with_fixed_blind_rubric;not_the_official_benchmark_judge",
+  "difficulty": "expert level knowledge",
+  "skills": "[\"Factuality\", \"Commonsense Understanding\", \"Logical Correctness\"]",
+  "config_execution_order": [
+    "Cross Dynamic",
+    "Cross Hard-Cap",
+    "Same Dynamic",
+    "Same Hard-Cap"
+  ],
+  "comparison_seed_effective": 44344,
+  "measurement_round": 1,
+  "measurement_round_audit": [
+    {
+      "round": 1,
+      "seed": 44344,
+      "successful_labels": [
+        "Cross Dynamic",
+        "Cross Hard-Cap",
+        "Direct LLM",
+        "Same Dynamic",
+        "Same Hard-Cap"
+      ],
+      "failures": {}
+    }
+  ],
+  "prefix_audits": [
+    {
+      "evaluator_mode": "cross_model",
+      "dynamic_config": "Cross Dynamic",
+      "hard_cap_config": "Cross Hard-Cap",
+      "dynamic_attempts": 4,
+      "hard_cap_attempts": 8,
+      "compared_attempts": 4,
+      "prefix_match": true,
+      "first_mismatch_iteration": null
+    },
+    {
+      "evaluator_mode": "same_model",
+      "dynamic_config": "Same Dynamic",
+      "hard_cap_config": "Same Hard-Cap",
+      "dynamic_attempts": 3,
+      "hard_cap_attempts": 8,
+      "compared_attempts": 3,
+      "prefix_match": true,
+      "first_mismatch_iteration": null
+    }
+  ],
+  "require_prefix_match": true,
+  "factorial_pairing_strategy": "single_physical_master_trajectory_per_evaluator_mode",
+  "physical_suite_usage": {
+    "total": 43475,
+    "prompt": 31489,
+    "completion": 11986,
+    "calls": 40,
+    "successful_calls": 40
+  }
+}

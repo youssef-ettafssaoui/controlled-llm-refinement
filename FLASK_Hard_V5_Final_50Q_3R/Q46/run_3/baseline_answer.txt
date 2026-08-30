@@ -1,0 +1,43 @@
+To find the electric field at a distance of 1.252 cm from the central axis of a long non-conducting cylinder with a charge density \(\rho = \alpha r\) (where \(\alpha = 6.44 \, \text{C/m}^4\)), and a concentric hollow metallic cylindrical shell, we can use Gauss's Law.
+
+Gauss's Law states:
+\[
+\oint \mathbf{E} \cdot d\mathbf{A} = \frac{Q_{\text{enc}}}{\epsilon_0}
+\]
+where \(\mathbf{E}\) is the electric field, \(d\mathbf{A}\) is the differential area element, \(Q_{\text{enc}}\) is the charge enclosed by the Gaussian surface, and \(\epsilon_0\) is the permittivity of free space (\(\epsilon_0 \approx 8.854 \times 10^{-12} \, \text{C}^2/\text{N}\cdot\text{m}^2\)).
+
+For a cylindrical Gaussian surface of radius \(r = 1.252 \, \text{cm} = 0.01252 \, \text{m}\), the charge enclosed \(Q_{\text{enc}}\) can be found by integrating the charge density \(\rho\) over the volume enclosed by the Gaussian surface:
+\[
+Q_{\text{enc}} = \int \rho \, dV = \int_0^r \int_0^{2\pi} \int_0^L \alpha r' \, r' \, dr' \, d\theta \, dz = 2\pi \alpha \int_0^r r'^2 \, dr' \int_0^L dz
+\]
+\[
+Q_{\text{enc}} = 2\pi \alpha \left[ \frac{r'^3}{3} \right]_0^r L = \frac{2\pi \alpha r^3 L}{3}
+\]
+\[
+Q_{\text{enc}} = \frac{2\pi (6.44 \, \text{C/m}^4) (0.01252 \, \text{m})^3 L}{3}
+\]
+
+Using Gauss's Law, the electric field \(E\) at radius \(r\) is:
+\[
+E \cdot 2\pi r L = \frac{Q_{\text{enc}}}{\epsilon_0} = \frac{\frac{2\pi (6.44 \, \text{C/m}^4) (0.01252 \, \text{m})^3 L}{3}}{\epsilon_0}
+\]
+\[
+E = \frac{Q_{\text{enc}}}{2\pi r L \epsilon_0} = \frac{\frac{2\pi (6.44 \, \text{C/m}^4) (0.01252 \, \text{m})^3 L}{3}}{2\pi r L \epsilon_0}
+\]
+\[
+E = \frac{(6.44 \, \text{C/m}^4) (0.01252 \, \text{m})^3}{3 \epsilon_0 r}
+\]
+\[
+E = \frac{(6.44 \, \text{C/m}^4) (1.573 \times 10^{-5} \, \text{m}^3)}{3 \times 8.854 \times 10^{-12} \, \text{C}^2/\text{N}\cdot\text{m}^2 \times 0.01252 \, \text{m}}
+\]
+\[
+E \approx \frac{1.013 \times 10^{-4} \, \text{C/m}^3}{3 \times 8.854 \times 10^{-12} \, \text{C}^2/\text{N}\cdot\text{m}^2 \times 0.01252 \, \text{m}}
+\]
+\[
+E \approx \frac{1.013 \times 10^{-4}}{3.457 \times 10^{-13}} \, \text{N/C}
+\]
+\[
+E \approx 2.93 \times 10^8 \, \text{N/C}
+\]
+
+Thus, the most useful formula for finding the electric field at 1.252 cm from the central axis is Gauss's Law.

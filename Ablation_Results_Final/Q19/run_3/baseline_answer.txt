@@ -1,0 +1,13 @@
+The CAP theorem states that a distributed system can exhibit at most two out of three desirable properties: Consistency (C), Availability (A), and Partition Tolerance (P). This means any distributed system must choose which pair of these properties to prioritize.
+
+1. **Amazon DynamoDB**:
+   - **Consistency**: DynamoDB provides strong consistency for eventually consistent reads, but it prioritizes availability over strict consistency in the face of network partitions.
+   - **Availability**: It ensures high availability by replicating data across multiple Availability Zones (AZs) within a region to minimize downtime and ensure that requests are served even if some nodes fail or become partitioned from others.
+   - **Partition Tolerance**: DynamoDB is designed to handle network partitions robustly, ensuring that it can continue operating with partial failures of its underlying infrastructure.
+
+2. **Google Spanner**:
+   - **Consistency**: Spanner achieves strong consistency through a distributed timestamp protocol and a two-phase commit mechanism, which ensures linearizability—a form of strong consistency.
+   - **Availability**: While Spanner prioritizes consistency, it also maintains high availability by using a global distributed system that can span multiple data centers. It uses an advanced distributed algorithm to maintain consistent views across the network.
+   - **Partition Tolerance**: Spanner is built with partition tolerance in mind, ensuring that the system remains operational even if some nodes fail or are partitioned from others.
+
+In summary, both DynamoDB and Spanner navigate the CAP theorem by balancing consistency and availability while maintaining partition tolerance. DynamoDB emphasizes availability over strict consistency, whereas Spanner prioritizes strong consistency but still ensures high availability through its distributed architecture.

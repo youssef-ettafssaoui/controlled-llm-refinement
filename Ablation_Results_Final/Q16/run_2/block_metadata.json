@@ -1,0 +1,38 @@
+{
+  "question_index": 16,
+  "run_id": 2,
+  "domain": "Philosophy / Ethics",
+  "split": "confirmatory",
+  "question": "Examine arguments for and against moral realism and how the debate affects moral reasoning in applied contexts such as AI alignment.",
+  "block_seed": 16044,
+  "comparison_seed_requested": 26345,
+  "config_execution_order": [
+    "Full",
+    "No Regression Guard",
+    "No Ensemble",
+    "No Strict Eval"
+  ],
+  "comparison_seed_effective": 26345,
+  "measurement_round": 1,
+  "measurement_round_audit": [
+    {
+      "round": 1,
+      "seed": 26345,
+      "successful_labels": [
+        "Direct LLM",
+        "Full",
+        "No Ensemble",
+        "No Regression Guard",
+        "No Strict Eval"
+      ],
+      "failures": {}
+    }
+  ],
+  "physical_suite_usage": {
+    "total": 116518,
+    "prompt": 84080,
+    "completion": 32438,
+    "calls": 70,
+    "successful_calls": 70
+  }
+}

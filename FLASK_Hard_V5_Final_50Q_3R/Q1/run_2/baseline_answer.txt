@@ -1,0 +1,16 @@
+```latex
+\documentclass{article}
+\usepackage{chessboard}
+
+\begin{document}
+
+% Define the FEN string
+\def\FEN{rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1}
+
+% Draw the chessboard
+\chessboard[\FEN]
+
+\end{document}
+```
+
+This LaTeX code uses the `chessboard` package to draw a chessboard based on the FEN notation provided. The FEN string `rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1` is defined and then passed to the `\chessboard` command to render the board.

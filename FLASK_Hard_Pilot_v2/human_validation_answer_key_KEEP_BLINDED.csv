@@ -1,0 +1,11 @@
+question_index,run_id,config,answer_id
+1,1,Direct LLM,739af5cdc926f75f
+1,1,Same Hard-Cap,7f800f1b70ae5759
+1,1,Cross Hard-Cap,ef840b3564f6b829
+1,1,Cross Dynamic,13dda617e4c56377
+1,1,Same Dynamic,f0daff9b7b0814a4
+2,1,Direct LLM,b0938fa092b22ea6
+2,1,Same Dynamic,e489aac21d1e2db5
+2,1,Cross Dynamic,ef3bb4e31f808799
+2,1,Cross Hard-Cap,b3b91fd16f2cc566
+2,1,Same Hard-Cap,2fb3b1eaf67002d2

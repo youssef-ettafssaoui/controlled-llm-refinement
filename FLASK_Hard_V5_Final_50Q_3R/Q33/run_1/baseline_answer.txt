@@ -1,0 +1,24 @@
+To find the electric field at the origin due to a line of charge with a linear charge density \(\lambda = \lambda_0 \frac{x_0}{x}\), the most useful physics formula is the integral form of Gauss's law or the direct integration of the electric field contributions from infinitesimal charge elements.
+
+The electric field \(E\) at a point due to a continuous charge distribution can be found by integrating the contributions from all infinitesimal charge elements \(dq\). For a line of charge along the x-axis, the infinitesimal charge element \(dq\) is given by \(dq = \lambda(x') dx'\), where \(x'\) is the position along the x-axis.
+
+The electric field \(dE\) due to an infinitesimal charge element \(dq\) at a distance \(r\) from the point of interest is given by:
+\[ dE = \frac{1}{4\pi\epsilon_0} \frac{dq}{r^2} \]
+
+For a point on the y-axis (at the origin), the distance \(r\) from any point \(x'\) on the x-axis is \(|x'|\), and since we are considering the y-axis, the electric field contributions are along the y-axis, so we use the y-component of the electric field:
+\[ dE_y = \frac{1}{4\pi\epsilon_0} \frac{dq}{(x')^2} \sin\theta \]
+
+Since \(\sin\theta = 1\) for the y-axis, the expression simplifies to:
+\[ dE_y = \frac{1}{4\pi\epsilon_0} \frac{dq}{(x')^2} = \frac{1}{4\pi\epsilon_0} \frac{\lambda(x') dx'}{(x')^2} = \frac{1}{4\pi\epsilon_0} \frac{\lambda_0 x_0 dx'}{x'^2} \]
+
+Substituting \(\lambda = \lambda_0 \frac{x_0}{x'}\) into the equation:
+\[ dE_y = \frac{1}{4\pi\epsilon_0} \frac{\lambda_0 x_0 dx'}{x'^2} = \frac{\lambda_0 x_0}{4\pi\epsilon_0} \frac{dx'}{x'^2} \]
+
+Integrating from \(x_0\) to \(\infty\):
+\[ E_y = \int_{x_0}^{\infty} \frac{\lambda_0 x_0}{4\pi\epsilon_0} \frac{dx'}{x'^2} \]
+
+This integral can be evaluated as:
+\[ E_y = \frac{\lambda_0 x_0}{4\pi\epsilon_0} \int_{x_0}^{\infty} \frac{dx'}{x'^2} = \frac{\lambda_0 x_0}{4\pi\epsilon_0} \left[ -\frac{1}{x'} \right]_{x_0}^{\infty} = \frac{\lambda_0 x_0}{4\pi\epsilon_0} \left( 0 + \frac{1}{x_0} \right) = \frac{\lambda_0}{4\pi\epsilon_0} \]
+
+Therefore, the electric field at the origin is:
+\[ E = \frac{\lambda_0}{4\pi\epsilon_0} \]

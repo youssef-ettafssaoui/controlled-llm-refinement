@@ -1,0 +1,37 @@
+Modern software supply-chain attacks exploit vulnerabilities in third-party software or libraries to compromise a system. Two prominent examples of such attacks are the SolarWinds breach and the Log4Shell vulnerability.
+
+### SolarWinds Attack
+
+#### Technical Mitigation:
+1. **Code Signing**: Ensures that only authorized parties can distribute code, preventing tampered updates from being installed.
+2. **Dependency Management Tools**: Utilize tools like Snyk or WhiteSource to monitor dependencies for known vulnerabilities and ensure they are up-to-date.
+
+#### Organisational Mitigation:
+1. **Vendor Risk Management (VRM)**: Implement VRM frameworks to assess the security posture of third-party vendors, including regular audits.
+2. **Incident Response Planning**: Develop comprehensive incident response plans that include steps for identifying and mitigating supply-chain attacks.
+
+### Log4Shell Attack
+
+#### Technical Mitigation:
+1. **Patch Management**: Promptly apply patches provided by the vendor (in this case, Apache) to fix known vulnerabilities.
+2. **Logging and Monitoring**: Implement robust logging and monitoring solutions to detect unusual activity indicative of an attack.
+
+#### Organisational Mitigation:
+1. **Security Training**: Educate developers and security teams on the importance of keeping dependencies up-to-date and recognizing potential vulnerabilities.
+2. **Continuous Integration/Continuous Deployment (CI/CD) Pipelines**: Integrate automated testing and scanning into CI/CD pipelines to detect and mitigate risks early in the development process.
+
+### Comparative Analysis
+
+#### Commonalities:
+- Both incidents highlight the critical importance of maintaining secure supply chains, especially when dealing with widely-used open-source libraries.
+- Effective technical mitigations include timely patching and robust dependency management practices.
+
+#### Differences:
+- **Scope**: The SolarWinds attack was more severe due to its systemic nature, affecting multiple high-profile organizations. Log4Shell, while significant, affected a broader range of applications but potentially fewer critical systems.
+- **Detection**: The impact of the SolarWinds attack was harder to detect initially, whereas Log4Shell's impact was more immediate and easier to identify through log analysis.
+
+### Conclusion
+
+Both SolarWinds and Log4Shell underscore the necessity for robust technical and organizational measures to safeguard against supply-chain attacks. Effective mitigation strategies include code signing, patch management, dependency monitoring, and continuous security training. Organizational frameworks such as VRM and incident response planning further enhance resilience by addressing both immediate threats and long-term vulnerabilities in software ecosystems.
+
+These case studies illustrate that a proactive approach involving regular updates, thorough vendor assessments, and vigilant monitoring can significantly reduce the risk of supply-chain attacks.

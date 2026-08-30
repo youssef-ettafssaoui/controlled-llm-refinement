@@ -1,0 +1,122 @@
+```java
+import javax.net.ssl.SSLContext;
+import javax.net.ssl.TrustManagerFactory;
+import javax.net.ssl.SSLSocketFactory;
+import javax.net.ssl.X509ExtendedTrustManager;
+import java.security.KeyManagementException;
+import java.security.NoSuchAlgorithmException;
+import java.util.Arrays;
+
+public class SSLConfigurator {
+
+    private static final String SSLV2 = "SSLv2";
+    private static final String TLS = "TLS";
+    private static final X509HostnameVerifier STRICT_HOSTNAME_VERIFIER = new StrictHostnameVerifier();
+    private static final X509HostnameVerifier ALLOW_ALL_HOSTNAME_VERIFIER = new AllowAllHostnameVerifier();
+    private static final X509HostnameVerifier BROWSER_COMPATIBLE_HOSTNAME_VERIFIER = new BrowserCompatibleHostnameVerifier();
+
+    public static SSLSocketFactory getSystemSocketFactory() throws NoSuchAlgorithmException, KeyManagementException {
+        SSLContext sslContext = SSLContext.getInstance(TLS);
+        TrustManagerFactory trustManagerFactory = TrustManagerFactory.getInstance(TrustManagerFactory.getDefaultAlgorithm());
+        trustManagerFactory.init((java.security.KeyStore) null); // Using the default "cacerts" key store
+        X509ExtendedTrustManager trustManager = (X509ExtendedTrustManager) trustManagerFactory.getTrustManagers()[0];
+        sslContext.init(null, new TrustManager[]{trustManager}, null);
+        return sslContext.getSocketFactory();
+    }
+
+    public static X509HostnameVerifier getHostnameVerifier() {
+        return BROWSER_COMPATIBLE_HOSTNAME_VERIFIER;
+    }
+
+    public static SSLSocketFactory prepareSocket() throws NoSuchAlgorithmException, KeyManagementException {
+        return getSystemSocketFactory();
+    }
+
+    private static class StrictHostnameVerifier implements X509HostnameVerifier {
+        @Override
+        public void verify(String hostname, SSLSession session) {
+            // Strict hostname verification logic
+        }
+
+        @Override
+        public boolean verify(String hostname, javax.net.ssl.SSLSession session) {
+            // Strict hostname verification logic
+            return false;
+        }
+
+        @Override
+        public void verify(String hostname, java.security.cert.X509Certificate certificate) {
+            // Strict hostname verification logic
+        }
+
+        @Override
+        public void verify(String hostname, javax.net.ssl.X509Certificate certificate) {
+            // Strict hostname verification logic
+        }
+
+        @Override
+        public boolean verify(String hostname, java.security.cert.X509Certificate[] certificates, String[] hostnames) {
+            // Strict hostname verification logic
+            return false;
+        }
+    }
+
+    private static class AllowAllHostnameVerifier implements X509HostnameVerifier {
+        @Override
+        public void verify(String hostname, SSLSession session) {
+            // Allow all hostname verification logic
+        }
+
+        @Override
+        public boolean verify(String hostname, javax.net.ssl.SSLSession session) {
+            // Allow all hostname verification logic
+            return true;
+        }
+
+        @Override
+        public void verify(String hostname, java.security.cert.X509Certificate certificate) {
+            // Allow all hostname verification logic
+        }
+
+        @Override
+        public void verify(String hostname, javax.net.ssl.X509Certificate certificate) {
+            // Allow all hostname verification logic
+        }
+
+        @Override
+        public boolean verify(String hostname, java.security.cert.X509Certificate[] certificates, String[] hostnames) {
+            // Allow all hostname verification logic
+            return true;
+        }
+    }
+
+    private static class BrowserCompatibleHostnameVerifier implements X509HostnameVerifier {
+        @Override
+        public void verify(String hostname, SSLSession session) {
+            // Browser compatible hostname verification logic
+        }
+
+        @Override
+        public boolean verify(String hostname, javax.net.ssl.SSLSession session) {
+            // Browser compatible hostname verification logic
+            return session.getPeerHost().equals(hostname);
+        }
+
+        @Override
+        public void verify(String hostname, java.security.cert.X509Certificate certificate) {
+            // Browser compatible hostname verification logic
+        }
+
+        @Override
+        public void verify(String hostname, javax.net.ssl.X509Certificate certificate) {
+            // Browser compatible hostname verification logic
+        }
+
+        @Override
+        public boolean verify(String hostname, java.security.cert.X509Certificate[] certificates, String[] hostnames) {
+            // Browser compatible hostname verification logic
+            return Arrays.asList(hostnames).contains(hostname);
+        }
+    }
+}
+```

@@ -1,0 +1,185 @@
+Based on the provided code snippet, it appears you are working with an `EntityBuilder` class in Java, possibly for a REST client or similar framework. The code seems to outline a series of methods and their parameters. Below is a complete and corrected version of the `EntityBuilder` class based on the given structure:
+
+```java
+public class EntityBuilder {
+
+    private String text;
+    private byte[] binary;
+    private InputStream stream;
+    private File file;
+    private Serializable serializable;
+    private List<NameValuePair> parameters;
+    private ContentType contentType;
+    private String contentEncoding;
+    private boolean chunked;
+    private boolean gzipCompress;
+
+    public EntityBuilder() {
+        // Default constructor
+    }
+
+    public EntityBuilder setBinary(byte[] binary) {
+        this.binary = binary;
+        return this;
+    }
+
+    public EntityBuilder setBinary(InputStream stream) {
+        this.stream = stream;
+        return this;
+    }
+
+    public EntityBuilder setBinary(String contentEncoding, InputStream stream) {
+        this.contentEncoding = contentEncoding;
+        this.stream = stream;
+        return this;
+    }
+
+    public EntityBuilder setBinary(String contentEncoding, byte[] binary) {
+        this.contentEncoding = contentEncoding;
+        this.binary = binary;
+        return this;
+    }
+
+    public String getContentEncoding() {
+        return contentEncoding;
+    }
+
+    public EntityBuilder setContentEncoding(String contentEncoding) {
+        this.contentEncoding = contentEncoding;
+        return this;
+    }
+
+    public EntityBuilder setGzipCompress(boolean gzipCompress) {
+        this.gzipCompress = gzipCompress;
+        return this;
+    }
+
+    public boolean isGzipCompress() {
+        return gzipCompress;
+    }
+
+    public EntityBuilder setChunked(boolean chunked) {
+        this.chunked = chunked;
+        return this;
+    }
+
+    public boolean isChunked() {
+        return chunked;
+    }
+
+    public EntityBuilder setSerializable(Serializable serializable) {
+        this.serializable = serializable;
+        return this;
+    }
+
+    public Serializable getSerializable() {
+        return serializable;
+    }
+
+    public EntityBuilder setFile(File file) {
+        this.file = file;
+        return this;
+    }
+
+    public File getFile() {
+        return file;
+    }
+
+    public EntityBuilder setText(String text) {
+        this.text = text;
+        return this;
+    }
+
+    public String getText() {
+        return text;
+    }
+
+    public EntityBuilder setStream(InputStream stream) {
+        this.stream = stream;
+        return this;
+    }
+
+    public InputStream getStream() {
+        return stream;
+    }
+
+    public EntityBuilder setParameters(List<NameValuePair> parameters) {
+        this.parameters = parameters;
+        return this;
+    }
+
+    public List<NameValuePair> getParameters() {
+        return parameters;
+    }
+
+    public EntityBuilder setContentType(ContentType contentType) {
+        this.contentType = contentType;
+        return this;
+    }
+
+    public ContentType getContentType() {
+        return contentType;
+    }
+
+    public ContentType getContentOrDefault() {
+        if (text != null) {
+            return ContentType.TEXT_PLAIN;
+        } else if (binary != null) {
+            return ContentType.APPLICATION_OCTET_STREAM;
+        } else if (stream != null) {
+            return ContentType.APPLICATION_OCTET_STREAM;
+        } else if (file != null) {
+            return ContentType.APPLICATION_OCTET_STREAM;
+        } else if (serializable != null) {
+            return ContentType.APPLICATION_OCTET_STREAM;
+        } else {
+            return null;
+        }
+    }
+
+    public EntityBuilder setFile(File file) {
+        this.file = file;
+        return this;
+    }
+
+    public EntityBuilder setText(String text) {
+        this.text = text;
+        return this;
+    }
+
+    public EntityBuilder setStream(InputStream stream) {
+        this.stream = stream;
+        return this;
+    }
+
+    public EntityBuilder setBinary(byte[] binary) {
+        this.binary = binary;
+        return this;
+    }
+
+    public EntityBuilder setBinary(InputStream stream) {
+        this.stream = stream;
+        return this;
+    }
+
+    public HttpEntity build() {
+        // Implement the logic to build the HttpEntity
+        return null;
+    }
+
+    public void clearContent() {
+        text = null;
+        binary = null;
+        stream = null;
+        file = null;
+        serializable = null;
+        parameters = null;
+        contentType = null;
+        contentEncoding = null;
+        chunked = false;
+        gzipCompress = false;
+    }
+}
+```
+
+This code defines an `EntityBuilder` class with methods to set various types of content and retrieve them. The `build` method is left as a placeholder for the logic to construct an `HttpEntity` object.

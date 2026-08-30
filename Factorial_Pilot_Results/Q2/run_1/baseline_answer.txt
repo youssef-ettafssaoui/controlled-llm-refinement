@@ -1,0 +1,29 @@
+The transformer architecture, introduced in the 2017 paper "Attention is All You Need" by Vaswani et al., revolutionized the field of sequence modeling by leveraging self-attention mechanisms to process sequences in parallel, significantly outperforming traditional recurrent neural networks (RNNs) in various natural language processing tasks.
+
+### Transformer Architecture
+
+The transformer architecture consists of an encoder and a decoder, both of which are composed of multiple layers. Each layer contains two sub-layers: a self-attention mechanism and a position-wise fully connected feed-forward network. The self-attention mechanism allows the model to weigh the importance of different elements in the input sequence, enabling it to capture long-range dependencies more effectively.
+
+### Self-Attention
+
+Self-attention, or multi-head self-attention, is a mechanism that allows the model to focus on different parts of the input sequence when processing each element. It involves three key steps: the query (Q), key (K), and value (V) vectors are derived from the input sequence. The attention scores are computed as the dot product of the query and key vectors, normalized by the square root of the key vector's dimension. These scores are then used to compute a weighted sum of the value vectors, resulting in the attention output. This process is repeated multiple times with different projections (multi-head) to capture various aspects of the input.
+
+### Advantages of Transformers Over RNNs
+
+1. **Parallel Processing**: Unlike RNNs, which process sequences sequentially, transformers can process all elements of the input sequence in parallel. This leads to significant speed improvements, especially for long sequences.
+
+2. **Global Dependencies**: RNNs struggle with capturing long-range dependencies due to the vanishing gradient problem. Transformers, with their self-attention mechanism, can effectively model long-range dependencies without the need for recurrent connections.
+
+3. **Efficiency**: The ability to process sequences in parallel and the use of positional encodings allow transformers to handle very long sequences more efficiently than RNNs.
+
+4. **Simplicity**: Transformers eliminate the need for complex mechanisms like long short-term memory (LSTM) cells, which are used in RNNs to mitigate the vanishing gradient problem. This simplification often leads to more stable and easier-to-train models.
+
+### Specific RNN Limitations Addressed by Attention
+
+1. **Vanishing/Exploding Gradients**: The vanishing gradient problem in RNNs occurs when the gradients become too small or too large during backpropagation, leading to slow learning or unstable training. Self-attention mechanisms in transformers mitigate this issue by allowing the model to directly attend to relevant parts of the input sequence.
+
+2. **Sequential Processing**: RNNs process sequences one element at a time, which can be computationally expensive for long sequences. Transformers can process all elements in parallel, making them more efficient for long sequences.
+
+3. **Dependency on Previous States**: RNNs rely on the previous state to process the current input, which can be problematic for capturing long-range dependencies. Self-attention mechanisms in transformers allow the model to directly consider the entire sequence, improving the ability to capture long-range dependencies.
+
+In summary, the transformer architecture, with its self-attention mechanism, addresses key limitations of RNNs, such as the vanishing gradient problem, sequential processing, and dependency on previous states, making it a more powerful and efficient model for sequence modeling tasks.

@@ -1,0 +1,40 @@
+Model checking and theorem proving are both techniques used in formal verification to ensure the correctness of software and hardware systems. While they share some common goals, they differ significantly in their approach, scalability, and the types of guarantees they provide.
+
+### Model Checking
+
+**Approach:**
+- **Automated Verification:** Model checking involves systematically exploring all possible states (or a subset) of a system to verify that it meets its specification.
+- **Finite State Models:** It typically works with finite state models, which can be used for both hardware and software systems. The model is usually represented as a transition graph.
+
+**Scalability Constraints:**
+- **State Space Explosion:** One major challenge in model checking is the state explosion problem, where the number of states grows exponentially with the complexity of the system.
+- **Resource Intensive:** As a result, model checking can be computationally intensive and may not scale well to very large or complex systems.
+
+### Theorem Proving
+
+**Approach:**
+- **Formal Proof Construction:** Theorem proving involves constructing formal proofs that demonstrate the correctness of a system. This is done using logical reasoning and formal methods.
+- **Unrestricted Models:** Unlike model checking, theorem proving can handle unrestricted models and open-ended specifications, making it more flexible.
+
+**Scalability Constraints:**
+- **Complexity of Proofs:** Constructing formal proofs can be highly complex and time-consuming, especially for large systems with intricate behaviors.
+- **Human Expertise Required:** The process often requires significant human expertise to formulate the correct logical arguments and handle the complexity of the proof construction.
+
+### Safety Guarantees
+
+**Model Checking:**
+- **Stronger in Finite Domains:** Model checking provides strong safety guarantees for finite state systems. It can verify that a system will never enter an unsafe state.
+- **Limited Scope:** However, it is less effective for open-ended or infinite-state systems due to the state explosion problem.
+
+**Theorem Proving:**
+- **Stronger in Open Systems:** Theorem proving offers stronger safety guarantees for more complex and open-ended systems. It can handle a wider range of specifications and system behaviors.
+- **Flexibility:** This method is particularly useful when dealing with systems that have non-deterministic or probabilistic aspects, which are challenging for model checking.
+
+### Conclusion
+
+Both techniques provide strong safety guarantees but excel in different domains:
+
+- **Model Checking** is more scalable and effective for finite state systems, offering robust verification for hardware and software designs.
+- **Theorem Proving** provides stronger guarantees for complex, open-ended systems where the state space cannot be fully enumerated. It requires more human effort but can handle a broader range of specifications.
+
+In practice, formal verification often benefits from combining both techniques to leverage their respective strengths in different parts of the system or at different stages of development.

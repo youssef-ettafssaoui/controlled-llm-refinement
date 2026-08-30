@@ -1,0 +1,111 @@
+domain,config,final_score_mean,final_score_std,n_questions
+"['Coding', 'Technology']",Cross Dynamic,0.855,,1
+"['Coding', 'Technology']",Cross Hard-Cap,0.8233333333333333,,1
+"['Coding', 'Technology']",Direct LLM,0.7416666666666667,,1
+"['Coding', 'Technology']",Same Dynamic,0.7983333333333333,,1
+"['Coding', 'Technology']",Same Hard-Cap,0.765,,1
+['Coding'],Cross Dynamic,0.6602777777777779,0.06721992649890743,6
+['Coding'],Cross Hard-Cap,0.6761111111111111,0.07944191915178359,6
+['Coding'],Direct LLM,0.5145833333333334,0.15660792338405702,6
+['Coding'],Same Dynamic,0.6979166666666666,0.04872755893742269,6
+['Coding'],Same Hard-Cap,0.6859722222222223,0.045632641419963364,6
+['Culture'],Cross Dynamic,0.5756481481481481,0.10900972957481962,9
+['Culture'],Cross Hard-Cap,0.6247222222222222,0.06182131509439119,9
+['Culture'],Direct LLM,0.5416666666666666,0.13699401852311327,9
+['Culture'],Same Dynamic,0.5828703703703704,0.12219854568652293,9
+['Culture'],Same Hard-Cap,0.5775,0.1180343935281389,9
+"['Health', 'Humanities']",Cross Dynamic,0.6666666666666667,0.09428090415820643,2
+"['Health', 'Humanities']",Cross Hard-Cap,0.7541666666666667,0.053033008588991036,2
+"['Health', 'Humanities']",Direct LLM,0.6666666666666667,0.07071067811865478,2
+"['Health', 'Humanities']",Same Dynamic,0.7145833333333333,0.10311973892303813,2
+"['Health', 'Humanities']",Same Hard-Cap,0.7395833333333334,0.06776439986371072,2
+"['Health', 'Natural Science']",Cross Dynamic,0.7625000000000001,,1
+"['Health', 'Natural Science']",Cross Hard-Cap,0.8125,,1
+"['Health', 'Natural Science']",Direct LLM,0.5916666666666667,,1
+"['Health', 'Natural Science']",Same Dynamic,0.8000000000000002,,1
+"['Health', 'Natural Science']",Same Hard-Cap,0.7833333333333333,,1
+['Health'],Cross Dynamic,0.6697916666666667,0.07915752871238373,4
+['Health'],Cross Hard-Cap,0.6822916666666666,0.07315437444199764,4
+['Health'],Direct LLM,0.5875,0.05506729889333056,4
+['Health'],Same Dynamic,0.6604166666666667,0.09750949621371172,4
+['Health'],Same Hard-Cap,0.6614583333333333,0.09606704593571519,4
+['History'],Cross Dynamic,0.5083333333333333,,1
+['History'],Cross Hard-Cap,0.525,,1
+['History'],Direct LLM,0.43333333333333335,,1
+['History'],Same Dynamic,0.5083333333333333,,1
+['History'],Same Hard-Cap,0.6166666666666667,,1
+"['Humanities', 'Technology']",Cross Dynamic,0.7000000000000001,,1
+"['Humanities', 'Technology']",Cross Hard-Cap,0.725,,1
+"['Humanities', 'Technology']",Direct LLM,0.5583333333333333,,1
+"['Humanities', 'Technology']",Same Dynamic,0.625,,1
+"['Humanities', 'Technology']",Same Hard-Cap,0.6749999999999999,,1
+['Humanities'],Cross Dynamic,0.7000000000000001,,1
+['Humanities'],Cross Hard-Cap,0.7833333333333333,,1
+['Humanities'],Direct LLM,0.55,,1
+['Humanities'],Same Dynamic,0.7875,,1
+['Humanities'],Same Hard-Cap,0.7666666666666666,,1
+"['Language', 'Humanities']",Cross Dynamic,0.6083333333333334,,1
+"['Language', 'Humanities']",Cross Hard-Cap,0.6666666666666666,,1
+"['Language', 'Humanities']",Direct LLM,0.48333333333333334,,1
+"['Language', 'Humanities']",Same Dynamic,0.48333333333333334,,1
+"['Language', 'Humanities']",Same Hard-Cap,0.5499999999999999,,1
+['Language'],Cross Dynamic,0.5083333333333333,,1
+['Language'],Cross Hard-Cap,0.5166666666666667,,1
+['Language'],Direct LLM,0.39999999999999997,,1
+['Language'],Same Dynamic,0.5750000000000001,,1
+['Language'],Same Hard-Cap,0.5625,,1
+"['Math', 'Technology']",Cross Dynamic,0.6124999999999999,,1
+"['Math', 'Technology']",Cross Hard-Cap,0.6291666666666667,,1
+"['Math', 'Technology']",Direct LLM,0.45,,1
+"['Math', 'Technology']",Same Dynamic,0.6,,1
+"['Math', 'Technology']",Same Hard-Cap,0.6166666666666667,,1
+['Math'],Cross Dynamic,0.5375,,1
+['Math'],Cross Hard-Cap,0.6091666666666667,,1
+['Math'],Direct LLM,0.42083333333333334,,1
+['Math'],Same Dynamic,0.5458333333333333,,1
+['Math'],Same Hard-Cap,0.5458333333333333,,1
+['Natural Science'],Cross Dynamic,0.7013888888888888,0.06323640243240121,3
+['Natural Science'],Cross Hard-Cap,0.7097222222222221,0.06696979695133999,3
+['Natural Science'],Direct LLM,0.7166666666666667,0.05833333333333335,3
+['Natural Science'],Same Dynamic,0.7208333333333333,0.061378832761067696,3
+['Natural Science'],Same Hard-Cap,0.7208333333333333,0.061378832761067696,3
+"['Social Science', 'History']",Cross Dynamic,0.7283333333333334,,1
+"['Social Science', 'History']",Cross Hard-Cap,0.5750000000000001,,1
+"['Social Science', 'History']",Direct LLM,0.75,,1
+"['Social Science', 'History']",Same Dynamic,0.6833333333333332,,1
+"['Social Science', 'History']",Same Hard-Cap,0.5499999999999999,,1
+"['Social Science', 'Humanities']",Cross Dynamic,0.4875,0.06481812160876686,2
+"['Social Science', 'Humanities']",Cross Hard-Cap,0.5625,0.053033008588991036,2
+"['Social Science', 'Humanities']",Direct LLM,0.43125,0.18561553006146875,2
+"['Social Science', 'Humanities']",Same Dynamic,0.4895833333333333,0.050086730334047175,2
+"['Social Science', 'Humanities']",Same Hard-Cap,0.6441666666666667,0.0683536555146996,2
+['Social Science'],Cross Dynamic,0.6819444444444445,0.062407338718502806,3
+['Social Science'],Cross Hard-Cap,0.7208333333333333,0.08549285220284655,3
+['Social Science'],Direct LLM,0.6555555555555556,0.04194352464039298,3
+['Social Science'],Same Dynamic,0.6527777777777778,0.03393553256352948,3
+['Social Science'],Same Hard-Cap,0.6638888888888889,0.024414438654509672,3
+"['Technology', 'Coding']",Cross Dynamic,0.621875,0.07602501720315978,4
+"['Technology', 'Coding']",Cross Hard-Cap,0.6385416666666667,0.06626397476647367,4
+"['Technology', 'Coding']",Direct LLM,0.55,0.10822644299321199,4
+"['Technology', 'Coding']",Same Dynamic,0.665625,0.0357419700901605,4
+"['Technology', 'Coding']",Same Hard-Cap,0.6760416666666667,0.059548358033151824,4
+"['Technology', 'History']",Cross Dynamic,0.5733333333333334,,1
+"['Technology', 'History']",Cross Hard-Cap,0.7466666666666666,,1
+"['Technology', 'History']",Direct LLM,0.4749999999999999,,1
+"['Technology', 'History']",Same Dynamic,0.4749999999999999,,1
+"['Technology', 'History']",Same Hard-Cap,0.6483333333333333,,1
+"['Technology', 'Humanities']",Cross Dynamic,0.65625,0.008838834764831813,2
+"['Technology', 'Humanities']",Cross Hard-Cap,0.6625000000000001,0.0412478955692154,2
+"['Technology', 'Humanities']",Direct LLM,0.5708333333333333,0.005892556509887992,2
+"['Technology', 'Humanities']",Same Dynamic,0.6354166666666666,0.04419417382415922,2
+"['Technology', 'Humanities']",Same Hard-Cap,0.6375,0.047140452079103196,2
+"['Technology', 'Math']",Cross Dynamic,0.6041666666666666,,1
+"['Technology', 'Math']",Cross Hard-Cap,0.625,,1
+"['Technology', 'Math']",Direct LLM,0.4833333333333334,,1
+"['Technology', 'Math']",Same Dynamic,0.5416666666666666,,1
+"['Technology', 'Math']",Same Hard-Cap,0.5833333333333334,,1
+['Technology'],Cross Dynamic,0.5638888888888888,0.031549490810001544,3
+['Technology'],Cross Hard-Cap,0.6013888888888889,0.04494080468712065,3
+['Technology'],Direct LLM,0.48333333333333334,0.03632415786283893,3
+['Technology'],Same Dynamic,0.6416666666666667,0.10240171439537091,3
+['Technology'],Same Hard-Cap,0.6416666666666667,0.09464847243000458,3

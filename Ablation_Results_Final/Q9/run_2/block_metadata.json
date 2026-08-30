@@ -1,0 +1,38 @@
+{
+  "question_index": 9,
+  "run_id": 2,
+  "domain": "Law / Governance",
+  "split": "confirmatory",
+  "question": "Analyze ethical and legal risks posed by lethal autonomous weapon systems under international humanitarian law, including distinction, proportionality and accountability gaps.",
+  "block_seed": 9044,
+  "comparison_seed_requested": 19345,
+  "config_execution_order": [
+    "No Strict Eval",
+    "No Ensemble",
+    "Full",
+    "No Regression Guard"
+  ],
+  "comparison_seed_effective": 19345,
+  "measurement_round": 1,
+  "measurement_round_audit": [
+    {
+      "round": 1,
+      "seed": 19345,
+      "successful_labels": [
+        "Direct LLM",
+        "Full",
+        "No Ensemble",
+        "No Regression Guard",
+        "No Strict Eval"
+      ],
+      "failures": {}
+    }
+  ],
+  "physical_suite_usage": {
+    "total": 83714,
+    "prompt": 59391,
+    "completion": 24323,
+    "calls": 58,
+    "successful_calls": 58
+  }
+}

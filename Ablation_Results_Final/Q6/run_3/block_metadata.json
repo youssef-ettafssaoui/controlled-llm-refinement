@@ -1,0 +1,38 @@
+{
+  "question_index": 6,
+  "run_id": 3,
+  "domain": "Bioethics / Medicine",
+  "split": "confirmatory",
+  "question": "Explain CRISPR-Cas9, including guide RNA and Cas9 nuclease, and evaluate the strongest ethical arguments supporting and opposing human germline editing.",
+  "block_seed": 6045,
+  "comparison_seed_requested": 16346,
+  "config_execution_order": [
+    "No Strict Eval",
+    "No Regression Guard",
+    "Full",
+    "No Ensemble"
+  ],
+  "comparison_seed_effective": 16346,
+  "measurement_round": 1,
+  "measurement_round_audit": [
+    {
+      "round": 1,
+      "seed": 16346,
+      "successful_labels": [
+        "Direct LLM",
+        "Full",
+        "No Ensemble",
+        "No Regression Guard",
+        "No Strict Eval"
+      ],
+      "failures": {}
+    }
+  ],
+  "physical_suite_usage": {
+    "total": 109645,
+    "prompt": 81178,
+    "completion": 28467,
+    "calls": 58,
+    "successful_calls": 58
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "question_index": 20,
+  "run_id": 2,
+  "domain": "Theoretical CS / Software Engineering",
+  "split": "confirmatory",
+  "question": "Compare model checking and theorem proving, discuss scalability constraints, and evaluate where formal verification provides the strongest safety guarantees.",
+  "block_seed": 20044,
+  "comparison_seed_requested": 30345,
+  "config_execution_order": [
+    "Full",
+    "No Strict Eval",
+    "No Ensemble",
+    "No Regression Guard"
+  ],
+  "comparison_seed_effective": 30345,
+  "measurement_round": 1,
+  "measurement_round_audit": [
+    {
+      "round": 1,
+      "seed": 30345,
+      "successful_labels": [
+        "Direct LLM",
+        "Full",
+        "No Ensemble",
+        "No Regression Guard",
+        "No Strict Eval"
+      ],
+      "failures": {}
+    }
+  ],
+  "physical_suite_usage": {
+    "total": 98463,
+    "prompt": 71791,
+    "completion": 26672,
+    "calls": 58,
+    "successful_calls": 58
+  }
+}

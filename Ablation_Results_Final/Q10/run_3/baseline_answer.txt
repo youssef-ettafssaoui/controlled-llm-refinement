@@ -1,0 +1,20 @@
+Privity of contract is a fundamental principle in common law that restricts contractual obligations to the parties who have entered into the agreement. Historically, this principle meant that only those directly involved in a contract could enforce or benefit from it. Third-party rights were generally not recognized unless explicitly provided for by statute.
+
+### Pre-1999 Framework
+Under pre-existing common law, third parties had no direct right to sue on a contract or claim benefits under it. For instance, if A contracted with B to provide goods to C, C could not enforce the contract against B because of privity. This limitation was rooted in the idea that contracts are personal and specific to the contracting parties.
+
+### The UK Contracts (Rights of Third Parties) Act 1999
+The UK Contracts (Rights of Third Parties) Act 1999 significantly altered this framework by allowing third parties to enforce certain types of contracts. Specifically, Section 1 of the Act provides that a person who is not a party to a contract can sue on it if:
+- The contract expressly or impliedly confers a benefit on them (Section 1(2)(a)).
+- They are mentioned in the contract as beneficiaries (Section 1(2)(b)).
+
+This legislation expanded third-party rights beyond those explicitly named, thereby allowing broader access to benefits under contracts. However, it still imposed certain limits and conditions.
+
+### Remaining Limits
+Despite the Act's expansion of third-party rights, several limitations remain:
+- **Express or Implied Benefit**: The benefit must be either expressly stated in the contract or implied by its terms.
+- **Nature of Contract**: Certain types of contracts are excluded from the Act’s provisions. For example, contracts for personal services (like employment) and some financial services contracts may not fall under these protections.
+- **Judicial Discretion**: Courts retain discretion to refuse recognition of third-party rights in exceptional circumstances where it would be unjust or impractical.
+
+### Conclusion
+The UK Contracts (Rights of Third Parties) Act 1999 significantly broadened the scope of third-party rights by allowing individuals not party to a contract to enforce certain benefits. However, this expansion is subject to several limitations and conditions, ensuring that privity of contract remains a fundamental principle with some notable exceptions.

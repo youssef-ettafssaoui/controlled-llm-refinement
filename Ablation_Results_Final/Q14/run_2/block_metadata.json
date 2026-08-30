@@ -1,0 +1,38 @@
+{
+  "question_index": 14,
+  "run_id": 2,
+  "domain": "Economics / Geopolitics",
+  "split": "confirmatory",
+  "question": "Explain how central-bank rates affect inflation, unemployment and exchange rates, and evaluate quantitative easing after 2008 and COVID-19.",
+  "block_seed": 14044,
+  "comparison_seed_requested": 24345,
+  "config_execution_order": [
+    "No Ensemble",
+    "No Regression Guard",
+    "No Strict Eval",
+    "Full"
+  ],
+  "comparison_seed_effective": 24345,
+  "measurement_round": 1,
+  "measurement_round_audit": [
+    {
+      "round": 1,
+      "seed": 24345,
+      "successful_labels": [
+        "Direct LLM",
+        "Full",
+        "No Ensemble",
+        "No Regression Guard",
+        "No Strict Eval"
+      ],
+      "failures": {}
+    }
+  ],
+  "physical_suite_usage": {
+    "total": 116844,
+    "prompt": 85072,
+    "completion": 31772,
+    "calls": 68,
+    "successful_calls": 68
+  }
+}

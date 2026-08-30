@@ -1,0 +1,3 @@
+41. Rg7#
+
+The move 41. Rg7# checkmates the black king. The rook attacks the black king, and the only square the king can move to (g8) is attacked by the white bishop on e7.

@@ -1,0 +1,6 @@
+config,final_score,operational_tokens,gain_vs_direct,extra_operational_tokens,gain_per_10k_operational_tokens
+Same Dynamic,0.7375,10030.0,0.23750000000000004,9759.0,0.24336509888308233
+Same Hard-Cap,0.7375,10030.0,0.23750000000000004,9759.0,0.24336509888308233
+Cross Dynamic,0.625,8218.5,0.125,7947.5,0.1572821642025794
+Cross Hard-Cap,0.625,8218.5,0.125,7947.5,0.1572821642025794
+Direct LLM,0.5,271.0,0.0,0.0,

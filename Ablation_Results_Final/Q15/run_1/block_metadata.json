@@ -1,0 +1,38 @@
+{
+  "question_index": 15,
+  "run_id": 1,
+  "domain": "Economics / Geopolitics",
+  "split": "confirmatory",
+  "question": "Analyze strategic and economic implications of semiconductor supply-chain concentration in Taiwan and South Korea and evaluate US and EU reshoring policies.",
+  "block_seed": 15043,
+  "comparison_seed_requested": 25344,
+  "config_execution_order": [
+    "No Ensemble",
+    "No Regression Guard",
+    "No Strict Eval",
+    "Full"
+  ],
+  "comparison_seed_effective": 25344,
+  "measurement_round": 1,
+  "measurement_round_audit": [
+    {
+      "round": 1,
+      "seed": 25344,
+      "successful_labels": [
+        "Direct LLM",
+        "Full",
+        "No Ensemble",
+        "No Regression Guard",
+        "No Strict Eval"
+      ],
+      "failures": {}
+    }
+  ],
+  "physical_suite_usage": {
+    "total": 105609,
+    "prompt": 76624,
+    "completion": 28985,
+    "calls": 58,
+    "successful_calls": 58
+  }
+}

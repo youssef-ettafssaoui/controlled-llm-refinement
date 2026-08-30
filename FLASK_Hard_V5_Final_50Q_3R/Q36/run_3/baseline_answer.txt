@@ -1,0 +1,1 @@
+In the given chess position, there is no checkmate-in-one move available for the side to move. The position is a queen and two rooks vs. a queen endgame, and the black king is not in a position to be checkmated immediately. The last move by black, 30...d1=Q, has created a discovered check with the queen on d1, but the position does not allow for a checkmate in one move.

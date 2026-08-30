@@ -1,0 +1,15 @@
+To draw a chessboard with a given FEN notation in LaTeX, you can use the `chessboard` package. Below is a complete example of how to do this. This example assumes you have a FEN notation for a chess position, such as `rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1`.
+
+```latex
+\documentclass{article}
+\usepackage{chessboard}
+
+\begin{document}
+
+% Define the FEN notation for the chess position
+\chessboard[fen=rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1]
+
+\end{document}
+```
+
+This code snippet includes the necessary package (`chessboard`) and uses the `\chessboard` command with the `fen` option to specify the FEN notation. The `w KQkq - 0 1` part is optional and represents the initial position of the game, but it is not strictly necessary for drawing a static position.

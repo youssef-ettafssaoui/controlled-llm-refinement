@@ -1,0 +1,38 @@
+{
+  "question_index": 8,
+  "run_id": 2,
+  "domain": "Bioethics / Medicine",
+  "split": "confirmatory",
+  "question": "Discuss ethical and regulatory challenges of randomized clinical trials in low-income countries, including consent, standard of care and post-trial access under Helsinki and CIOMS frameworks.",
+  "block_seed": 8044,
+  "comparison_seed_requested": 18345,
+  "config_execution_order": [
+    "Full",
+    "No Ensemble",
+    "No Regression Guard",
+    "No Strict Eval"
+  ],
+  "comparison_seed_effective": 18345,
+  "measurement_round": 1,
+  "measurement_round_audit": [
+    {
+      "round": 1,
+      "seed": 18345,
+      "successful_labels": [
+        "Direct LLM",
+        "Full",
+        "No Ensemble",
+        "No Regression Guard",
+        "No Strict Eval"
+      ],
+      "failures": {}
+    }
+  ],
+  "physical_suite_usage": {
+    "total": 132125,
+    "prompt": 97721,
+    "completion": 34404,
+    "calls": 74,
+    "successful_calls": 74
+  }
+}

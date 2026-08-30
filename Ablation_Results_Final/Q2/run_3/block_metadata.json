@@ -1,0 +1,38 @@
+{
+  "question_index": 2,
+  "run_id": 3,
+  "domain": "AI / Machine Learning",
+  "split": "confirmatory",
+  "question": "Explain the transformer architecture and self-attention. Analyze why transformers largely replaced recurrent neural networks for sequence modelling, including the specific RNN limitations that attention addresses.",
+  "block_seed": 2045,
+  "comparison_seed_requested": 12346,
+  "config_execution_order": [
+    "Full",
+    "No Regression Guard",
+    "No Ensemble",
+    "No Strict Eval"
+  ],
+  "comparison_seed_effective": 12346,
+  "measurement_round": 1,
+  "measurement_round_audit": [
+    {
+      "round": 1,
+      "seed": 12346,
+      "successful_labels": [
+        "Direct LLM",
+        "Full",
+        "No Ensemble",
+        "No Regression Guard",
+        "No Strict Eval"
+      ],
+      "failures": {}
+    }
+  ],
+  "physical_suite_usage": {
+    "total": 109277,
+    "prompt": 81213,
+    "completion": 28064,
+    "calls": 58,
+    "successful_calls": 58
+  }
+}

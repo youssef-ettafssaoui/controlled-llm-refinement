@@ -1,0 +1,39 @@
+Central-bank interest rates significantly influence economic indicators such as inflation, unemployment, and exchange rates.
+
+### Inflation
+
+Raising central bank rates can help control inflation by reducing the money supply and slowing down spending. Higher interest rates make borrowing more expensive, which can decrease consumer and business spending, thereby curbing demand-pull inflation. Conversely, lowering rates can stimulate economic activity but may risk accelerating inflation if it leads to increased spending outpacing production.
+
+### Unemployment
+
+Central bank rate adjustments impact unemployment through the mechanisms of monetary policy:
+- **Lowering Rates:** Lower interest rates encourage borrowing for investment and consumption, potentially leading to job creation as businesses expand. However, they can also inflate asset prices, creating a bubble that may burst, causing economic downturns.
+- **Raising Rates:** Higher interest rates can slow down an overheating economy by reducing spending and investment, which might lead to increased unemployment if the reduction in demand is too severe.
+
+### Exchange Rates
+
+Central bank rate changes affect exchange rates through several channels:
+- **Interest Rate Parity (IRP):** Higher domestic interest rates make a currency more attractive for foreign investors, potentially increasing its value. Lower rates can decrease the currency’s value.
+- **Inflation Expectations:** If higher interest rates are seen as a sign of strong inflation expectations, it might lead to depreciation due to anticipated future price increases.
+
+### Quantitative Easing (QE) After 2008
+
+Quantitative easing involves central banks purchasing large amounts of financial assets like government bonds or mortgage-backed securities. This action aims to lower long-term interest rates and increase the money supply:
+- **Impact on Inflation:** QE can lead to inflation if it increases the money supply too much, pushing up prices.
+- **Unemployment:** By lowering borrowing costs and encouraging investment, QE can help reduce unemployment by supporting economic growth.
+- **Exchange Rates:** QE often results in a weaker domestic currency as increased liquidity leads to higher demand for foreign assets.
+
+### COVID-19 Pandemic
+
+During the pandemic, central banks employed aggressive monetary policies:
+- **Interest Rate Cuts:** Many central banks cut interest rates to near-zero levels or below, aiming to stimulate borrowing and spending.
+- **QE Expansion:** Central banks expanded their QE programs significantly, purchasing more securities than before. This was aimed at maintaining financial market stability and supporting economic recovery.
+
+### Evaluation
+
+The effectiveness of these policies varies:
+- **Inflation Management:** While low interest rates helped mitigate the immediate economic impact of the pandemic, concerns about inflation persist as economies recover.
+- **Unemployment Reduction:** Lower rates and QE have supported job creation but have also led to debates over wage growth and income inequality.
+- **Exchange Rate Fluctuations:** The combination of lower interest rates and increased liquidity has affected exchange rates unpredictably.
+
+Overall, central bank policies play a crucial role in managing economic stability during crises like the 2008 financial crisis and the ongoing pandemic. However, their long-term impacts on inflation, unemployment, and exchange rates remain complex and subject to various macroeconomic factors.

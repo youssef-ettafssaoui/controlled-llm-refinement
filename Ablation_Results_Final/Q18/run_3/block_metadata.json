@@ -1,0 +1,38 @@
+{
+  "question_index": 18,
+  "run_id": 3,
+  "domain": "Theoretical CS / Software Engineering",
+  "split": "confirmatory",
+  "question": "Explain P versus NP, implications for cryptography and algorithm design, evidence for P not equal to NP, and the relativization, natural-proofs and algebrization barriers.",
+  "block_seed": 18045,
+  "comparison_seed_requested": 28346,
+  "config_execution_order": [
+    "No Regression Guard",
+    "No Ensemble",
+    "No Strict Eval",
+    "Full"
+  ],
+  "comparison_seed_effective": 28346,
+  "measurement_round": 1,
+  "measurement_round_audit": [
+    {
+      "round": 1,
+      "seed": 28346,
+      "successful_labels": [
+        "Direct LLM",
+        "Full",
+        "No Ensemble",
+        "No Regression Guard",
+        "No Strict Eval"
+      ],
+      "failures": {}
+    }
+  ],
+  "physical_suite_usage": {
+    "total": 101409,
+    "prompt": 74992,
+    "completion": 26417,
+    "calls": 58,
+    "successful_calls": 58
+  }
+}

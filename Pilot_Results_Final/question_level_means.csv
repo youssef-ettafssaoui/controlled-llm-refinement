@@ -1,0 +1,6 @@
+question_index,config,initial_score,final_score,score_gain,internal_initial_score,internal_final_score,internal_score_gain,best_score,best_iteration,refinement_attempts,evaluated_versions,accepted_states,accepted_revisions,accepted_candidates,rejected_candidates,total_candidates,generator_calls,evaluator_calls,operational_tokens,total_tokens,wall_time_s
+1,Direct LLM,0.725,0.725,0.0,,,,0.725,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0,727.0,2356.0,51.3459312915802
+1,Full,0.725,0.75,0.025000000000000022,0.75,0.805,0.05500000000000005,0.75,1.0,2.0,3.0,2.0,1.0,1.0,1.0,2.0,3.0,11.0,20950.0,24554.0,238.7452371120453
+1,No Ensemble,0.725,0.725,0.0,0.75,0.75,0.0,0.725,0.0,2.0,3.0,1.0,0.0,0.0,2.0,2.0,3.0,5.0,9922.0,13180.0,160.4649531841278
+1,No Regression Guard,0.725,0.75,0.025000000000000022,0.75,0.805,0.05500000000000005,0.75,1.0,2.0,3.0,2.0,1.0,1.0,1.0,2.0,3.0,11.0,20950.0,24554.0,229.15069961547852
+1,No Strict Eval,0.725,0.725,0.0,0.7375,0.7375,0.0,0.725,0.0,2.0,3.0,1.0,0.0,0.0,2.0,2.0,3.0,11.0,19230.0,22506.0,210.90400624275208

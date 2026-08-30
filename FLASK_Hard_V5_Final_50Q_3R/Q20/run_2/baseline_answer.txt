@@ -1,0 +1,3 @@
+"Clearly, an amplifier within a current sensor is used to control the rate that a switch can charge an external capacitor...." 
+
+This continuation fits well as a discourse marker, providing clarity to the statement that follows.

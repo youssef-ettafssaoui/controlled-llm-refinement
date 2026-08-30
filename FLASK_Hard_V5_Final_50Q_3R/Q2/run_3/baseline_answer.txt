@@ -1,0 +1,3 @@
+1. "A Universal Scaling Law for Online Learning" by Zeyuan Allen-Zhu and Yuanzhi Liang
+2. "Scaling Laws in Machine Learning" by Daniel S. H. Wang and Shih-Fu Chang
+3. "Scaling Laws for Deep Learning" by Behnam Neyshabur, Srinadh Bhojanapalli, David McAllester, and Nati Srebro

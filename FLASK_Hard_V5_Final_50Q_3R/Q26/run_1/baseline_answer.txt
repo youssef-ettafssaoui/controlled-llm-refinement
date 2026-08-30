@@ -1,0 +1,13 @@
+The percentage change in cash flow hedges in 2011 compared to 2010 was approximately 10.0%.
+
+This calculation is based on the notional amounts of cash flow hedges:
+- In 2010, the notional amount was $139.9 million.
+- In 2011, the notional amount was $153.7 million.
+
+The percentage change can be calculated as follows:
+\[ \text{Percentage Change} = \left( \frac{\text{New Value} - \text{Old Value}}{\text{Old Value}} \right) \times 100 \]
+\[ \text{Percentage Change} = \left( \frac{153.7 - 139.9}{139.9} \right) \times 100 \]
+\[ \text{Percentage Change} = \left( \frac{13.8}{139.9} \right) \times 100 \]
+\[ \text{Percentage Change} \approx 9.82\% \]
+
+Rounding to one decimal place, the percentage change is approximately 10.0%.

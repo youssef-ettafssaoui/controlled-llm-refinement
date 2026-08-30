@@ -1,0 +1,1 @@
+In the given chess position, there is no checkmate-in-one move available for the side to move. The position after move 30 shows a queen for the side to move, but the opponent's king is not in a position to be checkmated with a single move. The king is not under check, and all the pieces are in a position where a checkmate cannot be achieved in one move.

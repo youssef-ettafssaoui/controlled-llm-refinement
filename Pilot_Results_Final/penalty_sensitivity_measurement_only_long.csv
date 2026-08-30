@@ -1,0 +1,16 @@
+question_index,run_id,config,penalty_multiplier,measurement_only_score,scope
+1,1,Direct LLM,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+1,1,No Strict Eval,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+1,1,No Ensemble,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+1,1,Full,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+1,1,No Regression Guard,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+1,1,Direct LLM,1.0,0.725,measurement_only_fixed_outputs_not_full_loop
+1,1,No Strict Eval,1.0,0.725,measurement_only_fixed_outputs_not_full_loop
+1,1,No Ensemble,1.0,0.725,measurement_only_fixed_outputs_not_full_loop
+1,1,Full,1.0,0.75,measurement_only_fixed_outputs_not_full_loop
+1,1,No Regression Guard,1.0,0.75,measurement_only_fixed_outputs_not_full_loop
+1,1,Direct LLM,1.5,0.7,measurement_only_fixed_outputs_not_full_loop
+1,1,No Strict Eval,1.5,0.7,measurement_only_fixed_outputs_not_full_loop
+1,1,No Ensemble,1.5,0.7,measurement_only_fixed_outputs_not_full_loop
+1,1,Full,1.5,0.75,measurement_only_fixed_outputs_not_full_loop
+1,1,No Regression Guard,1.5,0.75,measurement_only_fixed_outputs_not_full_loop

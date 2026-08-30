@@ -1,0 +1,5 @@
+These questions are not duplicates. 
+
+Question 1 focuses on understanding the advantages of multiprocessing over threading, specifically addressing the Global Interpreter Lock and asking whether threading can achieve the same benefits.
+
+Question 2 delves into practical challenges when using the threading and multiprocessing modules in Python, including confusion about the differences between `Thread` and `Process` objects, issues with managing a queue of jobs, and difficulties with error handling and complex task execution. The second question also seeks guidance on when to use these modules and recommends resources for learning the concepts and proper usage.

@@ -1,0 +1,301 @@
+question_index,run_id,config,answer_id
+1,1,Direct LLM,739af5cdc926f75f
+1,1,No Strict Eval,b4f0f9e78f11c7d8
+1,1,No Ensemble,3fa42b13d27701db
+1,1,Full,b73dbfb6bb317792
+1,1,No Regression Guard,d188e33f998c19c3
+1,2,Direct LLM,c5395d10a34b0c39
+1,2,Full,315f2eff58b96673
+1,2,No Ensemble,00a1348483fa7d64
+1,2,No Strict Eval,2562ceea4ff2a032
+1,2,No Regression Guard,6ee3a50b31df9d26
+1,3,Direct LLM,04e632cf5e8ee176
+1,3,No Strict Eval,863794605c6c2a7f
+1,3,No Ensemble,eb1a47f2b4ba9dd1
+1,3,Full,e36cc0d59def4036
+1,3,No Regression Guard,dbaa2deed78d1321
+2,1,Direct LLM,b0938fa092b22ea6
+2,1,No Regression Guard,43c46dad3f99c579
+2,1,Full,ccbbdc778d37c1f2
+2,1,No Ensemble,7ce6eac3e7a71ed7
+2,1,No Strict Eval,b861b70baa786e9a
+2,2,Direct LLM,5fe5eb98e1e71729
+2,2,Full,353f7f18d317acbb
+2,2,No Regression Guard,0061bd63235811f7
+2,2,No Ensemble,b8c3aad87fac0ee6
+2,2,No Strict Eval,6facdaa41199fac8
+2,3,Direct LLM,6d8ecf9c907b85a5
+2,3,Full,1fc2a9513aa90521
+2,3,No Regression Guard,37c6f00cdbf6d703
+2,3,No Ensemble,d5d29f3f0d829be7
+2,3,No Strict Eval,41edc22546361845
+3,1,Direct LLM,aa0ae28667ede3cc
+3,1,Full,5e071d69d4e65e6c
+3,1,No Ensemble,d70e81bf7bb9ca00
+3,1,No Regression Guard,f7ddcc1f6ddcb21b
+3,1,No Strict Eval,50b28af8e3cee29d
+3,2,Direct LLM,edf642558f5e6574
+3,2,No Strict Eval,6721b534753d95e1
+3,2,No Ensemble,d5063992810f5525
+3,2,No Regression Guard,eca2f0a446e64ecc
+3,2,Full,81ed2c75f2e69d90
+3,3,Direct LLM,4b2fea16ee9f2dd0
+3,3,No Regression Guard,91b463e5d503b197
+3,3,No Ensemble,ba7899f089eb0764
+3,3,No Strict Eval,527beb223747e31d
+3,3,Full,5a7a6a325f41d507
+4,1,Direct LLM,dac792bbd056f16a
+4,1,No Strict Eval,a4dd25bed32d352f
+4,1,No Ensemble,0f904c719381ad38
+4,1,No Regression Guard,c148b07c4b74b564
+4,1,Full,dbb58354a9a50903
+4,2,Direct LLM,08e5aad4f00fd9dd
+4,2,No Ensemble,edbd8df5e571d93a
+4,2,Full,a7a4a85b43786b13
+4,2,No Regression Guard,88ac21a25d5c123d
+4,2,No Strict Eval,be63e2519a40e192
+4,3,Direct LLM,f809b24bca403016
+4,3,No Strict Eval,a7c8d7e27da10d3d
+4,3,No Ensemble,4c32ad0894cfafef
+4,3,No Regression Guard,7c55d2878ec90f05
+4,3,Full,220405781b8999f1
+5,1,Direct LLM,68b74acf1c3850fc
+5,1,No Regression Guard,7b5f058736975209
+5,1,No Strict Eval,f54ebf9dea466a96
+5,1,No Ensemble,4863b82e4969c19c
+5,1,Full,aa1f45ae809c2eed
+5,2,Direct LLM,c70dae81a371bdca
+5,2,No Regression Guard,f57427e75ed07b79
+5,2,No Strict Eval,2293bd1f347db74d
+5,2,No Ensemble,1268191df091613a
+5,2,Full,3d635d6284679058
+5,3,Direct LLM,f4cf0fe11f5e2a90
+5,3,Full,fdffff3ace4ecc3f
+5,3,No Regression Guard,ccc38f0c6290b41d
+5,3,No Ensemble,520f46dbdde2ad4d
+5,3,No Strict Eval,70d4fb1640b6fcfe
+6,1,Direct LLM,08eb83059eb3e726
+6,1,No Strict Eval,e21e27be3514b7b9
+6,1,No Regression Guard,75d1b01d6f093d7f
+6,1,Full,71c756fb27b84404
+6,1,No Ensemble,374fb52251ca6f90
+6,2,Direct LLM,1f5d731be6d15313
+6,2,No Strict Eval,ea6a1baedd81fe92
+6,2,No Regression Guard,bfc7d963217d4fc2
+6,2,Full,1e367841a48c83a3
+6,2,No Ensemble,7b1a2ff3e08c9927
+6,3,Direct LLM,a086c253a170c458
+6,3,No Strict Eval,a854fad13b76d484
+6,3,No Regression Guard,5b8bbc16085770cc
+6,3,Full,7fb0d8e16a2daaf3
+6,3,No Ensemble,0b671c57a9f68cc6
+7,1,Direct LLM,f300da894b60938a
+7,1,No Strict Eval,f4d18c1425f63825
+7,1,Full,893c73a74721950d
+7,1,No Regression Guard,907bbdfc3228480a
+7,1,No Ensemble,3f6f480f2decd9d9
+7,2,Direct LLM,b6df6a820ff88bbd
+7,2,No Ensemble,cabfc690c986cf8b
+7,2,No Strict Eval,1dd9a8af95a3b872
+7,2,Full,009cb3f899393fb3
+7,2,No Regression Guard,5d0f230fc4f400c4
+7,3,Direct LLM,4e221f768f33dea4
+7,3,No Regression Guard,8f7a0f8426157850
+7,3,No Strict Eval,4cd387c1b5f26d7f
+7,3,Full,f1480e17c506bca5
+7,3,No Ensemble,b2bb1d4cee696ff5
+8,1,Direct LLM,1eb195040541c3a1
+8,1,No Ensemble,646cfedbd547f1bc
+8,1,No Regression Guard,6677c514ac2b3161
+8,1,Full,8601301aa0003a83
+8,1,No Strict Eval,82d3df1bc8a5d27a
+8,2,Direct LLM,7ea2b12f6bb23b4d
+8,2,Full,a9d9c8dfea419ebf
+8,2,No Ensemble,61be88d8fa5bbcf6
+8,2,No Regression Guard,0b3488cd244bac5a
+8,2,No Strict Eval,6d980fa194bb18d3
+8,3,Direct LLM,8a5f436309db5968
+8,3,No Regression Guard,b68570f99ecdb650
+8,3,Full,87fba1b076e5d9db
+8,3,No Ensemble,1b74a5fbeb2bf07f
+8,3,No Strict Eval,1b96c3510e39dcf6
+9,1,Direct LLM,a00920b632d10a42
+9,1,No Regression Guard,159555566762aaeb
+9,1,Full,2282f8847f3167d0
+9,1,No Strict Eval,382ad8317e8ca0c1
+9,1,No Ensemble,62f4cc22f8b91707
+9,2,Direct LLM,471769865a159285
+9,2,No Strict Eval,1a2b5bb7dbee183f
+9,2,No Ensemble,26959e56ae11d7f2
+9,2,Full,601c27b033872c1e
+9,2,No Regression Guard,e976b810adf4424c
+9,3,Direct LLM,db38d5df22f29813
+9,3,No Regression Guard,287e1aa260529e89
+9,3,Full,4e6b4351e367edcc
+9,3,No Ensemble,23debac0ceda2f1e
+9,3,No Strict Eval,1d7d9cd295c218b2
+10,1,Direct LLM,b8d39a6514a01721
+10,1,No Ensemble,e522e13af6f4e309
+10,1,Full,cbb8f455aa14f49d
+10,1,No Regression Guard,4ddee2315e1e7d5d
+10,1,No Strict Eval,3395f6c24e7c7c04
+10,2,Direct LLM,7eedbbead0cdc538
+10,2,Full,fc06bdee223526a2
+10,2,No Regression Guard,fc25dce7b71f5f16
+10,2,No Strict Eval,5cd86fc5ca5f8630
+10,2,No Ensemble,9f35beb5fa64f48b
+10,3,Direct LLM,ac95686bbd8b436c
+10,3,No Regression Guard,db7999c4dc714573
+10,3,Full,77a25f047941a238
+10,3,No Ensemble,a147c5e6f2390794
+10,3,No Strict Eval,0e4a70b3ceb8352e
+11,1,Direct LLM,91ff05d68047a4e4
+11,1,No Ensemble,9e895f214a26cbdf
+11,1,No Strict Eval,b99a0de120fc8dc4
+11,1,Full,6c9c2cae138eef5a
+11,1,No Regression Guard,5db1dd177001efff
+11,2,Direct LLM,221b65b0aa219ec0
+11,2,No Strict Eval,ae21be69328cb8fb
+11,2,No Ensemble,adaff6cfa101e1fa
+11,2,Full,5444d900505078e5
+11,2,No Regression Guard,de8e77c03679abbc
+11,3,Direct LLM,2c609e9716dd9ddb
+11,3,No Regression Guard,cc4a85109033aea2
+11,3,No Strict Eval,4d699ac5eb76f3ba
+11,3,Full,b27ec68739d6ba4e
+11,3,No Ensemble,34149cfd572ae3e5
+12,1,Direct LLM,a7c13dd0cf4d1fae
+12,1,No Regression Guard,33a7639fc453d908
+12,1,No Ensemble,5d2733a7fe8e2344
+12,1,Full,557610199ac7e0d0
+12,1,No Strict Eval,74c8f3f70194d5c1
+12,2,Direct LLM,71d1101fb5d787af
+12,2,No Regression Guard,e832dbb2c16799a2
+12,2,No Strict Eval,42e2c83595bcd0f4
+12,2,Full,02345bc1ad70986b
+12,2,No Ensemble,ffb1ec7571284a1e
+12,3,Direct LLM,0e1d1fbed0272759
+12,3,No Ensemble,9abf6c1ca4569e42
+12,3,Full,847f27159859e269
+12,3,No Strict Eval,950b52444ea2388d
+12,3,No Regression Guard,e9e8305341f1dad3
+13,1,Direct LLM,fd716dd9cde6229f
+13,1,No Regression Guard,83c5e194140cf5c2
+13,1,No Strict Eval,6feaffebe44f6de2
+13,1,No Ensemble,2d2cd2b1270c8436
+13,1,Full,160b71fb86abee3a
+13,2,Direct LLM,43b04614167f28fc
+13,2,Full,ddc9f53d85cfe410
+13,2,No Ensemble,737411d4822346a2
+13,2,No Regression Guard,e557161a09acdfe5
+13,2,No Strict Eval,173f0182591081af
+13,3,Direct LLM,65d0a2c3140692da
+13,3,No Regression Guard,e8ea4b18d9b0ba92
+13,3,No Ensemble,b7bed78bb148f0cb
+13,3,No Strict Eval,595af15061deace6
+13,3,Full,3abedaf67bcc3705
+14,1,Direct LLM,5cf0e999610f256e
+14,1,Full,d01734bd289b1225
+14,1,No Strict Eval,7d15cb8fa8093eb8
+14,1,No Ensemble,33c07cca0fb00c27
+14,1,No Regression Guard,75e035e7ca51ff7e
+14,2,Direct LLM,acf33348ad365470
+14,2,No Ensemble,e87bdc99fe44039e
+14,2,No Regression Guard,ceec1c2e08294df2
+14,2,No Strict Eval,36e6933ed25cea6c
+14,2,Full,717ad9fe7d76071d
+14,3,Direct LLM,d3aeb014b5d7fbd1
+14,3,No Strict Eval,4547efcebfe0161f
+14,3,Full,59fc10626acc2556
+14,3,No Regression Guard,f0844242b036d067
+14,3,No Ensemble,b24dccf443024dbc
+15,1,Direct LLM,b48937464f909ace
+15,1,No Ensemble,4bd5c6950a3f9c2b
+15,1,No Regression Guard,d0753b01e230c106
+15,1,No Strict Eval,d8776ce6eba05415
+15,1,Full,ebe1fc5b5fef5f23
+15,2,Direct LLM,8deb8b0f846be859
+15,2,Full,ba2eb3431b552cc2
+15,2,No Regression Guard,7016535a6d22b283
+15,2,No Ensemble,f7a18149b088bb6e
+15,2,No Strict Eval,7158f994da1eb134
+15,3,Direct LLM,0c2eb29e763c8b04
+15,3,No Ensemble,593e746af2ebd7a5
+15,3,No Strict Eval,3b7461fce82f57b1
+15,3,No Regression Guard,64bf0da3f9ef790e
+15,3,Full,d58b4d2db7a53cad
+16,1,Direct LLM,07013f0532fac762
+16,1,No Ensemble,e49b8076133bf88a
+16,1,No Strict Eval,ae5a61431f68085f
+16,1,Full,eef67a95af0fd21e
+16,1,No Regression Guard,a7a7adbc76981a34
+16,2,Direct LLM,8b7b8deffaab044e
+16,2,Full,24f8c0afbb410f85
+16,2,No Regression Guard,c3d43c134051be8c
+16,2,No Ensemble,58eef84bf226593e
+16,2,No Strict Eval,1c233deac2a2664a
+16,3,Direct LLM,84fd8d5e87478d43
+16,3,No Regression Guard,cc9979fc38fe4b12
+16,3,No Ensemble,39c2d1e4c57df71a
+16,3,Full,1b15fea102a268f9
+16,3,No Strict Eval,8a8041491d087898
+17,1,Direct LLM,07885cf4b30c2e31
+17,1,No Strict Eval,24e66bbf00030910
+17,1,No Ensemble,8e0fc61d1319c320
+17,1,Full,4253a78a628e9271
+17,1,No Regression Guard,12bd13931174952d
+17,2,Direct LLM,618f22e98fc2181e
+17,2,Full,7c1960b23b7a6068
+17,2,No Strict Eval,104c5d2ceb95a6c5
+17,2,No Ensemble,e78874ad22a881d8
+17,2,No Regression Guard,7a06a3a6c1d4d358
+17,3,Direct LLM,d75c4cc34ed51fba
+17,3,No Ensemble,f1c85926c62a201e
+17,3,No Regression Guard,2fdf79628b47c8bd
+17,3,Full,8b7c1153fc29a9ad
+17,3,No Strict Eval,88b8047156cc3d47
+18,1,Direct LLM,0adc987cfd22bf5d
+18,1,No Ensemble,1be461a85e572564
+18,1,No Strict Eval,8f25be9538d449ca
+18,1,No Regression Guard,87a38c1e1ba8392d
+18,1,Full,326a609623c8ab86
+18,2,Direct LLM,b94a227806672859
+18,2,No Ensemble,44b116b319e3569d
+18,2,Full,2e796441b828776b
+18,2,No Strict Eval,62ec1f4886d1ce20
+18,2,No Regression Guard,3c7a215456b3bc1e
+18,3,Direct LLM,8873f13399a06730
+18,3,No Regression Guard,1fa8384df29b7e34
+18,3,No Ensemble,40566711e2040874
+18,3,No Strict Eval,9618bf65f81bfdb7
+18,3,Full,1cb617556b06a50a
+19,1,Direct LLM,252b5f17827033eb
+19,1,Full,bf4d982ceb11db22
+19,1,No Ensemble,4aabba1f3bf96018
+19,1,No Regression Guard,01c08e0a630d9b8f
+19,1,No Strict Eval,0dc4493427de4d1a
+19,2,Direct LLM,7f02a8ede98e6c82
+19,2,Full,259a0f6847d650b4
+19,2,No Strict Eval,e53da31539f53def
+19,2,No Regression Guard,522718de924b8866
+19,2,No Ensemble,53342d76cb170e0d
+19,3,Direct LLM,2a2f7eb4fdfa228c
+19,3,No Regression Guard,0adff9add8f31d12
+19,3,No Ensemble,10d3437ca0758dfa
+19,3,Full,54758f7e20eaf32b
+19,3,No Strict Eval,ff1ebffedb1df444
+20,1,Direct LLM,eee990f83e5bb01f
+20,1,No Regression Guard,3f46eb3e9f4b26f8
+20,1,No Strict Eval,395722fbce494c61
+20,1,No Ensemble,5dffe9d9be96346d
+20,1,Full,2979e47106661ee6
+20,2,Direct LLM,c6ea9eb113bbef34
+20,2,Full,12f3c11e976e66b1
+20,2,No Strict Eval,2da34ad6b19a3c23
+20,2,No Ensemble,670af4f2aa8a2509
+20,2,No Regression Guard,81f79515677da25e
+20,3,Direct LLM,59d6c9cd93d5ff59
+20,3,No Ensemble,5bdb65430fac4cea
+20,3,Full,e63fd3e0d07da9eb
+20,3,No Strict Eval,b5c231cd1d0cddb7
+20,3,No Regression Guard,15f3c1395915b1da

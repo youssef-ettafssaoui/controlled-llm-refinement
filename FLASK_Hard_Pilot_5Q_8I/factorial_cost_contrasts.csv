@@ -1,0 +1,3 @@
+evaluator_mode,n_pairs,mean_dynamic_tokens,mean_hard_cap_tokens,mean_tokens_saved_by_dynamic,mean_relative_token_saving,mean_attempts_saved_by_dynamic
+cross_model,4,12727.0,26199.75,13472.75,0.5194939264010928,4.25
+same_model,4,13209.5,30118.25,16908.75,0.5684013927625449,4.5

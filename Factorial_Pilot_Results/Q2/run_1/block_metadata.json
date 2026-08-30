@@ -1,0 +1,62 @@
+{
+  "question_index": 2,
+  "run_id": 1,
+  "domain": "AI / Machine Learning",
+  "split": "confirmatory",
+  "question": "Explain the transformer architecture and self-attention. Analyze why transformers largely replaced recurrent neural networks for sequence modelling, including the specific RNN limitations that attention addresses.",
+  "block_seed": 2043,
+  "comparison_seed_requested": 12344,
+  "suite_label": "factorial",
+  "config_execution_order": [
+    "Same Dynamic",
+    "Cross Dynamic",
+    "Cross Hard-Cap",
+    "Same Hard-Cap"
+  ],
+  "comparison_seed_effective": 12344,
+  "measurement_round": 1,
+  "measurement_round_audit": [
+    {
+      "round": 1,
+      "seed": 12344,
+      "successful_labels": [
+        "Cross Dynamic",
+        "Cross Hard-Cap",
+        "Direct LLM",
+        "Same Dynamic",
+        "Same Hard-Cap"
+      ],
+      "failures": {}
+    }
+  ],
+  "prefix_audits": [
+    {
+      "evaluator_mode": "cross_model",
+      "dynamic_config": "Cross Dynamic",
+      "hard_cap_config": "Cross Hard-Cap",
+      "dynamic_attempts": 3,
+      "hard_cap_attempts": 3,
+      "compared_attempts": 3,
+      "prefix_match": true,
+      "first_mismatch_iteration": null
+    },
+    {
+      "evaluator_mode": "same_model",
+      "dynamic_config": "Same Dynamic",
+      "hard_cap_config": "Same Hard-Cap",
+      "dynamic_attempts": 3,
+      "hard_cap_attempts": 3,
+      "compared_attempts": 3,
+      "prefix_match": true,
+      "first_mismatch_iteration": null
+    }
+  ],
+  "require_prefix_match": true,
+  "physical_suite_usage": {
+    "total": 65969,
+    "prompt": 43851,
+    "completion": 22118,
+    "calls": 34,
+    "successful_calls": 34
+  }
+}

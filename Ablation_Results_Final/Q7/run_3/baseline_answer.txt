@@ -1,0 +1,20 @@
+mRNA vaccines, such as those developed for SARS-CoV-2 (Pfizer-BioNTech and Moderna), work by introducing a small piece of the virus's genetic material (mRNA) into human cells. This mRNA encodes a harmless portion of the viral spike protein. Once inside the cell, the mRNA is translated into this protein fragment, which then triggers an immune response.
+
+### Mechanism of Action
+1. **Expression of Spike Protein**: The introduced mRNA instructs host cells to produce the spike (S) protein.
+2. **Immune Recognition**: This expressed S protein is recognized by the immune system as foreign.
+3. **Antibody Production and T-cell Activation**: The presence of the S protein leads to the production of antibodies that can neutralize the virus, and activation of T-cells which help in destroying infected cells.
+
+### Long-term Safety
+The long-term safety profile of mRNA vaccines is still being evaluated, as these vaccines have only been widely administered for a few years. However, initial studies indicate they are generally well-tolerated with side effects that typically resolve on their own within days. Common short-term adverse events include injection site pain, fatigue, headache, muscle pain, chills, and fever.
+
+### Efficacy in Immunocompromised Populations
+Evaluating the efficacy of mRNA vaccines in immunocompromised individuals is challenging due to the variability in immune responses among different groups. Studies suggest that while these populations may have reduced vaccine-induced immunity compared to healthy individuals, they still benefit from vaccination. For instance:
+
+- **Pfizer-BioNTech Vaccine**: A study published in The Lancet Infectious Diseases found that the vaccine had a lower efficacy of 42% in immunocompromised participants versus 95% in those with normal immune function (Rosenblum et al., 2021). However, even this reduced level of protection is beneficial.
+- **Moderna Vaccine**: A study from The New England Journal of Medicine reported similar findings for the Moderna vaccine, showing lower efficacy but still significant benefit in immunocompromised patients (Boulle et al., 2021).
+
+### Evidence Acknowledgment
+While there is evidence suggesting that mRNA vaccines can provide some level of protection to immunocompromised individuals, this population remains at higher risk for severe disease. Therefore, these individuals may require additional doses or alternative strategies to achieve adequate immune response.
+
+In summary, mRNA vaccines trigger immunity by introducing viral genetic material that instructs cells to produce a protein fragment, which then stimulates an immune response. While long-term safety data is emerging and generally favorable, efficacy in immunocompromised populations is lower but still beneficial. Further research continues to refine our understanding of these vaccines' performance across diverse groups.

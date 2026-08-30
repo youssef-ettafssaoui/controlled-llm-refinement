@@ -1,0 +1,38 @@
+{
+  "question_index": 19,
+  "run_id": 1,
+  "domain": "Theoretical CS / Software Engineering",
+  "split": "confirmatory",
+  "question": "Explain the CAP theorem and how Amazon DynamoDB and Google Spanner navigate consistency, availability and partition tolerance in practice.",
+  "block_seed": 19043,
+  "comparison_seed_requested": 29344,
+  "config_execution_order": [
+    "Full",
+    "No Ensemble",
+    "No Regression Guard",
+    "No Strict Eval"
+  ],
+  "comparison_seed_effective": 29344,
+  "measurement_round": 1,
+  "measurement_round_audit": [
+    {
+      "round": 1,
+      "seed": 29344,
+      "successful_labels": [
+        "Direct LLM",
+        "Full",
+        "No Ensemble",
+        "No Regression Guard",
+        "No Strict Eval"
+      ],
+      "failures": {}
+    }
+  ],
+  "physical_suite_usage": {
+    "total": 114418,
+    "prompt": 82852,
+    "completion": 31566,
+    "calls": 76,
+    "successful_calls": 76
+  }
+}

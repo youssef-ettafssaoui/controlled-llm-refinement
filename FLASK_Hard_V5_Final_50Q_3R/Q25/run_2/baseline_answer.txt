@@ -1,0 +1,66 @@
+```java
+import javax.net.ssl.SSLContext;
+import javax.net.ssl.SSLSocketFactory;
+import javax.net.ssl.TrustManagerFactory;
+import java.security.KeyManagementException;
+import java.security.NoSuchAlgorithmException;
+import java.security.cert.CertificateException;
+import java.util.Arrays;
+
+public class SSLConfigurator {
+
+    private static final String SSLV2 = "SSLv2";
+    private static final String TLS = "TLS";
+    private static final X509HostnameVerifier ALLOW_ALL_HOSTNAME_VERIFIER = new AllowAllHostnameVerifier();
+    private static final X509HostnameVerifier BROWSER_COMPATIBLE_HOSTNAME_VERIFIER = new BrowserCompatibleHostnameVerifier();
+    private static final String[] SUPPORTED_CIPHER_SUITES = {"SSL_RSA_WITH_RC4_128_SHA", "SSL_RSA_WITH_RC4_128_MD5"};
+    private static final String[] SUPPORTED_PROTOCOLS = {"SSLv2", "TLS"};
+
+    public static void main(String[] args) {
+        try {
+            SSLContext sslContext = SSLContext.getInstance(TLS);
+            TrustManagerFactory trustManagerFactory = TrustManagerFactory.getInstance(TrustManagerFactory.getDefaultAlgorithm());
+            trustManagerFactory.init((java.security.cert.Certificate[]) null);
+            sslContext.init(null, trustManagerFactory.getTrustManagers(), null);
+            SSLSocketFactory socketFactory = sslContext.getSocketFactory();
+
+            X509HostnameVerifier hostnameVerifier = BROWSER_COMPATIBLE_HOSTNAME_VERIFIER;
+            String[] split = SUPPORTED_PROTOCOLS;
+            Socket socket = socketFactory.createSocket("hostname", 443);
+            socket = socketFactory.createLayeredSocket(socket, "hostname", 443, true, hostnameVerifier);
+            socket.connectSocket();
+
+            X509HostnameVerifier getHostnameVerifier = socketFactory.getHostnameVerifier();
+            getHostnameVerifier.verify("hostname", Arrays.asList(split));
+        } catch (KeyManagementException | NoSuchAlgorithmException | CertificateException e) {
+            e.printStackTrace();
+        }
+    }
+}
+
+class AllowAllHostnameVerifier implements X509HostnameVerifier {
+    @Override
+    public void verify(String hostname, SSLSession session) {
+        // Always verify the hostname
+    }
+
+    @Override
+    public boolean verify(String hostname, javax.net.ssl.X509Certificate cert) {
+        return true;
+    }
+}
+
+class BrowserCompatibleHostnameVerifier implements X509HostnameVerifier {
+    @Override
+    public void verify(String hostname, SSLSession session) {
+        // Verify the hostname based on browser compatibility
+    }
+
+    @Override
+    public boolean verify(String hostname, javax.net.ssl.X509Certificate cert) {
+        return javax.net.ssl.SSLSession.getPeerPrincipal(cert).getName().equals(hostname);
+    }
+}
+```
+
+This code initializes an SSL context using the default trust material from the `cacerts` file, creates an `SSLSocketFactory`, and sets up hostname verification. Note that the `verify` method in `X509HostnameVerifier` is not called directly in the provided code, but it is part of the interface.

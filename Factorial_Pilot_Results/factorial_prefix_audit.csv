@@ -1,0 +1,3 @@
+evaluator_mode,n_rows,matched_prefix_rows,all_prefixes_match
+cross_model,4,4,True
+same_model,4,4,True

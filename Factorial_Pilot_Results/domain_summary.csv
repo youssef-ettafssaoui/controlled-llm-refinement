@@ -1,0 +1,6 @@
+domain,config,final_score_mean,final_score_std,n_questions
+AI / Machine Learning,Cross Dynamic,0.675,0.03535533905932737,2
+AI / Machine Learning,Cross Hard-Cap,0.675,0.03535533905932737,2
+AI / Machine Learning,Direct LLM,0.6625000000000001,0.017677669529663743,2
+AI / Machine Learning,Same Dynamic,0.6625000000000001,0.017677669529663743,2
+AI / Machine Learning,Same Hard-Cap,0.6625000000000001,0.017677669529663743,2

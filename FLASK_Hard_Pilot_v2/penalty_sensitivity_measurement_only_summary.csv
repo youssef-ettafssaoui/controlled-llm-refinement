@@ -1,0 +1,16 @@
+config,penalty_multiplier,scope,score_mean,score_std,n_questions
+Cross Dynamic,0.5,measurement_only_fixed_outputs_not_full_loop,0.6499999999999999,0.1060660171779821,2
+Cross Dynamic,1.0,measurement_only_fixed_outputs_not_full_loop,0.625,0.10606601717798207,2
+Cross Dynamic,1.5,measurement_only_fixed_outputs_not_full_loop,0.6000000000000001,0.10606601717798218,2
+Cross Hard-Cap,0.5,measurement_only_fixed_outputs_not_full_loop,0.6499999999999999,0.1060660171779821,2
+Cross Hard-Cap,1.0,measurement_only_fixed_outputs_not_full_loop,0.625,0.10606601717798207,2
+Cross Hard-Cap,1.5,measurement_only_fixed_outputs_not_full_loop,0.6000000000000001,0.10606601717798218,2
+Direct LLM,0.5,measurement_only_fixed_outputs_not_full_loop,0.5249999999999999,0.07071067811865478,2
+Direct LLM,1.0,measurement_only_fixed_outputs_not_full_loop,0.5,0.0707106781186548,2
+Direct LLM,1.5,measurement_only_fixed_outputs_not_full_loop,0.475,0.0707106781186548,2
+Same Dynamic,0.5,measurement_only_fixed_outputs_not_full_loop,0.75,0.07071067811865482,2
+Same Dynamic,1.0,measurement_only_fixed_outputs_not_full_loop,0.7375,0.08838834764831845,2
+Same Dynamic,1.5,measurement_only_fixed_outputs_not_full_loop,0.7250000000000001,0.1060660171779821,2
+Same Hard-Cap,0.5,measurement_only_fixed_outputs_not_full_loop,0.75,0.07071067811865482,2
+Same Hard-Cap,1.0,measurement_only_fixed_outputs_not_full_loop,0.7375,0.08838834764831845,2
+Same Hard-Cap,1.5,measurement_only_fixed_outputs_not_full_loop,0.7250000000000001,0.1060660171779821,2

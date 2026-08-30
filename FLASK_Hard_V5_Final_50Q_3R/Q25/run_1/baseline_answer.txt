@@ -1,0 +1,71 @@
+```java
+import javax.net.ssl.SSLContext;
+import javax.net.ssl.SSLSocketFactory;
+import javax.net.ssl.TrustManagerFactory;
+import java.security.KeyManagementException;
+import java.security.KeyStore;
+import java.security.cert.X509Certificate;
+
+public class SSLConfigurator {
+
+    private static final String SSLV2 = "SSLv2";
+    private static final X509HostnameVerifier STRICT_HOSTNAME_VERIFIER = new StringHostVerifier("Strict");
+    private static final X509HostnameVerifier ALLOW_ALL_HOSTNAME_VERIFIER = new StringHostVerifier("AllowAll");
+    private static final X509HostnameVerifier BROWSER_COMPATIBLE_HOSTNAME_VERIFIER = new StringHostVerifier("Browser");
+
+    public static void main(String[] args) {
+        try {
+            SSLSocketFactory socketFactory = getSystemSocketFactory();
+            String[] supportedProtocols = {"TLS"};
+            String[] supportedCipherSuites = {"TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256"};
+
+            // Example usage
+            Socket socket = socketFactory.createSocket("example.com", 443);
+            socket.connect();
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
+    }
+
+    private static SSLSocketFactory getSystemSocketFactory() throws KeyManagementException {
+        SSLContext sslContext = SSLContext.getInstance("TLS");
+        KeyStore keyStore = KeyStore.getInstance("JKS");
+        keyStore.load(null, null);
+        TrustManagerFactory trustManagerFactory = TrustManagerFactory.getInstance(TrustManagerFactory.getDefaultAlgorithm());
+        trustManagerFactory.init(keyStore);
+        sslContext.init(null, trustManagerFactory.getTrustManagers(), null);
+        return sslContext.getSocketFactory();
+    }
+
+    private static class StringHostVerifier implements X509HostnameVerifier {
+        private final String name;
+
+        public StringHostVerifier(String name) {
+            this.name = name;
+        }
+
+        @Override
+        public void verify(String hostname, javax.net.ssl.SSLSocket sslSocket, String sslSessionId) {
+            System.out.println("Hostname verifier: " + name);
+        }
+
+        @Override
+        public void verify(String hostname, java.security.cert.X509Certificate cert) {
+            System.out.println("Hostname verifier: " + name);
+        }
+
+        @Override
+        public void verify(String hostname, java.security.cert.X509Certificate[] chain, String sslSessionId) {
+            System.out.println("Hostname verifier: " + name);
+        }
+
+        @Override
+        public boolean verify(String hostname, javax.net.ssl.SSLSocket sslSocket, java.security.cert.X509Certificate[] chain, String sslSessionId) {
+            System.out.println("Hostname verifier: " + name);
+            return true;
+        }
+    }
+}
+```
+
+This code initializes an `SSLSocketFactory` using the default trust material from the `cacerts` file, as specified in the Java security properties directory. It does not take system properties into consideration. The `X509HostnameVerifier` is set to `BROWSER_COMPATIBLE_HOSTNAME_VERIFIER` for demonstration purposes.

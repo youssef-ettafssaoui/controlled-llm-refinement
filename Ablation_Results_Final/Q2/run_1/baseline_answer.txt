@@ -1,0 +1,51 @@
+The transformer architecture, introduced in the 2017 paper "Attention is All You Need" by Vaswani et al., revolutionized natural language processing (NLP) and other sequence modeling tasks by replacing recurrent neural networks (RNNs). The key innovation of transformers lies in their self-attention mechanism.
+
+### Transformer Architecture
+
+The transformer consists primarily of two main components: the encoder and the decoder. Both are composed of multiple layers, each containing self-attention mechanisms and feed-forward neural network layers.
+
+1. **Self-Attention Mechanism**: At its core, the transformer uses a multi-head self-attention mechanism to weigh the importance of different elements in a sequence for predicting each element's output. This allows the model to focus on relevant parts of the input sequence when generating an output at any given position. The formula for the attention score between two tokens \(i\) and \(j\) is:
+   \[
+   \text{Attention}(Q, K, V) = \text{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)V
+   \]
+   where \(Q\), \(K\), and \(V\) are the query, key, and value matrices derived from the input sequence. This mechanism enables the model to capture long-range dependencies in sequences.
+
+2. **Multi-Head Attention**: To improve the model's ability to capture different types of relationships between elements, transformers use multiple attention heads, each computing a separate attention function. The final output is obtained by concatenating the outputs of all heads and applying a linear transformation:
+   \[
+   \text{MultiHead}(Q, K, V) = \text{Concat}(\text{head}_1, ..., \text{head}_h)W^O
+   \]
+   where \(h\) is the number of attention heads.
+
+3. **Feed-Forward Network**: After self-attention, a feed-forward network processes each position independently:
+   \[
+   FFN(x) = \max(0, xW_1 + b_1)W_2 + b_2
+   \]
+   This step adds non-linearity and allows the model to learn complex functions.
+
+4. **Layer Normalization**: Both self-attention and feed-forward layers are followed by layer normalization:
+   \[
+   \text{LayerNorm}(x) = \frac{x - \mu}{\sqrt{\sigma^2 + \epsilon}}
+   \]
+   where \(\mu\) and \(\sigma^2\) are the mean and variance of \(x\), respectively.
+
+### Why Transformers Replaced RNNs
+
+Transformers largely replaced RNNs for sequence modeling due to several key advantages:
+
+1. **Parallelization**: Unlike RNNs, which process sequences sequentially (one token at a time), transformers can process all tokens in parallel during the self-attention step. This significantly speeds up training and inference.
+
+2. **Long-Range Dependencies**: The self-attention mechanism allows the model to weigh the importance of any part of the input sequence when predicting each element, making it easier to capture long-range dependencies without the vanishing gradient problem that plagues RNNs.
+
+3. **Efficiency in Training**: Transformers can be trained using large batch sizes due to their parallelizable nature, which helps in faster convergence and better generalization.
+
+4. **Scalability**: The architecture of transformers scales well with increasing sequence length, making them suitable for handling longer input sequences more effectively than RNNs.
+
+### Specific RNN Limitations Addressed by Attention
+
+1. **Vanishing/Exploding Gradients**: Long short-term memory (LSTM) networks mitigate this issue to some extent but still suffer from it in very long sequences. The self-attention mechanism in transformers avoids the need for gradient flow through time, thereby addressing this limitation.
+
+2. **Sequential Processing**: RNNs process inputs sequentially, which can be computationally expensive and limits their ability to handle parallelization. Transformers overcome this by processing all tokens simultaneously.
+
+3. **Memory Requirements**: While both models have similar memory requirements in terms of parameters, the parallel nature of transformers makes them more efficient in practice, especially for large-scale applications like machine translation and language understanding tasks.
+
+In summary, the transformer architecture with its self-attention mechanism addresses key limitations of RNNs by enabling parallel processing, effectively handling long-range dependencies, and improving training efficiency. These advantages have made transformers the preferred choice for a wide range of sequence modeling tasks in NLP and beyond.

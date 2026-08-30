@@ -1,0 +1,18 @@
+Moral realism posits that moral statements can be true or false, and some argue it enhances effective moral reasoning by grounding ethics in objective truths. Critics of moral realism contend that moral truths are subjective or constructed through social practices rather than discovered.
+
+### Arguments for Moral Realism
+
+1. **Objective Truth**: Proponents like G.E. Moore claim moral properties exist independently of human beliefs or cultural norms, providing a stable foundation for ethical principles.
+2. **Moral Progress**: If moral facts are objective, they can guide societal improvement and progress towards better standards of conduct.
+
+### Arguments Against Moral Realism
+
+1. **Subjectivity and Relativism**: Critics argue that moral values are culturally constructed (e.g., Thomas Nagel), making it difficult to assert universal moral truths.
+2. **Lack of Empirical Evidence**: It is challenging to empirically verify the existence of moral facts, unlike scientific facts.
+
+### Impact on AI Alignment
+
+1. **Objective Moral Standards**: If AI systems adopt realist ethics, they might prioritize objective moral principles over subjective preferences, potentially leading to more ethical outcomes.
+2. **Subjective Preferences**: In contrast, if AI bases its actions on constructed or culturally specific norms (non-realist views), it may struggle with consistency and universality in moral reasoning.
+
+The debate between moral realism and anti-realism thus influences how AI systems are designed and aligned with human values. Realist approaches might offer clearer guidelines but face challenges in validation, while non-realist perspectives emphasize the importance of social context but risk inconsistency.

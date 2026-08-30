@@ -1,0 +1,2 @@
+question_index,run_id,domain,benchmark,benchmark_id,question,error_type,error
+5,1,['Math'],flask_hard,5,Design a medium-level sudoku puzzle.,RuntimeError,matched-prefix audit failed for same_model at iteration 1

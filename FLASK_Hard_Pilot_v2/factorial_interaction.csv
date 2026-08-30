@@ -1,0 +1,2 @@
+estimand,statistical_unit,n_questions,mean_interaction,wilcoxon_stat,p_value_two_sided,note,cohens_dz,rank_biserial_r,ci95_low,ci95_high
+(Cross Dynamic - Same Dynamic) - (Cross Hard-Cap - Same Hard-Cap),question_mean_across_runs,2,0.0,,,n < 3; inferential test not run,,,0.0,0.0

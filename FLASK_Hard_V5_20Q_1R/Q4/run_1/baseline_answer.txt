@@ -1,0 +1,7 @@
+These questions are not duplicates. 
+
+Question 1 focuses on understanding the advantages of multiprocessing over threading, specifically addressing the Global Interpreter Lock (GIL) and asking if threading can achieve the same benefits.
+
+Question 2 is more practical, seeking clarification on the differences between `threading.Thread()` and `multiprocessing.Process()`, and how to manage a queue of jobs to run in parallel with controlled concurrency. It also asks for recommendations on resources for learning these modules effectively.
+
+While both questions touch on the topic of threading and multiprocessing, they are distinct in their focus and the specific issues they address.

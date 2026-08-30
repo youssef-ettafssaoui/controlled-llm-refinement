@@ -1,0 +1,8 @@
+comparison,config_a,config_b,alternative,statistical_unit,n_pairs,mean_a,mean_b,mean_difference,wilcoxon_stat,p_value,significant_p05,note,role,holm_p_value,significant_holm_p05
+No Ensemble > Full,No Ensemble,Full,greater,question_mean_across_runs,1,0.725,0.75,-0.025000000000000022,,,,n < 3; inferential test not run,primary_pre_specified,,
+No Ensemble > No Regression Guard,No Ensemble,No Regression Guard,greater,question_mean_across_runs,1,0.725,0.75,-0.025000000000000022,,,,n < 3; inferential test not run,primary_pre_specified,,
+No Ensemble > No Strict Eval,No Ensemble,No Strict Eval,greater,question_mean_across_runs,1,0.725,0.725,0.0,,,,n < 3; inferential test not run,primary_pre_specified,,
+Full > Direct LLM,Full,Direct LLM,greater,question_mean_across_runs,1,0.75,0.725,0.025000000000000022,,,,n < 3; inferential test not run,secondary_exploratory,,
+No Ensemble > Direct LLM,No Ensemble,Direct LLM,greater,question_mean_across_runs,1,0.725,0.725,0.0,,,,n < 3; inferential test not run,secondary_exploratory,,
+Full > No Strict Eval,Full,No Strict Eval,greater,question_mean_across_runs,1,0.75,0.725,0.025000000000000022,,,,n < 3; inferential test not run,secondary_exploratory,,
+Full vs No Regression Guard,Full,No Regression Guard,two-sided,question_mean_across_runs,1,0.75,0.75,0.0,,,,n < 3; inferential test not run,secondary_exploratory,,

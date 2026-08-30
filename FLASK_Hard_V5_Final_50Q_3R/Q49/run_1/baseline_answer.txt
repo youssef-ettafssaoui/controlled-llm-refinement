@@ -1,0 +1,15 @@
+```cpp
+void endSorting() {
+    // This method is called once before initial sorting starts the first time.
+    // Note: As of 3.8, a completion proposal computer can request that proposals are resorted.
+    // If such a computer is active, then this method will not be called.
+    // Clients may override the default implementation, which does nothing.
+}
+
+// Example usage:
+// class MySorter {
+//     void endSorting() override {
+//         // Custom implementation
+//     }
+// };
+```

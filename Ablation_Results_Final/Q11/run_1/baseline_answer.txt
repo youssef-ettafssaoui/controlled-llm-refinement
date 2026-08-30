@@ -1,0 +1,21 @@
+The General Data Protection Regulation (GDPR) includes a "right to be forgotten," which allows individuals to request that personal data about them be deleted under certain conditions. This right is balanced against other rights, particularly freedom of expression and the need for public interest information. 
+
+### Tension with Expression and Public Interest Information
+
+1. **Freedom of Expression**: The European Court of Human Rights (ECHR) in cases such as _Svoboda v. Czech Republic_ has recognized a strong right to freedom of expression under Article 10 of the European Convention on Human Rights (ECHR). This includes the right to receive and impart information and ideas through any medium.
+
+2. **Public Interest**: The ECHR and other courts have also acknowledged the public interest in maintaining access to certain types of information, especially when it concerns matters of general concern or significant public importance. For example, in _Müller v. Germany_, the court recognized that certain information may serve a legitimate public interest.
+
+### Balancing Act
+
+1. **Case Law from the Court of Justice of the European Union (CJEU)**: The CJEU has played a crucial role in balancing these rights through its case law. In _Google Spain SL, Google Inc. v Agencia Española de Protección de Datos_, the court ruled that individuals have a right to be forgotten and that search engines must remove links to information about them upon request under certain conditions. However, this decision is not absolute.
+
+2. **Public Interest Exceptions**: The CJEU has also recognized exceptions where public interest can override an individual's right to be forgotten. In _Costa v. Google Inc._, the court stated that the right of access to information and freedom of expression must be balanced against the right to privacy and data protection. It held that search engines should not remove links when the information is of "public interest."
+
+3. **National Courts**: National courts in European countries also play a significant role in balancing these rights. For instance, the French Cour de justice de la République has considered cases where public figures' right to be forgotten conflicts with their right to freedom of expression and public interest.
+
+### Uncertainty
+
+The exact balance between the right to be forgotten and other rights can vary depending on the specific circumstances and the interpretation by different courts. The application of these principles is not always straightforward, as it requires a case-by-case assessment of whether the public interest in maintaining access to certain information outweighs an individual's privacy concerns.
+
+In summary, while GDPR grants individuals the right to be forgotten, European courts balance this with freedom of expression and public interest through nuanced interpretations that recognize both the importance of personal privacy and the value of accessible public information.

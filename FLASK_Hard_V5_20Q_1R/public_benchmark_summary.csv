@@ -1,0 +1,6 @@
+benchmark,config,final_score_mean,final_score_std,n_questions,measurement_protocol
+flask_hard,Cross Dynamic,0.6174999999999999,0.14409426739026382,20,fixed_blind_rubric_not_official_benchmark_judge
+flask_hard,Cross Hard-Cap,0.63325,0.1453084287771505,20,fixed_blind_rubric_not_official_benchmark_judge
+flask_hard,Direct LLM,0.551875,0.10959517313132094,20,fixed_blind_rubric_not_official_benchmark_judge
+flask_hard,Same Dynamic,0.6443749999999999,0.1304392251102728,20,fixed_blind_rubric_not_official_benchmark_judge
+flask_hard,Same Hard-Cap,0.62,0.1380312702938989,20,fixed_blind_rubric_not_official_benchmark_judge

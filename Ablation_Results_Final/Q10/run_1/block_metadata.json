@@ -1,0 +1,38 @@
+{
+  "question_index": 10,
+  "run_id": 1,
+  "domain": "Law / Governance",
+  "split": "confirmatory",
+  "question": "Analyze privity of contract and third-party rights in common law, how the UK Contracts (Rights of Third Parties) Act 1999 changed the framework, and its remaining limits.",
+  "block_seed": 10043,
+  "comparison_seed_requested": 20344,
+  "config_execution_order": [
+    "No Ensemble",
+    "Full",
+    "No Regression Guard",
+    "No Strict Eval"
+  ],
+  "comparison_seed_effective": 20344,
+  "measurement_round": 1,
+  "measurement_round_audit": [
+    {
+      "round": 1,
+      "seed": 20344,
+      "successful_labels": [
+        "Direct LLM",
+        "Full",
+        "No Ensemble",
+        "No Regression Guard",
+        "No Strict Eval"
+      ],
+      "failures": {}
+    }
+  ],
+  "physical_suite_usage": {
+    "total": 101147,
+    "prompt": 73755,
+    "completion": 27392,
+    "calls": 58,
+    "successful_calls": 58
+  }
+}

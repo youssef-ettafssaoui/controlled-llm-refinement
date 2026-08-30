@@ -1,0 +1,30 @@
+Privity of contract is a fundamental principle in common law that restricts contractual obligations to only those parties who have entered into the agreement. Historically, this meant that third parties had no direct rights or remedies under a contract, even if they were intended beneficiaries.
+
+### Common Law Framework
+
+1. **Historical Context**: Under traditional common law, third parties generally lacked standing to sue on the terms of a contract because they were not privy (parties) to it. This principle was rooted in the idea that contracts are personal and cannot be enforced by or against non-parties.
+
+2. **Exceptions**: There were limited exceptions where third parties could benefit from a contract, such as when a contract explicitly conferred rights on a third party or when a third party was intended to be a beneficiary (e.g., beneficiaries under a trust).
+
+### The UK Contracts (Rights of Third Parties) Act 1999
+
+The UK Contracts (Rights of Third Parties) Act 1999 aimed to expand the scope of contractual obligations by allowing certain third parties to enforce contract terms. Key provisions include:
+
+1. **Section 1**: This section provides that a person who is not a party to a contract can claim rights under it if:
+   - The contract expressly confers a benefit on them, or
+   - The other party to the contract knew they were intended to be a beneficiary at the time of contracting.
+
+2. **Section 3**: This section allows third parties to sue for damages in certain cases where they have suffered loss as a result of a breach by one party to the contract.
+
+### Changes and Limits
+
+1. **Expansion of Third-Party Rights**: The Act significantly expanded the ability of third parties to enforce contracts, particularly in business-to-business contexts. It allowed commercial entities to benefit from contractual terms without being formal parties to the agreement.
+
+2. **Limitations**:
+   - **Express Terms Only**: A third party can only enforce rights if they were explicitly mentioned or intended as beneficiaries.
+   - **Breach of Contract**: For a third party to claim damages, there must be a breach by one of the contracting parties that causes them loss.
+   - **Intentional Beneficiaries**: The Act does not apply to all types of third-party beneficiaries. It primarily applies to commercial situations where the intention to benefit a third party is clear.
+
+3. **Uncertainty and Interpretation**: Despite the Act, some aspects remain uncertain. For instance, determining whether a third party was intended as a beneficiary can sometimes be ambiguous, leading to legal disputes over interpretation.
+
+In summary, while the 1999 Act significantly broadened the scope of third-party rights in contract law, it still operates within specific parameters and does not fully eliminate the privity requirement. The Act primarily benefits commercial relationships where clear intentions are present but leaves room for judicial interpretation in complex cases.

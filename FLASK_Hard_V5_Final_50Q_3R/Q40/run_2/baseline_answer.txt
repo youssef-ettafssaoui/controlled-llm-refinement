@@ -1,0 +1,3 @@
+35...Rh6#
+
+This move Rh6# checkmates the white king. The rook on h6 delivers a discovered check with the bishop, forcing the king to move to h3, where it is checked again by the rook on g6, leading to checkmate.

@@ -1,0 +1,6 @@
+domain,config,final_score_mean,final_score_std,n_questions
+AI / Machine Learning,Direct LLM,0.725,,1
+AI / Machine Learning,Full,0.75,,1
+AI / Machine Learning,No Ensemble,0.725,,1
+AI / Machine Learning,No Regression Guard,0.75,,1
+AI / Machine Learning,No Strict Eval,0.725,,1

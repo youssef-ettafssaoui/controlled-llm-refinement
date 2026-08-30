@@ -1,0 +1,37 @@
+Shor's quantum factoring algorithm is a polynomial-time quantum algorithm for integer factorization, named after mathematician Peter Shor who published it in 1994. The algorithm leverages the power of quantum computing to solve the problem of factoring large integers efficiently, which has significant implications for cryptographic systems like RSA.
+
+### Algorithm Overview
+
+Shor's algorithm operates by reducing the problem of integer factorization to a period-finding problem. Here is a high-level overview:
+
+1. **Classical Preprocessing**: Given an odd composite number \( N \), choose a random number \( a < N \) that is coprime with \( N \).
+
+2. **Quantum Subroutine (Period-Finding)**: Utilize quantum parallelism to compute the function \( f(x) = a^x \mod N \). The goal is to find the period \( r \) of this function, where \( r \) is the smallest positive integer such that \( a^{r} \equiv 1 \pmod{N} \).
+
+3. **Classical Postprocessing**: Once the period \( r \) is found, check if it is even and not equal to 1 or \( N-1 \). If so, compute \( d = \gcd(a^{r/2} + 1, N) \) and \( e = \gcd(a^{r/2} - 1, N) \).
+
+4. **Factorization**: The values of \( d \) and \( e \) are potential factors of \( N \). If either is a non-trivial factor (i.e., not 1 or \( N \)), then the algorithm has successfully factored \( N \).
+
+### Implications for RSA Encryption
+
+RSA encryption relies on the difficulty of integer factorization. The security of RSA keys depends on the computational infeasibility of factoring large composite numbers, which is assumed to be a hard problem for classical computers. However, Shor's quantum algorithm can efficiently solve this problem.
+
+- **Efficiency**: On a sufficiently powerful quantum computer, Shor's algorithm can factorize \( N \) in polynomial time relative to the size of \( N \), making it exponentially faster than any known classical algorithms.
+  
+- **Breakage of RSA**: If large-scale quantum computers become available and are reliable enough to implement Shor's algorithm, they could break RSA encryption by efficiently factoring the public keys. This would render many current cryptographic systems insecure.
+
+### Post-Quantum Cryptography
+
+Post-quantum cryptography aims to develop new cryptographic algorithms that remain secure against both classical and quantum attacks. The advent of Shor's algorithm has spurred significant research in this field:
+
+1. **Lattice-Based Cryptography**: Schemes like Learning with Errors (LWE) and Ring-LWE are based on the hardness of lattice problems, which are believed to be resistant to quantum attacks.
+
+2. **Code-Based Cryptography**: These schemes rely on error-correcting codes, particularly those that are hard for both classical and quantum computers to break.
+
+3. **Hash-Based Signatures**: For example, the Merkle signature scheme can provide long-term security as it does not require any assumptions about the difficulty of solving problems like integer factorization or discrete logarithms.
+
+4. **Multivariate Polynomial Cryptography**: These schemes are based on the difficulty of solving systems of multivariate polynomial equations over finite fields, which is another hard problem for both classical and quantum computers.
+
+### Conclusion
+
+Shor's quantum factoring algorithm poses a significant threat to RSA encryption by providing an efficient method to factor large integers. To mitigate this risk, post-quantum cryptography has emerged as a critical research area focusing on developing cryptographic systems that are secure against attacks from both classical and quantum computers.

@@ -1,0 +1,22 @@
+The CAP theorem states that a distributed system can exhibit at most two out of three desirable properties: Consistency (C), Availability (A), and Partition Tolerance (P). This theorem highlights the inherent trade-offs between these three critical aspects in designing distributed systems.
+
+### Amazon DynamoDB
+
+DynamoDB prioritizes **Consistency** and **Partition Tolerance**, while sacrificing full **Availability**. In practice, DynamoDB operates with a strong consistency model for read operations by default, ensuring that any read operation returns the most recent write or an error if the system is partitioned. However, this can lead to temporary unavailability during certain types of maintenance or network partitions.
+
+To achieve high availability and partition tolerance, DynamoDB employs a distributed architecture with multiple replicas across multiple AWS regions. This design ensures that data remains accessible even in case of regional outages, but it may not guarantee immediate consistency for all read operations due to the eventual consistency model available as an option.
+
+### Google Spanner
+
+Google Spanner takes a different approach by prioritizing **Consistency**, **Availability**, and **Partition Tolerance**. It achieves this through its use of distributed timestamps and a clever technique called **Time Travel Read** (TTR). Spanner ensures that all nodes have consistent views of the database state, allowing for strong consistency across the system.
+
+Spanner uses a global logical clock to timestamp transactions and maintain causality between operations. This mechanism, combined with its distributed nature, allows it to provide high availability even in the presence of network partitions. Spanner achieves this by automatically routing requests around unavailable nodes and ensuring that all replicas are eventually consistent.
+
+In practice, while Spanner offers strong consistency for read operations, write operations may experience temporary unavailability during maintenance or partition events. However, Spanner's design ensures that once a transaction is committed, it will be visible to subsequent reads, thus maintaining the desired properties of CAP theorem in a distributed environment.
+
+### Summary
+
+- **DynamoDB**: Prioritizes consistency and partition tolerance over availability, offering strong read consistency but potentially lower write availability during maintenance or partitions.
+- **Spanner**: Aims for full compliance with the CAP theorem by ensuring consistency, availability, and partition tolerance through advanced timestamping and routing mechanisms.
+
+Both systems demonstrate how different trade-offs can be made to navigate the constraints of the CAP theorem in practice.

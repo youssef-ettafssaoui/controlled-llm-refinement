@@ -1,0 +1,6 @@
+benchmark,difficulty,config,final_score_mean,final_score_std,n_questions
+flask_hard,expert level knowledge,Cross Dynamic,0.6294,0.09422617769154323,50
+flask_hard,expert level knowledge,Cross Hard-Cap,0.6610833333333334,0.08282074494745136,50
+flask_hard,expert level knowledge,Direct LLM,0.5550833333333334,0.12156939196809395,50
+flask_hard,expert level knowledge,Same Dynamic,0.6377166666666667,0.10178422583150062,50
+flask_hard,expert level knowledge,Same Hard-Cap,0.6489666666666666,0.08797764996534084,50

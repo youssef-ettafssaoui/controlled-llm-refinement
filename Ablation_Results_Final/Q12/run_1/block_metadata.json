@@ -1,0 +1,38 @@
+{
+  "question_index": 12,
+  "run_id": 1,
+  "domain": "Climate / Environment",
+  "split": "confirmatory",
+  "question": "Discuss governance challenges of solar radiation management, including unilateral deployment, termination shock and international coordination failures.",
+  "block_seed": 12043,
+  "comparison_seed_requested": 22344,
+  "config_execution_order": [
+    "No Regression Guard",
+    "No Ensemble",
+    "Full",
+    "No Strict Eval"
+  ],
+  "comparison_seed_effective": 22344,
+  "measurement_round": 1,
+  "measurement_round_audit": [
+    {
+      "round": 1,
+      "seed": 22344,
+      "successful_labels": [
+        "Direct LLM",
+        "Full",
+        "No Ensemble",
+        "No Regression Guard",
+        "No Strict Eval"
+      ],
+      "failures": {}
+    }
+  ],
+  "physical_suite_usage": {
+    "total": 101114,
+    "prompt": 73268,
+    "completion": 27846,
+    "calls": 62,
+    "successful_calls": 62
+  }
+}

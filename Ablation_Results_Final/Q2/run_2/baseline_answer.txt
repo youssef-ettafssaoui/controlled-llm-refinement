@@ -1,0 +1,38 @@
+The transformer architecture, introduced in the 2017 paper "Attention is All You Need" by Vaswani et al., revolutionized natural language processing (NLP) by leveraging self-attention mechanisms to process sequences without relying on recurrent neural networks (RNNs). This shift was driven by several key advantages of transformers over RNNs, particularly in handling long-range dependencies and parallelizing computation.
+
+### Transformer Architecture
+
+A transformer consists primarily of two main components: the encoder and the decoder. Both components are composed of multiple layers of self-attention mechanisms and feed-forward neural networks (FFNs).
+
+1. **Self-Attention Mechanism**: At its core, the transformer uses self-attention to weigh the importance of different elements in a sequence. Each element in the sequence is represented by a vector, and each vector can attend to any other vector in the same sequence. This allows the model to capture dependencies between words regardless of their position in the sentence.
+
+2. **Multi-Head Attention**: To enhance the model's ability to focus on different aspects of the input, the self-attention mechanism is extended to multiple heads. Each head learns to attend to the input sequence differently, and the outputs are concatenated before passing through a linear projection layer. This multi-head attention helps in capturing various types of relationships within the data.
+
+3. **Positional Encoding**: Unlike RNNs where the order of inputs matters due to their sequential processing nature, transformers need positional information because self-attention does not inherently consider the position of words. Positional encodings are added to the input embeddings to provide this context.
+
+4. **Feed-Forward Networks (FFNs)**: After the attention mechanism, FFNs process each element in parallel. These networks consist of two fully connected layers with a non-linear activation function in between.
+
+5. **Encoder and Decoder**: The encoder processes the entire sequence, while the decoder generates the output sequence based on the encoded representation. Both components can have multiple layers to increase model complexity and performance.
+
+### Self-Attention
+
+Self-attention is a mechanism that allows each element of a sequence to attend to all elements in the same sequence. This is achieved by computing a weighted sum (attention scores) over the entire sequence, where the weights are determined by the similarity between the query vector (from the current position) and key vectors (from other positions).
+
+The attention score \( S \) for each element can be computed using:
+\[ S_{ij} = \text{softmax}\left(\frac{\mathbf{Q}_i \cdot \mathbf{K}_j}{\sqrt{d_k}}\right) \]
+where \(\mathbf{Q}\), \(\mathbf{K}\), and \(\mathbf{V}\) are the query, key, and value vectors respectively.
+
+The output is then obtained by weighting the values:
+\[ O_i = \sum_{j} S_{ij} \mathbf{V}_j \]
+
+### RNN Limitations Addressed by Transformers
+
+1. **Long-Range Dependencies**: Traditional RNNs process sequences in a sequential manner, making it difficult to capture long-range dependencies due to vanishing or exploding gradients. Transformers, with their parallel processing and self-attention mechanism, can handle these dependencies more effectively.
+
+2. **Computation Efficiency**: RNNs are inherently sequential, which limits the ability to utilize modern hardware like GPUs efficiently. Transformers allow for parallel computation across different elements of a sequence, making them faster to train and deploy on large datasets.
+
+3. **Inference Speed**: In RNNs, the output at each time step depends only on the current input and the previous hidden state, leading to slower inference as sequences grow longer. Transformers can generate outputs in parallel, significantly speeding up inference.
+
+4. **Stateful vs Stateless Processing**: RNNs maintain a hidden state that carries information from one sequence element to another, which can be challenging to manage for very long sequences. Transformers process each element independently, making them more scalable and easier to implement.
+
+In summary, the transformer architecture, with its self-attention mechanism, addresses several limitations of recurrent neural networks by enabling parallel processing, handling long-range dependencies more effectively, and improving computational efficiency during both training and inference.

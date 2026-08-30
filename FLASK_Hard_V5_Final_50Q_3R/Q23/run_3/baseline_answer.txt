@@ -1,0 +1,3 @@
+16. Qe7+ checkmate.
+
+Explanation: After 15. Qxe6+, the black king is in a position where it must move to avoid checkmate. The only legal square for the black king is e7, but this square is under attack by the white queen. Therefore, 16. Qe7+ checkmate.

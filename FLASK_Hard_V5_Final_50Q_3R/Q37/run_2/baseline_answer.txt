@@ -1,0 +1,148 @@
+Based on the provided code structure, it appears you are trying to define a method in a class that handles HTTP entities. Below is a possible implementation of the `EntityBuilder` class with the methods as described:
+
+```java
+public class EntityBuilder {
+    private InputStream stream;
+    private byte[] binary;
+    private String contentEncoding;
+    private boolean chunked;
+    private String text;
+    private List<NameValuePair> parameters;
+    private Serializable serializable;
+    private File file;
+    private ContentType contentType;
+    private HttpEntity httpEntity;
+
+    public EntityBuilder() {
+        // Default constructor
+    }
+
+    public EntityBuilder setBinary(byte[] binary) {
+        this.binary = binary;
+        return this;
+    }
+
+    public EntityBuilder setStream(InputStream stream) {
+        this.stream = stream;
+        return this;
+    }
+
+    public EntityBuilder setText(String text) {
+        this.text = text;
+        return this;
+    }
+
+    public EntityBuilder setContentEncoding(String contentEncoding) {
+        this.contentEncoding = contentEncoding;
+        return this;
+    }
+
+    public EntityBuilder chunked(boolean chunked) {
+        this.chunked = chunked;
+        return this;
+    }
+
+    public EntityBuilder setSerializable(Serializable serializable) {
+        this.serializable = serializable;
+        return this;
+    }
+
+    public EntityBuilder setFile(File file) {
+        this.file = file;
+        return this;
+    }
+
+    public EntityBuilder setContentType(ContentType contentType) {
+        this.contentType = contentType;
+        return this;
+    }
+
+    public EntityBuilder gzipCompress(boolean gzipCompress) {
+        this.chunked = gzipCompress; // Assuming gzipCompress implies chunked
+        return this;
+    }
+
+    public HttpEntity build() {
+        if (binary != null) {
+            return new InputStreamEntity(new ByteArrayInputStream(binary), binary.length);
+        } else if (stream != null) {
+            return new InputStreamEntity(stream, -1);
+        } else if (text != null) {
+            return new StringEntity(text, contentEncoding);
+        } else if (file != null) {
+            return new FileEntity(file);
+        } else if (serializable != null) {
+            return new InputStreamEntity(new ByteArrayInputStream(((ByteArrayOutputStream) new ObjectOutputStream(new ByteArrayOutputStream()).writeObject(serializable)).toByteArray()), -1);
+        } else {
+            throw new IllegalStateException("No content set");
+        }
+    }
+
+    public List<NameValuePair> getParameters() {
+        return parameters;
+    }
+
+    public String getContentEncoding() {
+        return contentEncoding;
+    }
+
+    public boolean isGzipCompress() {
+        return chunked;
+    }
+
+    public EntityBuilder clearContent() {
+        this.binary = null;
+        this.stream = null;
+        this.text = null;
+        this.file = null;
+        this.serializable = null;
+        this.contentType = null;
+        return this;
+    }
+
+    public EntityBuilder setFile(File file) {
+        this.file = file;
+        return this;
+    }
+
+    public File getFile() {
+        return file;
+    }
+
+    public Serializable getSerializable() {
+        return serializable;
+    }
+
+    public EntityBuilder setContentType(ContentType contentType) {
+        this.contentType = contentType;
+        return this;
+    }
+
+    public EntityBuilder setText(String text) {
+        this.text = text;
+        return this;
+    }
+
+    public String getText() {
+        return text;
+    }
+
+    public InputStream getStream() {
+        return stream;
+    }
+
+    public byte[] getBinary() {
+        return binary;
+    }
+
+    public ContentType getContentType() {
+        return contentType;
+    }
+
+    public ContentType getContentOrDefault() {
+        return contentType != null ? contentType : ContentType.DEFAULT_BINARY;
+    }
+}
+```
+
+This class provides methods to set various types of content for an HTTP entity and build the entity. Note that the `build` method constructs the appropriate `HttpEntity` based on the content type and other parameters.

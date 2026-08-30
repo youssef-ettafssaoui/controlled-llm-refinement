@@ -1,0 +1,5 @@
+comparison,config_a,config_b,alternative,role,statistical_unit,n_pairs,mean_a,mean_b,mean_difference_a_minus_b,wilcoxon_stat,p_value,note,cohens_dz,rank_biserial_r,ci95_low,ci95_high,holm_p_value,significant_holm_p05
+cross_vs_same_under_dynamic,Cross Dynamic,Same Dynamic,two-sided,primary_pre_specified,question_mean_across_runs,2,0.675,0.6625000000000001,0.012499999999999956,,,n < 3; inferential test not run,0.7071067811865476,1.0,0.0,0.02499999999999991,,
+cross_vs_same_under_hard_cap,Cross Hard-Cap,Same Hard-Cap,two-sided,primary_pre_specified,question_mean_across_runs,2,0.675,0.6625000000000001,0.012499999999999956,,,n < 3; inferential test not run,0.7071067811865476,1.0,0.0,0.02499999999999991,,
+dynamic_vs_hard_cap_under_cross,Cross Dynamic,Cross Hard-Cap,two-sided,primary_pre_specified,question_mean_across_runs,2,0.675,0.675,0.0,,,n < 3; inferential test not run,,,0.0,0.0,,
+dynamic_vs_hard_cap_under_same,Same Dynamic,Same Hard-Cap,two-sided,primary_pre_specified,question_mean_across_runs,2,0.6625000000000001,0.6625000000000001,0.0,,,n < 3; inferential test not run,,,0.0,0.0,,

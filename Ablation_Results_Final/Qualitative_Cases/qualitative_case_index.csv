@@ -1,0 +1,4 @@
+case,question_index,run_id,config,domain,blind_initial_score,blind_final_score,blind_gain,refinement_attempts,accepted_revisions,rejected_candidates,stopping_reason,source_directory
+Case 1 — Representative No Ensemble trajectory,10,3,No Ensemble,Law / Governance,0.7,0.75,0.050000000000000044,4,1,3,SC2_dynamic_convergence:rejection_streak,Ablation_Results_Final/Q10/run_3
+Case 2 — Paired regression-guard mechanism,8,1,Full,Bioethics / Medicine,0.7,0.7,0.0,3,0,3,SC2_dynamic_convergence:rejection_streak,Ablation_Results_Final/Q8/run_1
+Case 2 — Paired regression-guard mechanism,8,1,No Regression Guard,Bioethics / Medicine,0.7,0.6875,-0.012499999999999956,3,1,2,SC2_dynamic_convergence:low_moving_average,Ablation_Results_Final/Q8/run_1

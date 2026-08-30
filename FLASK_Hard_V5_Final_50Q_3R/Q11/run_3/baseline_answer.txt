@@ -1,0 +1,41 @@
+To determine the pKa of the acid, we can follow these steps:
+
+1. **Calculate the concentration of the acid (HA) in the solution:**
+   \[
+   \text{Concentration of HA} = \frac{\text{moles of HA}}{\text{volume of solution}} = \frac{0.0050 \text{ mol}}{0.500 \text{ L}} = 0.010 \text{ M}
+   \]
+
+2. **Determine the concentration of H+ ions in the solution:**
+   The pH is given as 3.89, so the concentration of H+ ions can be calculated using the formula:
+   \[
+   [\text{H}^+] = 10^{-\text{pH}} = 10^{-3.89} \approx 1.29 \times 10^{-4} \text{ M}
+   \]
+
+3. **Set up the equilibrium expression for the acid dissociation:**
+   For a monoprotic acid HA dissociating in water:
+   \[
+   \text{HA} \rightleftharpoons \text{H}^+ + \text{A}^-
+   \]
+   At equilibrium, the concentrations are:
+   \[
+   [\text{HA}] = 0.010 - x \approx 0.010 \text{ M} \quad (\text{since } x \text{ is very small compared to 0.010})
+   \]
+   \[
+   [\text{H}^+] = x = 1.29 \times 10^{-4} \text{ M}
+   \]
+   \[
+   [\text{A}^-] = x = 1.29 \times 10^{-4} \text{ M}
+   \]
+
+4. **Calculate the acid dissociation constant (Ka):**
+   The expression for Ka is:
+   \[
+   K_a = \frac{[\text{H}^+][\text{A}^-]}{[\text{HA}]} = \frac{(1.29 \times 10^{-4})(1.29 \times 10^{-4})}{0.010} = \frac{(1.29 \times 10^{-4})^2}{0.010} = \frac{1.66 \times 10^{-8}}{0.010} = 1.66 \times 10^{-6}
+   \]
+
+5. **Determine the pKa:**
+   \[
+   \text{p}K_a = -\log K_a = -\log(1.66 \times 10^{-6}) \approx 5.78
+   \]
+
+Therefore, the pKa of the acid is approximately 5.78.

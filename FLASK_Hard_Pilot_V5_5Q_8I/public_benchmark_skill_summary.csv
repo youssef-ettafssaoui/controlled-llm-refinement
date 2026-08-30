@@ -1,0 +1,36 @@
+benchmark,skill,config,final_score_mean,final_score_std,n_questions
+flask_hard,Commonsense Understanding,Cross Dynamic,0.6125,,1
+flask_hard,Commonsense Understanding,Cross Hard-Cap,0.79,,1
+flask_hard,Commonsense Understanding,Direct LLM,0.5,,1
+flask_hard,Commonsense Understanding,Same Dynamic,0.5125,,1
+flask_hard,Commonsense Understanding,Same Hard-Cap,0.5125,,1
+flask_hard,Completeness,Cross Dynamic,0.8375,0.12374368670764585,2
+flask_hard,Completeness,Cross Hard-Cap,0.8125,0.15909902576697324,2
+flask_hard,Completeness,Direct LLM,0.7,0.07071067811865478,2
+flask_hard,Completeness,Same Dynamic,0.7,0.07071067811865478,2
+flask_hard,Completeness,Same Hard-Cap,0.65,0.0,2
+flask_hard,Comprehension,Cross Dynamic,0.7075,0.14404860290887936,5
+flask_hard,Comprehension,Cross Hard-Cap,0.708,0.15534638714820506,5
+flask_hard,Comprehension,Direct LLM,0.58,0.12041594578792295,5
+flask_hard,Comprehension,Same Dynamic,0.6525000000000001,0.10170422803403996,5
+flask_hard,Comprehension,Same Hard-Cap,0.6325000000000001,0.08642193008721807,5
+flask_hard,Factuality,Cross Dynamic,0.725,0.18874586088176878,3
+flask_hard,Factuality,Cross Hard-Cap,0.6833333333333332,0.2096624270901521,3
+flask_hard,Factuality,Direct LLM,0.5833333333333334,0.15275252316519466,3
+flask_hard,Factuality,Same Dynamic,0.7000000000000001,0.08660254037844382,3
+flask_hard,Factuality,Same Hard-Cap,0.6666666666666666,0.07637626158259732,3
+flask_hard,Insightfulness,Cross Dynamic,0.6125,,1
+flask_hard,Insightfulness,Cross Hard-Cap,0.79,,1
+flask_hard,Insightfulness,Direct LLM,0.5,,1
+flask_hard,Insightfulness,Same Dynamic,0.5125,,1
+flask_hard,Insightfulness,Same Hard-Cap,0.5125,,1
+flask_hard,Logical Efficiency,Cross Dynamic,0.725,0.03535533905932741,2
+flask_hard,Logical Efficiency,Cross Hard-Cap,0.6375,0.08838834764831845,2
+flask_hard,Logical Efficiency,Direct LLM,0.55,0.1414213562373095,2
+flask_hard,Logical Efficiency,Same Dynamic,0.625,0.03535533905932741,2
+flask_hard,Logical Efficiency,Same Hard-Cap,0.625,0.03535533905932741,2
+flask_hard,Readability,Cross Dynamic,0.55,,1
+flask_hard,Readability,Cross Hard-Cap,0.55,,1
+flask_hard,Readability,Direct LLM,0.55,,1
+flask_hard,Readability,Same Dynamic,0.75,,1
+flask_hard,Readability,Same Hard-Cap,0.75,,1

@@ -1,0 +1,4 @@
+| Player       | Career Overview                                                                 |
+|--------------|---------------------------------------------------------------------------------|
+| Derek Jeter  | Played for the New York Yankees (1996-2014), won 5 World Series titles, 3x AL MVP, 14x All-Star, .307 batting average, 275 home runs, 3,465 hits. |
+| Albert Pujols| Played for the St. Louis Cardinals (2001-2009), Los Angeles Angels of Anaheim (2012-2014), and Los Angeles Dodgers (2015-2021), 10x All-Star, 1x NL MVP, 4x batting title, .318 batting average, 621 home runs, 1,918 RBIs. |

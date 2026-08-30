@@ -1,0 +1,17 @@
+To draw a chessboard in LaTeX based on a FEN (Forsyth-Edwards Notation) string, you can use the `chessboard` package. Below is a LaTeX code snippet that demonstrates how to do this. Note that the FEN string should be provided as an argument to the `\chessboard` command.
+
+```latex
+\documentclass{article}
+\usepackage{chessboard}
+
+\begin{document}
+
+% Example FEN string: rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1
+\chessboard[fen=initial]
+
+\end{document}
+```
+
+In this example, the FEN string `rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1` is used to represent the initial position of a chess game. You can replace `initial` with your specific FEN string to display the desired chessboard position.
+
+To compile this LaTeX document, you would need a LaTeX editor or an online LaTeX compiler that supports the `chessboard` package.

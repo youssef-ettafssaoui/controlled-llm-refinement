@@ -1,0 +1,10 @@
+| Player      | Derek Jeter | Albert Pujols |
+|-------------|-------------|---------------|
+| Position    | Shortstop   | 1st Base      |
+| Born        | 1974-06-26  | 1981-05-18    |
+| Debut       | 1996        | 2001          |
+| Teams       | New York Yankees, Miami Marlins | St. Louis Cardinals, Los Angeles Dodgers, Washington Nationals |
+| Career Span | 1996-2014   | 2001-2022     |
+| Achievements| 5x World Series Champion, 13x All-Star, 2x AL MVP | 11x All-Star, 4x NL MVP, 1x NLCS MVP, 1x World Series MVP |
+| Career Stats| .346 AVG, 1,923 RBIs, 3,144 hits | .328 AVG, 624 HR, 1,695 RBIs |
+| Hall of Fame| Inducted 2020 | Inducted 2022 |

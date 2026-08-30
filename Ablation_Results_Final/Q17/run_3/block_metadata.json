@@ -1,0 +1,38 @@
+{
+  "question_index": 17,
+  "run_id": 3,
+  "domain": "Philosophy / Ethics",
+  "split": "confirmatory",
+  "question": "Analyze the ethics of pharmacological cognitive enhancement in academic and professional contexts, focusing on fairness, autonomy and treatment versus enhancement.",
+  "block_seed": 17045,
+  "comparison_seed_requested": 27346,
+  "config_execution_order": [
+    "No Ensemble",
+    "No Regression Guard",
+    "Full",
+    "No Strict Eval"
+  ],
+  "comparison_seed_effective": 27346,
+  "measurement_round": 1,
+  "measurement_round_audit": [
+    {
+      "round": 1,
+      "seed": 27346,
+      "successful_labels": [
+        "Direct LLM",
+        "Full",
+        "No Ensemble",
+        "No Regression Guard",
+        "No Strict Eval"
+      ],
+      "failures": {}
+    }
+  ],
+  "physical_suite_usage": {
+    "total": 107364,
+    "prompt": 79110,
+    "completion": 28254,
+    "calls": 58,
+    "successful_calls": 58
+  }
+}

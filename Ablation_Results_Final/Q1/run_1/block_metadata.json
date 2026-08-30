@@ -1,0 +1,38 @@
+{
+  "question_index": 1,
+  "run_id": 1,
+  "domain": "AI / Machine Learning",
+  "split": "confirmatory",
+  "question": "Explain how generative adversarial networks work and describe the main strategies used to mitigate mode collapse during training.",
+  "block_seed": 1043,
+  "comparison_seed_requested": 11344,
+  "config_execution_order": [
+    "No Strict Eval",
+    "No Ensemble",
+    "Full",
+    "No Regression Guard"
+  ],
+  "comparison_seed_effective": 11344,
+  "measurement_round": 1,
+  "measurement_round_audit": [
+    {
+      "round": 1,
+      "seed": 11344,
+      "successful_labels": [
+        "Direct LLM",
+        "Full",
+        "No Ensemble",
+        "No Regression Guard",
+        "No Strict Eval"
+      ],
+      "failures": {}
+    }
+  ],
+  "physical_suite_usage": {
+    "total": 127349,
+    "prompt": 92733,
+    "completion": 34616,
+    "calls": 68,
+    "successful_calls": 68
+  }
+}

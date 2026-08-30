@@ -1,0 +1,5 @@
+In the given chess position, White can achieve checkmate-in-one with the move:
+
+31. Rxd1#
+
+This move forces the black queen to capture the d1 pawn, leaving the black king in a position where it is checkmated by the remaining rook on e2.

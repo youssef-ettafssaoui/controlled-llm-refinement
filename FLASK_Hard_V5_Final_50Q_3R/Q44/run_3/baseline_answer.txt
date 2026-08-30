@@ -1,0 +1,3 @@
+22. Qh6#
+
+This move checkmates the opponent's king. The queen attacks the king, and the bishop on h7 is not blocked, ensuring the checkmate.

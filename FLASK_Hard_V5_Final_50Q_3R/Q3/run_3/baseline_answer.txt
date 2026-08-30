@@ -1,0 +1,59 @@
+Certainly. Here is an example of a GitHub Actions workflow that demonstrates CI/CD features:
+
+```yaml
+name: CI/CD Pipeline
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  schedule:
+    - cron: '0 0 * * *' # Run daily at midnight
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v2
+
+    - name: Set up Node.js
+      uses: actions/setup-node@v2
+      with:
+        node-version: '14'
+
+    - name: Install dependencies
+      run: npm install
+
+    - name: Run tests
+      run: npm test
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
+
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v2
+
+    - name: Deploy to production
+      env:
+        DEPLOY_KEY: ${{ secrets.DEPLOY_KEY }}
+      run: |
+        echo "$DEPLOY_KEY" > deploy_key
+        chmod 600 deploy_key
+        ssh -i deploy_key user@server "cd /path/to/deploy && git pull origin main"
+```
+
+### Explanation:
+1. **Trigger Configuration:**
+   - The workflow is triggered on `push` to the `main` branch, `pull_request` to the `main` branch, and a daily schedule at midnight.
+
+2. **Jobs:**
+   - **build:** This job runs on an Ubuntu runner and includes steps to checkout the code, set up Node.js, install dependencies, and run tests.
+   - **deploy:** This job runs only if the `main` branch is pushed to (using the `if` condition). It checks out the code, deploys the application to a production server using SSH and Git.
+
+This workflow demonstrates key CI/CD features such as automated testing, continuous integration, and deployment.

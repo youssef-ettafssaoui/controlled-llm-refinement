@@ -1,0 +1,38 @@
+{
+  "question_index": 7,
+  "run_id": 2,
+  "domain": "Bioethics / Medicine",
+  "split": "confirmatory",
+  "question": "Describe how mRNA vaccines trigger immunity and evaluate scientific evidence about long-term safety and efficacy in immunocompromised populations.",
+  "block_seed": 7044,
+  "comparison_seed_requested": 17345,
+  "config_execution_order": [
+    "No Ensemble",
+    "No Strict Eval",
+    "Full",
+    "No Regression Guard"
+  ],
+  "comparison_seed_effective": 17345,
+  "measurement_round": 1,
+  "measurement_round_audit": [
+    {
+      "round": 1,
+      "seed": 17345,
+      "successful_labels": [
+        "Direct LLM",
+        "Full",
+        "No Ensemble",
+        "No Regression Guard",
+        "No Strict Eval"
+      ],
+      "failures": {}
+    }
+  ],
+  "physical_suite_usage": {
+    "total": 107095,
+    "prompt": 77447,
+    "completion": 29648,
+    "calls": 60,
+    "successful_calls": 60
+  }
+}

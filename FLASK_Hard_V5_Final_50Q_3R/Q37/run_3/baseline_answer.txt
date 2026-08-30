@@ -1,0 +1,148 @@
+Based on the provided code snippet, it appears to be a method description or a documentation comment for an `EntityBuilder` class. To complete the code, we need to define the `EntityBuilder` class with appropriate methods and parameters. Here is a possible implementation:
+
+```java
+public class EntityBuilder {
+    private HttpEntity entity;
+    private String contentEncoding;
+    private boolean gzipCompress;
+    private boolean chunked;
+    private InputStream stream;
+    private byte[] binary;
+    private String text;
+    private List<NameValuePair> parameters;
+    private Serializable serializable;
+    private File file;
+    private ContentType contentType;
+
+    public EntityBuilder() {
+        this.entity = null;
+    }
+
+    public EntityBuilder setBinary(byte[] binary) {
+        this.binary = binary;
+        return this;
+    }
+
+    public String getContentEncoding() {
+        return contentEncoding;
+    }
+
+    public EntityBuilder setContentEncoding(String contentEncoding) {
+        this.contentEncoding = contentEncoding;
+        return this;
+    }
+
+    public boolean isGzipCompress() {
+        return gzipCompress;
+    }
+
+    public EntityBuilder gzipCompress(boolean gzipCompress) {
+        this.gzipCompress = gzipCompress;
+        return this;
+    }
+
+    public EntityBuilder setStream(InputStream stream) {
+        this.stream = stream;
+        return this;
+    }
+
+    public String getText() {
+        return text;
+    }
+
+    public EntityBuilder setText(String text) {
+        this.text = text;
+        return this;
+    }
+
+    public void clearContent() {
+        this.entity = null;
+        this.binary = null;
+        this.stream = null;
+        this.text = null;
+        this.parameters = null;
+        this.serializable = null;
+        this.file = null;
+        this.contentType = null;
+    }
+
+    public EntityBuilder setSerializable(Serializable serializable) {
+        this.serializable = serializable;
+        return this;
+    }
+
+    public File getFile() {
+        return file;
+    }
+
+    public Serializable getSerializable() {
+        return serializable;
+    }
+
+    public EntityBuilder setFile(File file) {
+        this.file = file;
+        return this;
+    }
+
+    public boolean isChunked() {
+        return chunked;
+    }
+
+    public EntityBuilder chunked(boolean chunked) {
+        this.chunked = chunked;
+        return this;
+    }
+
+    public HttpEntity build() {
+        if (entity != null) {
+            return entity;
+        }
+        if (binary != null) {
+            entity = new InputStreamEntity(new ByteArrayInputStream(binary), binary.length);
+        } else if (stream != null) {
+            entity = new InputStreamEntity(stream);
+        } else if (text != null) {
+            entity = new StringEntity(text, contentEncoding);
+        } else if (parameters != null) {
+            entity = new UrlEncodedFormEntity(parameters, contentEncoding);
+        } else if (serializable != null) {
+            entity = new InputStreamEntity(new ByteArrayInputStream(getBinary()), getBinary().length);
+        } else if (file != null) {
+            entity = new FileEntity(file);
+        } else {
+            entity = new InputStreamEntity(new ByteArrayInputStream(new byte[0]));
+        }
+        if (contentType != null) {
+            entity.setContentType(contentType);
+        }
+        if (gzipCompress) {
+            entity = new GzipCompressingEntity(entity);
+        }
+        return entity;
+    }
+
+    public List<NameValuePair> getParameters() {
+        return parameters;
+    }
+
+    public EntityBuilder setParameters(List<NameValuePair> parameters) {
+        this.parameters = parameters;
+        return this;
+    }
+
+    public ContentType getContentType() {
+        return contentType;
+    }
+
+    public EntityBuilder setContentType(ContentType contentType) {
+        this.contentType = contentType;
+        return this;
+    }
+
+    public ContentType getContentOrDefault() {
+        return contentType != null ? contentType : ContentType.DEFAULT_BINARY;
+    }
+}
+```
+
+This implementation assumes the existence of certain classes and methods such as `InputStreamEntity`, `StringEntity`, `UrlEncodedFormEntity`, `GzipCompressingEntity`, and `NameValuePair`. These are typical components used in HTTP entity construction, but they need to be defined or imported from appropriate libraries (e.g., Apache HttpClient, Apache HttpComponents).

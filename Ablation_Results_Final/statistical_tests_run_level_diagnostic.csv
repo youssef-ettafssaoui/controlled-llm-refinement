@@ -1,0 +1,8 @@
+comparison,alternative,role,n_pairs,mean_difference
+No Ensemble vs Full,greater,diagnostic_only_question_run_pseudoreplicated,60,0.011791666666666664
+No Ensemble vs No Regression Guard,greater,diagnostic_only_question_run_pseudoreplicated,60,0.004833333333333334
+No Ensemble vs No Strict Eval,greater,diagnostic_only_question_run_pseudoreplicated,60,0.009
+Full vs Direct LLM,greater,diagnostic_only_question_run_pseudoreplicated,60,0.025874999999999995
+No Ensemble vs Direct LLM,greater,diagnostic_only_question_run_pseudoreplicated,60,0.03766666666666666
+Full vs No Strict Eval,greater,diagnostic_only_question_run_pseudoreplicated,60,-0.0027916666666666645
+Full vs No Regression Guard,two-sided,diagnostic_only_question_run_pseudoreplicated,60,-0.006958333333333329

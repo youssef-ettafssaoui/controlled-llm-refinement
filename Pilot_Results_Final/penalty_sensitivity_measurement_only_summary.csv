@@ -1,0 +1,16 @@
+config,penalty_multiplier,scope,score_mean,score_std,n_questions
+Direct LLM,0.5,measurement_only_fixed_outputs_not_full_loop,0.75,,1
+Direct LLM,1.0,measurement_only_fixed_outputs_not_full_loop,0.725,,1
+Direct LLM,1.5,measurement_only_fixed_outputs_not_full_loop,0.7,,1
+Full,0.5,measurement_only_fixed_outputs_not_full_loop,0.75,,1
+Full,1.0,measurement_only_fixed_outputs_not_full_loop,0.75,,1
+Full,1.5,measurement_only_fixed_outputs_not_full_loop,0.75,,1
+No Ensemble,0.5,measurement_only_fixed_outputs_not_full_loop,0.75,,1
+No Ensemble,1.0,measurement_only_fixed_outputs_not_full_loop,0.725,,1
+No Ensemble,1.5,measurement_only_fixed_outputs_not_full_loop,0.7,,1
+No Regression Guard,0.5,measurement_only_fixed_outputs_not_full_loop,0.75,,1
+No Regression Guard,1.0,measurement_only_fixed_outputs_not_full_loop,0.75,,1
+No Regression Guard,1.5,measurement_only_fixed_outputs_not_full_loop,0.75,,1
+No Strict Eval,0.5,measurement_only_fixed_outputs_not_full_loop,0.75,,1
+No Strict Eval,1.0,measurement_only_fixed_outputs_not_full_loop,0.725,,1
+No Strict Eval,1.5,measurement_only_fixed_outputs_not_full_loop,0.7,,1

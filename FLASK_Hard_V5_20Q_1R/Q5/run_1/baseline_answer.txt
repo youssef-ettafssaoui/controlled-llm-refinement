@@ -1,0 +1,17 @@
+Here is a medium-level Sudoku puzzle:
+
+```
+5 _ _ | _ 8 _ | _ _ _
+_ _ 3 | _ _ _ | _ 6 _
+_ 7 _ | _ _ 9 | 8 _ _
+---------------------
+_ 9 _ | _ _ 5 | _ 3 _
+_ _ 7 | _ 4 _ | 5 _ _
+_ 4 _ | 7 _ _ | _ 9 _
+---------------------
+_ 8 _ | 9 _ _ | _ 5 2
+_ 6 _ | _ _ _ | 4 _ _
+_ _ 4 | _ 2 _ | _ _ 7
+```
+
+This puzzle starts with a moderate number of given clues, ensuring that it requires some logical reasoning and deduction to solve, but not so many that it becomes overly complex. The placement of the numbers is designed to challenge the solver without being too difficult.

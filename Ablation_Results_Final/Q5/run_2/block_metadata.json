@@ -1,0 +1,38 @@
+{
+  "question_index": 5,
+  "run_id": 2,
+  "domain": "Cybersecurity / Cryptography",
+  "split": "confirmatory",
+  "question": "Analyze modern software supply-chain attack vectors using SolarWinds and Log4Shell as case studies, and evaluate technical and organisational mitigations.",
+  "block_seed": 5044,
+  "comparison_seed_requested": 15345,
+  "config_execution_order": [
+    "No Regression Guard",
+    "No Strict Eval",
+    "No Ensemble",
+    "Full"
+  ],
+  "comparison_seed_effective": 15345,
+  "measurement_round": 1,
+  "measurement_round_audit": [
+    {
+      "round": 1,
+      "seed": 15345,
+      "successful_labels": [
+        "Direct LLM",
+        "Full",
+        "No Ensemble",
+        "No Regression Guard",
+        "No Strict Eval"
+      ],
+      "failures": {}
+    }
+  ],
+  "physical_suite_usage": {
+    "total": 103043,
+    "prompt": 74796,
+    "completion": 28247,
+    "calls": 58,
+    "successful_calls": 58
+  }
+}

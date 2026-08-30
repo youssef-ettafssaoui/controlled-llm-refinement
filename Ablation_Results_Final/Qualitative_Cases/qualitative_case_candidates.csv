@@ -1,0 +1,241 @@
+question_index,run_id,config,domain,blind_gain,has_accepted,has_rejected,critical_regression_count,attempts
+1,1,No Strict Eval,AI / Machine Learning,0.025000000000000022,True,True,1,3
+1,1,No Ensemble,AI / Machine Learning,0.1150000000000001,True,True,2,6
+1,1,Full,AI / Machine Learning,0.1150000000000001,True,True,2,4
+1,1,No Regression Guard,AI / Machine Learning,0.025000000000000022,True,True,0,3
+1,2,Full,AI / Machine Learning,0.0,False,True,3,3
+1,2,No Ensemble,AI / Machine Learning,0.0,False,True,3,3
+1,2,No Strict Eval,AI / Machine Learning,0.0,False,True,2,3
+1,2,No Regression Guard,AI / Machine Learning,0.0,False,True,0,3
+1,3,No Strict Eval,AI / Machine Learning,0.0,False,True,2,3
+1,3,No Ensemble,AI / Machine Learning,0.0,False,True,3,3
+1,3,Full,AI / Machine Learning,0.0,False,True,3,3
+1,3,No Regression Guard,AI / Machine Learning,0.0,False,True,0,3
+2,1,No Regression Guard,AI / Machine Learning,0.0,False,True,0,3
+2,1,Full,AI / Machine Learning,0.0,False,True,0,3
+2,1,No Ensemble,AI / Machine Learning,0.0,True,True,0,3
+2,1,No Strict Eval,AI / Machine Learning,0.0,False,True,2,3
+2,2,Full,AI / Machine Learning,0.0,False,True,1,3
+2,2,No Regression Guard,AI / Machine Learning,0.0,False,True,0,3
+2,2,No Ensemble,AI / Machine Learning,0.08749999999999991,True,True,1,4
+2,2,No Strict Eval,AI / Machine Learning,0.0,False,True,3,3
+2,3,Full,AI / Machine Learning,0.0,False,True,3,3
+2,3,No Regression Guard,AI / Machine Learning,0.0,False,True,0,3
+2,3,No Ensemble,AI / Machine Learning,0.0,False,True,2,3
+2,3,No Strict Eval,AI / Machine Learning,0.0,False,True,3,3
+3,1,Full,AI / Machine Learning,0.0,False,True,3,3
+3,1,No Ensemble,AI / Machine Learning,0.04999999999999993,True,True,0,3
+3,1,No Regression Guard,AI / Machine Learning,0.0,False,True,0,3
+3,1,No Strict Eval,AI / Machine Learning,0.0,False,True,2,3
+3,2,No Strict Eval,AI / Machine Learning,0.050000000000000044,True,True,1,4
+3,2,No Ensemble,AI / Machine Learning,0.0,False,True,3,3
+3,2,No Regression Guard,AI / Machine Learning,0.0,False,True,0,3
+3,2,Full,AI / Machine Learning,0.0,False,True,3,3
+3,3,No Regression Guard,AI / Machine Learning,0.0,False,True,0,3
+3,3,No Ensemble,AI / Machine Learning,0.0,False,True,3,3
+3,3,No Strict Eval,AI / Machine Learning,0.0,False,True,3,3
+3,3,Full,AI / Machine Learning,0.0,False,True,3,3
+4,1,No Strict Eval,Cybersecurity / Cryptography,0.0,False,True,3,3
+4,1,No Ensemble,Cybersecurity / Cryptography,0.0,False,True,3,3
+4,1,No Regression Guard,Cybersecurity / Cryptography,0.0,False,True,0,3
+4,1,Full,Cybersecurity / Cryptography,0.0,False,True,3,3
+4,2,No Ensemble,Cybersecurity / Cryptography,0.0,False,True,0,3
+4,2,Full,Cybersecurity / Cryptography,0.25,True,True,1,3
+4,2,No Regression Guard,Cybersecurity / Cryptography,0.19999999999999996,True,True,0,6
+4,2,No Strict Eval,Cybersecurity / Cryptography,0.0,False,True,3,3
+4,3,No Strict Eval,Cybersecurity / Cryptography,0.29999999999999993,True,True,2,5
+4,3,No Ensemble,Cybersecurity / Cryptography,0.0,False,True,3,3
+4,3,No Regression Guard,Cybersecurity / Cryptography,0.0,False,True,0,3
+4,3,Full,Cybersecurity / Cryptography,0.0,False,True,3,3
+5,1,No Regression Guard,Cybersecurity / Cryptography,0.04999999999999993,True,True,0,3
+5,1,No Strict Eval,Cybersecurity / Cryptography,0.0,False,True,2,3
+5,1,No Ensemble,Cybersecurity / Cryptography,0.04999999999999993,True,True,2,3
+5,1,Full,Cybersecurity / Cryptography,0.04999999999999993,True,True,2,3
+5,2,No Regression Guard,Cybersecurity / Cryptography,0.050000000000000044,True,True,0,3
+5,2,No Strict Eval,Cybersecurity / Cryptography,0.0,False,True,1,3
+5,2,No Ensemble,Cybersecurity / Cryptography,0.0,False,True,2,3
+5,2,Full,Cybersecurity / Cryptography,0.0,False,True,2,3
+5,3,Full,Cybersecurity / Cryptography,0.0,False,True,3,3
+5,3,No Regression Guard,Cybersecurity / Cryptography,0.0,False,True,0,3
+5,3,No Ensemble,Cybersecurity / Cryptography,0.0,False,True,2,3
+5,3,No Strict Eval,Cybersecurity / Cryptography,0.0,False,True,2,3
+6,1,No Strict Eval,Bioethics / Medicine,0.0,False,True,1,3
+6,1,No Regression Guard,Bioethics / Medicine,0.0,False,True,0,3
+6,1,Full,Bioethics / Medicine,0.0,False,True,3,3
+6,1,No Ensemble,Bioethics / Medicine,0.0,False,True,2,3
+6,2,No Strict Eval,Bioethics / Medicine,0.0,False,True,3,3
+6,2,No Regression Guard,Bioethics / Medicine,0.0,False,True,0,3
+6,2,Full,Bioethics / Medicine,0.0,False,True,3,3
+6,2,No Ensemble,Bioethics / Medicine,0.0,False,True,3,3
+6,3,No Strict Eval,Bioethics / Medicine,0.0,False,True,2,3
+6,3,No Regression Guard,Bioethics / Medicine,0.0,True,True,0,3
+6,3,Full,Bioethics / Medicine,0.0,False,True,3,3
+6,3,No Ensemble,Bioethics / Medicine,0.0,False,True,2,3
+7,1,No Strict Eval,Bioethics / Medicine,0.04749999999999999,True,True,1,5
+7,1,Full,Bioethics / Medicine,0.21500000000000008,True,True,2,3
+7,1,No Regression Guard,Bioethics / Medicine,0.21500000000000008,True,True,0,3
+7,1,No Ensemble,Bioethics / Medicine,0.07500000000000007,True,True,2,4
+7,2,No Ensemble,Bioethics / Medicine,0.17500000000000004,True,True,3,4
+7,2,No Strict Eval,Bioethics / Medicine,0.08750000000000002,True,True,1,3
+7,2,Full,Bioethics / Medicine,0.0,False,True,3,3
+7,2,No Regression Guard,Bioethics / Medicine,0.17500000000000004,True,True,0,3
+7,3,No Regression Guard,Bioethics / Medicine,0.0,True,True,0,3
+7,3,No Strict Eval,Bioethics / Medicine,0.0,False,True,2,3
+7,3,Full,Bioethics / Medicine,0.0,False,True,3,3
+7,3,No Ensemble,Bioethics / Medicine,-0.050000000000000044,True,True,2,4
+8,1,No Ensemble,Bioethics / Medicine,0.0,False,True,3,3
+8,1,No Regression Guard,Bioethics / Medicine,-0.012499999999999956,True,True,0,3
+8,1,Full,Bioethics / Medicine,0.0,False,True,3,3
+8,1,No Strict Eval,Bioethics / Medicine,-0.012499999999999956,True,True,2,3
+8,2,Full,Bioethics / Medicine,0.0,False,True,0,3
+8,2,No Ensemble,Bioethics / Medicine,0.0,True,True,2,3
+8,2,No Regression Guard,Bioethics / Medicine,0.0,False,True,0,3
+8,2,No Strict Eval,Bioethics / Medicine,0.09999999999999998,True,True,4,7
+8,3,No Regression Guard,Bioethics / Medicine,0.012500000000000067,False,True,0,3
+8,3,Full,Bioethics / Medicine,0.012500000000000067,False,True,2,3
+8,3,No Ensemble,Bioethics / Medicine,0.012500000000000067,False,True,2,3
+8,3,No Strict Eval,Bioethics / Medicine,0.012500000000000067,True,True,3,5
+9,1,No Regression Guard,Law / Governance,0.17499999999999993,True,True,0,5
+9,1,Full,Law / Governance,0.17499999999999993,True,True,2,5
+9,1,No Strict Eval,Law / Governance,0.125,True,True,1,4
+9,1,No Ensemble,Law / Governance,0.07499999999999996,True,True,2,4
+9,2,No Strict Eval,Law / Governance,0.0,False,True,3,3
+9,2,No Ensemble,Law / Governance,0.0,False,True,3,3
+9,2,Full,Law / Governance,0.0,False,True,1,3
+9,2,No Regression Guard,Law / Governance,0.0,False,True,0,3
+9,3,No Regression Guard,Law / Governance,0.0,True,True,0,4
+9,3,Full,Law / Governance,-0.050000000000000044,False,True,3,3
+9,3,No Ensemble,Law / Governance,-0.11250000000000004,True,True,2,3
+9,3,No Strict Eval,Law / Governance,-0.050000000000000044,False,True,3,3
+10,1,No Ensemble,Law / Governance,0.18000000000000005,True,True,2,3
+10,1,Full,Law / Governance,0.0,False,True,3,3
+10,1,No Regression Guard,Law / Governance,0.0,False,True,0,3
+10,1,No Strict Eval,Law / Governance,0.0,False,True,2,3
+10,2,Full,Law / Governance,0.0,True,True,2,3
+10,2,No Regression Guard,Law / Governance,0.0,True,True,0,3
+10,2,No Strict Eval,Law / Governance,0.0,True,True,1,3
+10,2,No Ensemble,Law / Governance,0.025000000000000022,True,True,2,3
+10,3,No Regression Guard,Law / Governance,0.050000000000000044,True,True,0,3
+10,3,Full,Law / Governance,0.050000000000000044,True,True,0,3
+10,3,No Ensemble,Law / Governance,0.050000000000000044,True,True,1,4
+10,3,No Strict Eval,Law / Governance,0.0,False,True,2,3
+11,1,No Ensemble,Law / Governance,0.21500000000000008,True,True,3,4
+11,1,No Strict Eval,Law / Governance,0.15000000000000002,True,True,1,6
+11,1,Full,Law / Governance,0.17000000000000015,True,True,1,4
+11,1,No Regression Guard,Law / Governance,0.15000000000000002,True,True,0,3
+11,2,No Strict Eval,Law / Governance,0.0,True,True,2,3
+11,2,No Ensemble,Law / Governance,0.040000000000000036,True,True,1,3
+11,2,Full,Law / Governance,0.0,False,True,3,3
+11,2,No Regression Guard,Law / Governance,0.0,False,True,0,3
+11,3,No Regression Guard,Law / Governance,0.0,True,True,0,3
+11,3,No Strict Eval,Law / Governance,0.040000000000000036,True,True,1,6
+11,3,Full,Law / Governance,0.0,False,True,3,3
+11,3,No Ensemble,Law / Governance,0.025000000000000022,True,True,2,3
+12,1,No Regression Guard,Climate / Environment,0.0,False,True,0,3
+12,1,No Ensemble,Climate / Environment,0.0,False,True,3,3
+12,1,Full,Climate / Environment,0.0,False,True,2,3
+12,1,No Strict Eval,Climate / Environment,0.015000000000000013,True,True,3,4
+12,2,No Regression Guard,Climate / Environment,0.0,True,True,0,3
+12,2,No Strict Eval,Climate / Environment,0.0,False,True,3,3
+12,2,Full,Climate / Environment,0.0,True,True,1,3
+12,2,No Ensemble,Climate / Environment,0.050000000000000044,True,True,2,4
+12,3,No Ensemble,Climate / Environment,0.0,False,True,2,3
+12,3,Full,Climate / Environment,-0.010000000000000009,True,True,2,3
+12,3,No Strict Eval,Climate / Environment,0.0,True,True,1,3
+12,3,No Regression Guard,Climate / Environment,-0.010000000000000009,True,True,0,3
+13,1,No Regression Guard,Climate / Environment,0.0,True,True,0,3
+13,1,No Strict Eval,Climate / Environment,-0.012499999999999956,True,True,2,3
+13,1,No Ensemble,Climate / Environment,0.0,True,True,2,4
+13,1,Full,Climate / Environment,0.0,True,True,1,3
+13,2,Full,Climate / Environment,0.0,False,True,3,3
+13,2,No Ensemble,Climate / Environment,0.0,False,True,3,3
+13,2,No Regression Guard,Climate / Environment,0.0,False,True,0,3
+13,2,No Strict Eval,Climate / Environment,0.0,False,True,3,3
+13,3,No Regression Guard,Climate / Environment,0.0,False,True,0,3
+13,3,No Ensemble,Climate / Environment,-0.010000000000000009,True,True,1,3
+13,3,No Strict Eval,Climate / Environment,-0.010000000000000009,True,True,1,3
+13,3,Full,Climate / Environment,0.0,False,True,3,3
+14,1,Full,Economics / Geopolitics,0.0,False,True,3,3
+14,1,No Strict Eval,Economics / Geopolitics,0.0,False,True,2,3
+14,1,No Ensemble,Economics / Geopolitics,0.0,False,True,3,3
+14,1,No Regression Guard,Economics / Geopolitics,0.0,False,True,0,3
+14,2,No Ensemble,Economics / Geopolitics,0.1499999999999999,True,True,1,4
+14,2,No Regression Guard,Economics / Geopolitics,0.09999999999999998,True,True,0,4
+14,2,No Strict Eval,Economics / Geopolitics,0.1299999999999999,True,True,0,3
+14,2,Full,Economics / Geopolitics,0.09999999999999998,True,True,2,4
+14,3,No Strict Eval,Economics / Geopolitics,0.0,False,True,0,3
+14,3,Full,Economics / Geopolitics,0.0,True,True,1,3
+14,3,No Regression Guard,Economics / Geopolitics,0.0,True,True,0,3
+14,3,No Ensemble,Economics / Geopolitics,0.04999999999999993,True,True,2,4
+15,1,No Ensemble,Economics / Geopolitics,0.0,False,True,3,3
+15,1,No Regression Guard,Economics / Geopolitics,0.0,False,True,0,3
+15,1,No Strict Eval,Economics / Geopolitics,0.0,True,True,2,3
+15,1,Full,Economics / Geopolitics,0.0,False,True,3,3
+15,2,Full,Economics / Geopolitics,0.0,False,True,3,3
+15,2,No Regression Guard,Economics / Geopolitics,0.24,True,True,0,3
+15,2,No Ensemble,Economics / Geopolitics,0.11999999999999988,True,True,2,3
+15,2,No Strict Eval,Economics / Geopolitics,0.0,False,True,3,3
+15,3,No Ensemble,Economics / Geopolitics,0.0,False,True,3,3
+15,3,No Strict Eval,Economics / Geopolitics,0.0,False,True,3,3
+15,3,No Regression Guard,Economics / Geopolitics,0.0,False,True,0,3
+15,3,Full,Economics / Geopolitics,0.0,False,True,3,3
+16,1,No Ensemble,Philosophy / Ethics,0.08499999999999996,True,True,0,4
+16,1,No Strict Eval,Philosophy / Ethics,0.08499999999999996,True,True,1,4
+16,1,Full,Philosophy / Ethics,0.07499999999999996,True,True,2,4
+16,1,No Regression Guard,Philosophy / Ethics,0.02499999999999991,True,True,0,6
+16,2,Full,Philosophy / Ethics,0.04999999999999993,True,True,3,4
+16,2,No Regression Guard,Philosophy / Ethics,0.04999999999999993,True,True,0,4
+16,2,No Ensemble,Philosophy / Ethics,0.04999999999999993,True,True,1,3
+16,2,No Strict Eval,Philosophy / Ethics,0.07499999999999996,True,True,1,4
+16,3,No Regression Guard,Philosophy / Ethics,0.0,False,True,0,3
+16,3,No Ensemble,Philosophy / Ethics,0.0,False,True,1,3
+16,3,Full,Philosophy / Ethics,0.0,False,True,2,3
+16,3,No Strict Eval,Philosophy / Ethics,0.07499999999999996,True,True,2,3
+17,1,No Strict Eval,Philosophy / Ethics,0.07499999999999996,True,True,2,3
+17,1,No Ensemble,Philosophy / Ethics,0.07499999999999996,True,True,1,3
+17,1,Full,Philosophy / Ethics,0.0,False,True,2,3
+17,1,No Regression Guard,Philosophy / Ethics,0.0,False,True,0,3
+17,2,Full,Philosophy / Ethics,0.0,False,True,1,3
+17,2,No Strict Eval,Philosophy / Ethics,0.0,False,True,2,3
+17,2,No Ensemble,Philosophy / Ethics,0.0,True,True,2,3
+17,2,No Regression Guard,Philosophy / Ethics,0.0,False,True,0,3
+17,3,No Ensemble,Philosophy / Ethics,0.0,False,True,3,3
+17,3,No Regression Guard,Philosophy / Ethics,0.0,False,True,0,3
+17,3,Full,Philosophy / Ethics,0.0,False,True,3,3
+17,3,No Strict Eval,Philosophy / Ethics,0.0,False,True,3,3
+18,1,No Ensemble,Theoretical CS / Software Engineering,0.1499999999999999,True,True,2,3
+18,1,No Strict Eval,Theoretical CS / Software Engineering,0.19999999999999996,True,True,1,3
+18,1,No Regression Guard,Theoretical CS / Software Engineering,0.04999999999999993,True,True,0,3
+18,1,Full,Theoretical CS / Software Engineering,0.0,False,True,2,3
+18,2,No Ensemble,Theoretical CS / Software Engineering,-0.09999999999999998,True,True,2,3
+18,2,Full,Theoretical CS / Software Engineering,0.0,True,True,2,3
+18,2,No Strict Eval,Theoretical CS / Software Engineering,0.0,False,True,3,3
+18,2,No Regression Guard,Theoretical CS / Software Engineering,0.0,True,True,0,3
+18,3,No Regression Guard,Theoretical CS / Software Engineering,0.025000000000000022,True,True,0,3
+18,3,No Ensemble,Theoretical CS / Software Engineering,0.0,True,True,2,3
+18,3,No Strict Eval,Theoretical CS / Software Engineering,0.0,False,True,2,3
+18,3,Full,Theoretical CS / Software Engineering,0.025000000000000022,True,True,2,3
+19,1,Full,Theoretical CS / Software Engineering,0.1499999999999999,True,True,2,4
+19,1,No Ensemble,Theoretical CS / Software Engineering,0.1875,True,True,0,4
+19,1,No Regression Guard,Theoretical CS / Software Engineering,0.1499999999999999,True,True,0,4
+19,1,No Strict Eval,Theoretical CS / Software Engineering,0.012499999999999956,True,True,2,5
+19,2,Full,Theoretical CS / Software Engineering,0.0,False,True,3,3
+19,2,No Strict Eval,Theoretical CS / Software Engineering,0.19999999999999996,True,True,1,4
+19,2,No Regression Guard,Theoretical CS / Software Engineering,0.07499999999999996,True,True,0,3
+19,2,No Ensemble,Theoretical CS / Software Engineering,0.19999999999999996,True,True,1,3
+19,3,No Regression Guard,Theoretical CS / Software Engineering,0.02499999999999991,True,True,0,5
+19,3,No Ensemble,Theoretical CS / Software Engineering,0.24,True,True,2,5
+19,3,Full,Theoretical CS / Software Engineering,0.02499999999999991,True,True,2,5
+19,3,No Strict Eval,Theoretical CS / Software Engineering,0.0,False,True,0,3
+20,1,No Regression Guard,Theoretical CS / Software Engineering,0.1499999999999999,True,True,0,3
+20,1,No Strict Eval,Theoretical CS / Software Engineering,0.0,False,True,0,3
+20,1,No Ensemble,Theoretical CS / Software Engineering,0.0,False,True,0,3
+20,1,Full,Theoretical CS / Software Engineering,0.1499999999999999,True,True,1,3
+20,2,Full,Theoretical CS / Software Engineering,0.0,False,True,3,3
+20,2,No Strict Eval,Theoretical CS / Software Engineering,0.0,False,True,2,3
+20,2,No Ensemble,Theoretical CS / Software Engineering,0.0,False,True,3,3
+20,2,No Regression Guard,Theoretical CS / Software Engineering,0.0,False,True,0,3
+20,3,No Ensemble,Theoretical CS / Software Engineering,0.0,False,True,3,3
+20,3,Full,Theoretical CS / Software Engineering,0.0,False,True,3,3
+20,3,No Strict Eval,Theoretical CS / Software Engineering,0.0,False,True,3,3
+20,3,No Regression Guard,Theoretical CS / Software Engineering,0.0,False,True,0,3

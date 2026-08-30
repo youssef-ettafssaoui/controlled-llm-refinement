@@ -1,0 +1,6 @@
+config,best_or_tied_count,n_questions,fraction
+No Ensemble,10,20,0.5
+No Regression Guard,7,20,0.35
+No Strict Eval,7,20,0.35
+Full,4,20,0.2
+Direct LLM,2,20,0.1

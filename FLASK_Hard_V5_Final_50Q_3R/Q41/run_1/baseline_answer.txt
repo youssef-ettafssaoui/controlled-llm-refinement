@@ -1,0 +1,79 @@
+```java
+public class MethodInfo {
+    private String fMethodSignature;
+    private IMethod fMethod;
+    private char MNEMONIC_DELIMITER;
+    private String fMethodName;
+    private int LENGTH;
+    private boolean fIsConstructor;
+
+    public MethodInfo(String fMethodSignature, IMethod fMethod, char MNEMONIC_DELIMITER, String fMethodName, int LENGTH, boolean fIsConstructor) {
+        this.fMethodSignature = fMethodSignature;
+        this.fMethod = fMethod;
+        this.MNEMONIC_DELIMITER = MNEMONIC_DELIMITER;
+        this.fMethodName = fMethodName;
+        this.LENGTH = LENGTH;
+        this.fIsConstructor = fIsConstructor;
+    }
+
+    public String getMethodSignature() {
+        return fMethodSignature;
+    }
+
+    public IMethod findMethod() {
+        // Implementation needed
+        return fMethod;
+    }
+
+    public int hashCode() {
+        int result = fMethodSignature != null ? fMethodSignature.hashCode() : 0;
+        result = 31 * result + (fMethod != null ? fMethod.hashCode() : 0);
+        result = 31 * result + MNEMONIC_DELIMITER;
+        result = 31 * result + (fMethodName != null ? fMethodName.hashCode() : 0);
+        result = 31 * result + LENGTH;
+        result = 31 * result + (fIsConstructor ? 1 : 0);
+        return result;
+    }
+
+    public boolean isConstructor() {
+        return fIsConstructor;
+    }
+
+    public boolean equals(Object obj) {
+        if (this == obj) return true;
+        if (obj == null || getClass() != obj.getClass()) return false;
+        MethodInfo that = (MethodInfo) obj;
+        return fMethodSignature.equals(that.fMethodSignature) &&
+               (fMethod != null ? fMethod.equals(that.fMethod) : that.fMethod == null) &&
+               MNEMONIC_DELIMITER == that.MNEMONIC_DELIMITER &&
+               fMethodName.equals(that.fMethodName) &&
+               LENGTH == that.LENGTH &&
+               fIsConstructor == that.fIsConstructor;
+    }
+
+    public boolean exists() {
+        // Implementation needed
+        return fMethod != null;
+    }
+
+    public String getStableSignature() {
+        // Implementation needed
+        return fMethodSignature;
+    }
+
+    public String toString() {
+        return "MethodInfo{" +
+               "fMethodSignature='" + fMethodSignature + '\'' +
+               ", fMethod=" + fMethod +
+               ", MNEMONIC_DELIMITER=" + MNEMONIC_DELIMITER +
+               ", fMethodName='" + fMethodName + '\'' +
+               ", LENGTH=" + LENGTH +
+               ", fIsConstructor=" + fIsConstructor +
+               '}';
+    }
+
+    public IMethod getMethod() {
+        return fMethod;
+    }
+}
+```

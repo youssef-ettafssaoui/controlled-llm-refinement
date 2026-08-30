@@ -1,0 +1,901 @@
+question_index,run_id,config,penalty_multiplier,measurement_only_score,scope
+1,1,Direct LLM,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+1,1,No Strict Eval,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+1,1,No Ensemble,0.5,0.8400000000000001,measurement_only_fixed_outputs_not_full_loop
+1,1,Full,0.5,0.8400000000000001,measurement_only_fixed_outputs_not_full_loop
+1,1,No Regression Guard,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+1,2,Direct LLM,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+1,2,Full,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+1,2,No Ensemble,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+1,2,No Strict Eval,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+1,2,No Regression Guard,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+1,3,Direct LLM,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+1,3,No Strict Eval,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+1,3,No Ensemble,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+1,3,Full,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+1,3,No Regression Guard,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+2,1,Direct LLM,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+2,1,No Regression Guard,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+2,1,Full,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+2,1,No Ensemble,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+2,1,No Strict Eval,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+2,2,Direct LLM,0.5,0.7,measurement_only_fixed_outputs_not_full_loop
+2,2,Full,0.5,0.7,measurement_only_fixed_outputs_not_full_loop
+2,2,No Regression Guard,0.5,0.7,measurement_only_fixed_outputs_not_full_loop
+2,2,No Ensemble,0.5,0.76875,measurement_only_fixed_outputs_not_full_loop
+2,2,No Strict Eval,0.5,0.7,measurement_only_fixed_outputs_not_full_loop
+2,3,Direct LLM,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+2,3,Full,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+2,3,No Regression Guard,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+2,3,No Ensemble,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+2,3,No Strict Eval,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+3,1,Direct LLM,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+3,1,Full,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+3,1,No Ensemble,0.5,0.625,measurement_only_fixed_outputs_not_full_loop
+3,1,No Regression Guard,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+3,1,No Strict Eval,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+3,2,Direct LLM,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+3,2,No Strict Eval,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+3,2,No Ensemble,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+3,2,No Regression Guard,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+3,2,Full,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+3,3,Direct LLM,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+3,3,No Regression Guard,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+3,3,No Ensemble,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+3,3,No Strict Eval,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+3,3,Full,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+4,1,Direct LLM,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+4,1,No Strict Eval,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+4,1,No Ensemble,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+4,1,No Regression Guard,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+4,1,Full,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+4,2,Direct LLM,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+4,2,No Ensemble,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+4,2,Full,0.5,0.8,measurement_only_fixed_outputs_not_full_loop
+4,2,No Regression Guard,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+4,2,No Strict Eval,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+4,3,Direct LLM,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+4,3,No Strict Eval,0.5,0.85,measurement_only_fixed_outputs_not_full_loop
+4,3,No Ensemble,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+4,3,No Regression Guard,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+4,3,Full,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+5,1,Direct LLM,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+5,1,No Regression Guard,0.5,0.625,measurement_only_fixed_outputs_not_full_loop
+5,1,No Strict Eval,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+5,1,No Ensemble,0.5,0.625,measurement_only_fixed_outputs_not_full_loop
+5,1,Full,0.5,0.625,measurement_only_fixed_outputs_not_full_loop
+5,2,Direct LLM,0.5,0.56875,measurement_only_fixed_outputs_not_full_loop
+5,2,No Regression Guard,0.5,0.61875,measurement_only_fixed_outputs_not_full_loop
+5,2,No Strict Eval,0.5,0.56875,measurement_only_fixed_outputs_not_full_loop
+5,2,No Ensemble,0.5,0.56875,measurement_only_fixed_outputs_not_full_loop
+5,2,Full,0.5,0.56875,measurement_only_fixed_outputs_not_full_loop
+5,3,Direct LLM,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+5,3,Full,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+5,3,No Regression Guard,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+5,3,No Ensemble,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+5,3,No Strict Eval,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+6,1,Direct LLM,0.5,0.675,measurement_only_fixed_outputs_not_full_loop
+6,1,No Strict Eval,0.5,0.675,measurement_only_fixed_outputs_not_full_loop
+6,1,No Regression Guard,0.5,0.675,measurement_only_fixed_outputs_not_full_loop
+6,1,Full,0.5,0.675,measurement_only_fixed_outputs_not_full_loop
+6,1,No Ensemble,0.5,0.675,measurement_only_fixed_outputs_not_full_loop
+6,2,Direct LLM,0.5,0.675,measurement_only_fixed_outputs_not_full_loop
+6,2,No Strict Eval,0.5,0.675,measurement_only_fixed_outputs_not_full_loop
+6,2,No Regression Guard,0.5,0.675,measurement_only_fixed_outputs_not_full_loop
+6,2,Full,0.5,0.675,measurement_only_fixed_outputs_not_full_loop
+6,2,No Ensemble,0.5,0.675,measurement_only_fixed_outputs_not_full_loop
+6,3,Direct LLM,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+6,3,No Strict Eval,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+6,3,No Regression Guard,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+6,3,Full,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+6,3,No Ensemble,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+7,1,Direct LLM,0.5,0.6,measurement_only_fixed_outputs_not_full_loop
+7,1,No Strict Eval,0.5,0.6537499999999999,measurement_only_fixed_outputs_not_full_loop
+7,1,Full,0.5,0.79,measurement_only_fixed_outputs_not_full_loop
+7,1,No Regression Guard,0.5,0.79,measurement_only_fixed_outputs_not_full_loop
+7,1,No Ensemble,0.5,0.675,measurement_only_fixed_outputs_not_full_loop
+7,2,Direct LLM,0.5,0.6,measurement_only_fixed_outputs_not_full_loop
+7,2,No Ensemble,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+7,2,No Strict Eval,0.5,0.69375,measurement_only_fixed_outputs_not_full_loop
+7,2,Full,0.5,0.6,measurement_only_fixed_outputs_not_full_loop
+7,2,No Regression Guard,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+7,3,Direct LLM,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+7,3,No Regression Guard,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+7,3,No Strict Eval,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+7,3,Full,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+7,3,No Ensemble,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+8,1,Direct LLM,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+8,1,No Ensemble,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+8,1,No Regression Guard,0.5,0.69375,measurement_only_fixed_outputs_not_full_loop
+8,1,Full,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+8,1,No Strict Eval,0.5,0.69375,measurement_only_fixed_outputs_not_full_loop
+8,2,Direct LLM,0.5,0.675,measurement_only_fixed_outputs_not_full_loop
+8,2,Full,0.5,0.675,measurement_only_fixed_outputs_not_full_loop
+8,2,No Ensemble,0.5,0.675,measurement_only_fixed_outputs_not_full_loop
+8,2,No Regression Guard,0.5,0.675,measurement_only_fixed_outputs_not_full_loop
+8,2,No Strict Eval,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+8,3,Direct LLM,0.5,0.66875,measurement_only_fixed_outputs_not_full_loop
+8,3,No Regression Guard,0.5,0.675,measurement_only_fixed_outputs_not_full_loop
+8,3,Full,0.5,0.675,measurement_only_fixed_outputs_not_full_loop
+8,3,No Ensemble,0.5,0.675,measurement_only_fixed_outputs_not_full_loop
+8,3,No Strict Eval,0.5,0.675,measurement_only_fixed_outputs_not_full_loop
+9,1,Direct LLM,0.5,0.55,measurement_only_fixed_outputs_not_full_loop
+9,1,No Regression Guard,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+9,1,Full,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+9,1,No Strict Eval,0.5,0.675,measurement_only_fixed_outputs_not_full_loop
+9,1,No Ensemble,0.5,0.625,measurement_only_fixed_outputs_not_full_loop
+9,2,Direct LLM,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+9,2,No Strict Eval,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+9,2,No Ensemble,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+9,2,Full,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+9,2,No Regression Guard,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+9,3,Direct LLM,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+9,3,No Regression Guard,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+9,3,Full,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+9,3,No Ensemble,0.5,0.66875,measurement_only_fixed_outputs_not_full_loop
+9,3,No Strict Eval,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+10,1,Direct LLM,0.5,0.675,measurement_only_fixed_outputs_not_full_loop
+10,1,No Ensemble,0.5,0.8300000000000001,measurement_only_fixed_outputs_not_full_loop
+10,1,Full,0.5,0.675,measurement_only_fixed_outputs_not_full_loop
+10,1,No Regression Guard,0.5,0.675,measurement_only_fixed_outputs_not_full_loop
+10,1,No Strict Eval,0.5,0.675,measurement_only_fixed_outputs_not_full_loop
+10,2,Direct LLM,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+10,2,Full,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+10,2,No Regression Guard,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+10,2,No Strict Eval,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+10,2,No Ensemble,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+10,3,Direct LLM,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+10,3,No Regression Guard,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+10,3,Full,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+10,3,No Ensemble,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+10,3,No Strict Eval,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+11,1,Direct LLM,0.5,0.625,measurement_only_fixed_outputs_not_full_loop
+11,1,No Ensemble,0.5,0.8150000000000001,measurement_only_fixed_outputs_not_full_loop
+11,1,No Strict Eval,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+11,1,Full,0.5,0.7700000000000001,measurement_only_fixed_outputs_not_full_loop
+11,1,No Regression Guard,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+11,2,Direct LLM,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+11,2,No Strict Eval,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+11,2,No Ensemble,0.5,0.79,measurement_only_fixed_outputs_not_full_loop
+11,2,Full,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+11,2,No Regression Guard,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+11,3,Direct LLM,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+11,3,No Regression Guard,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+11,3,No Strict Eval,0.5,0.79,measurement_only_fixed_outputs_not_full_loop
+11,3,Full,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+11,3,No Ensemble,0.5,0.775,measurement_only_fixed_outputs_not_full_loop
+12,1,Direct LLM,0.5,0.775,measurement_only_fixed_outputs_not_full_loop
+12,1,No Regression Guard,0.5,0.775,measurement_only_fixed_outputs_not_full_loop
+12,1,No Ensemble,0.5,0.775,measurement_only_fixed_outputs_not_full_loop
+12,1,Full,0.5,0.775,measurement_only_fixed_outputs_not_full_loop
+12,1,No Strict Eval,0.5,0.79,measurement_only_fixed_outputs_not_full_loop
+12,2,Direct LLM,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+12,2,No Regression Guard,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+12,2,No Strict Eval,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+12,2,Full,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+12,2,No Ensemble,0.5,0.8,measurement_only_fixed_outputs_not_full_loop
+12,3,Direct LLM,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+12,3,No Ensemble,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+12,3,Full,0.5,0.765,measurement_only_fixed_outputs_not_full_loop
+12,3,No Strict Eval,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+12,3,No Regression Guard,0.5,0.765,measurement_only_fixed_outputs_not_full_loop
+13,1,Direct LLM,0.5,0.7,measurement_only_fixed_outputs_not_full_loop
+13,1,No Regression Guard,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+13,1,No Strict Eval,0.5,0.69375,measurement_only_fixed_outputs_not_full_loop
+13,1,No Ensemble,0.5,0.7,measurement_only_fixed_outputs_not_full_loop
+13,1,Full,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+13,2,Direct LLM,0.5,0.71875,measurement_only_fixed_outputs_not_full_loop
+13,2,Full,0.5,0.71875,measurement_only_fixed_outputs_not_full_loop
+13,2,No Ensemble,0.5,0.71875,measurement_only_fixed_outputs_not_full_loop
+13,2,No Regression Guard,0.5,0.71875,measurement_only_fixed_outputs_not_full_loop
+13,2,No Strict Eval,0.5,0.71875,measurement_only_fixed_outputs_not_full_loop
+13,3,Direct LLM,0.5,0.8,measurement_only_fixed_outputs_not_full_loop
+13,3,No Regression Guard,0.5,0.8,measurement_only_fixed_outputs_not_full_loop
+13,3,No Ensemble,0.5,0.79,measurement_only_fixed_outputs_not_full_loop
+13,3,No Strict Eval,0.5,0.79,measurement_only_fixed_outputs_not_full_loop
+13,3,Full,0.5,0.8,measurement_only_fixed_outputs_not_full_loop
+14,1,Direct LLM,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+14,1,Full,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+14,1,No Strict Eval,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+14,1,No Ensemble,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+14,1,No Regression Guard,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+14,2,Direct LLM,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+14,2,No Ensemble,0.5,0.7,measurement_only_fixed_outputs_not_full_loop
+14,2,No Regression Guard,0.5,0.675,measurement_only_fixed_outputs_not_full_loop
+14,2,No Strict Eval,0.5,0.705,measurement_only_fixed_outputs_not_full_loop
+14,2,Full,0.5,0.675,measurement_only_fixed_outputs_not_full_loop
+14,3,Direct LLM,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+14,3,No Strict Eval,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+14,3,Full,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+14,3,No Regression Guard,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+14,3,No Ensemble,0.5,0.625,measurement_only_fixed_outputs_not_full_loop
+15,1,Direct LLM,0.5,0.625,measurement_only_fixed_outputs_not_full_loop
+15,1,No Ensemble,0.5,0.625,measurement_only_fixed_outputs_not_full_loop
+15,1,No Regression Guard,0.5,0.625,measurement_only_fixed_outputs_not_full_loop
+15,1,No Strict Eval,0.5,0.625,measurement_only_fixed_outputs_not_full_loop
+15,1,Full,0.5,0.625,measurement_only_fixed_outputs_not_full_loop
+15,2,Direct LLM,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+15,2,Full,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+15,2,No Regression Guard,0.5,0.79,measurement_only_fixed_outputs_not_full_loop
+15,2,No Ensemble,0.5,0.695,measurement_only_fixed_outputs_not_full_loop
+15,2,No Strict Eval,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+15,3,Direct LLM,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+15,3,No Ensemble,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+15,3,No Strict Eval,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+15,3,No Regression Guard,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+15,3,Full,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+16,1,Direct LLM,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+16,1,No Ensemble,0.5,0.6599999999999999,measurement_only_fixed_outputs_not_full_loop
+16,1,No Strict Eval,0.5,0.6599999999999999,measurement_only_fixed_outputs_not_full_loop
+16,1,Full,0.5,0.65,measurement_only_fixed_outputs_not_full_loop
+16,1,No Regression Guard,0.5,0.6,measurement_only_fixed_outputs_not_full_loop
+16,2,Direct LLM,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+16,2,Full,0.5,0.625,measurement_only_fixed_outputs_not_full_loop
+16,2,No Regression Guard,0.5,0.625,measurement_only_fixed_outputs_not_full_loop
+16,2,No Ensemble,0.5,0.625,measurement_only_fixed_outputs_not_full_loop
+16,2,No Strict Eval,0.5,0.65,measurement_only_fixed_outputs_not_full_loop
+16,3,Direct LLM,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+16,3,No Regression Guard,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+16,3,No Ensemble,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+16,3,Full,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+16,3,No Strict Eval,0.5,0.65,measurement_only_fixed_outputs_not_full_loop
+17,1,Direct LLM,0.5,0.55,measurement_only_fixed_outputs_not_full_loop
+17,1,No Strict Eval,0.5,0.625,measurement_only_fixed_outputs_not_full_loop
+17,1,No Ensemble,0.5,0.625,measurement_only_fixed_outputs_not_full_loop
+17,1,Full,0.5,0.55,measurement_only_fixed_outputs_not_full_loop
+17,1,No Regression Guard,0.5,0.55,measurement_only_fixed_outputs_not_full_loop
+17,2,Direct LLM,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+17,2,Full,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+17,2,No Strict Eval,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+17,2,No Ensemble,0.5,0.6,measurement_only_fixed_outputs_not_full_loop
+17,2,No Regression Guard,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+17,3,Direct LLM,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+17,3,No Ensemble,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+17,3,No Regression Guard,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+17,3,Full,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+17,3,No Strict Eval,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+18,1,Direct LLM,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+18,1,No Ensemble,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+18,1,No Strict Eval,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+18,1,No Regression Guard,0.5,0.625,measurement_only_fixed_outputs_not_full_loop
+18,1,Full,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+18,2,Direct LLM,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+18,2,No Ensemble,0.5,0.625,measurement_only_fixed_outputs_not_full_loop
+18,2,Full,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+18,2,No Strict Eval,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+18,2,No Regression Guard,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+18,3,Direct LLM,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+18,3,No Regression Guard,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+18,3,No Ensemble,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+18,3,No Strict Eval,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+18,3,Full,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+19,1,Direct LLM,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+19,1,Full,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+19,1,No Ensemble,0.5,0.74375,measurement_only_fixed_outputs_not_full_loop
+19,1,No Regression Guard,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+19,1,No Strict Eval,0.5,0.59375,measurement_only_fixed_outputs_not_full_loop
+19,2,Direct LLM,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+19,2,Full,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+19,2,No Strict Eval,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+19,2,No Regression Guard,0.5,0.65,measurement_only_fixed_outputs_not_full_loop
+19,2,No Ensemble,0.5,0.75,measurement_only_fixed_outputs_not_full_loop
+19,3,Direct LLM,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+19,3,No Regression Guard,0.5,0.6,measurement_only_fixed_outputs_not_full_loop
+19,3,No Ensemble,0.5,0.79,measurement_only_fixed_outputs_not_full_loop
+19,3,Full,0.5,0.6,measurement_only_fixed_outputs_not_full_loop
+19,3,No Strict Eval,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+20,1,Direct LLM,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+20,1,No Regression Guard,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+20,1,No Strict Eval,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+20,1,No Ensemble,0.5,0.575,measurement_only_fixed_outputs_not_full_loop
+20,1,Full,0.5,0.725,measurement_only_fixed_outputs_not_full_loop
+20,2,Direct LLM,0.5,0.56875,measurement_only_fixed_outputs_not_full_loop
+20,2,Full,0.5,0.56875,measurement_only_fixed_outputs_not_full_loop
+20,2,No Strict Eval,0.5,0.56875,measurement_only_fixed_outputs_not_full_loop
+20,2,No Ensemble,0.5,0.56875,measurement_only_fixed_outputs_not_full_loop
+20,2,No Regression Guard,0.5,0.56875,measurement_only_fixed_outputs_not_full_loop
+20,3,Direct LLM,0.5,0.675,measurement_only_fixed_outputs_not_full_loop
+20,3,No Ensemble,0.5,0.675,measurement_only_fixed_outputs_not_full_loop
+20,3,Full,0.5,0.675,measurement_only_fixed_outputs_not_full_loop
+20,3,No Strict Eval,0.5,0.675,measurement_only_fixed_outputs_not_full_loop
+20,3,No Regression Guard,0.5,0.675,measurement_only_fixed_outputs_not_full_loop
+1,1,Direct LLM,1.0,0.725,measurement_only_fixed_outputs_not_full_loop
+1,1,No Strict Eval,1.0,0.75,measurement_only_fixed_outputs_not_full_loop
+1,1,No Ensemble,1.0,0.8400000000000001,measurement_only_fixed_outputs_not_full_loop
+1,1,Full,1.0,0.8400000000000001,measurement_only_fixed_outputs_not_full_loop
+1,1,No Regression Guard,1.0,0.75,measurement_only_fixed_outputs_not_full_loop
+1,2,Direct LLM,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+1,2,Full,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+1,2,No Ensemble,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+1,2,No Strict Eval,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+1,2,No Regression Guard,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+1,3,Direct LLM,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+1,3,No Strict Eval,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+1,3,No Ensemble,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+1,3,Full,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+1,3,No Regression Guard,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+2,1,Direct LLM,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+2,1,No Regression Guard,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+2,1,Full,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+2,1,No Ensemble,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+2,1,No Strict Eval,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+2,2,Direct LLM,1.0,0.675,measurement_only_fixed_outputs_not_full_loop
+2,2,Full,1.0,0.675,measurement_only_fixed_outputs_not_full_loop
+2,2,No Regression Guard,1.0,0.675,measurement_only_fixed_outputs_not_full_loop
+2,2,No Ensemble,1.0,0.7625,measurement_only_fixed_outputs_not_full_loop
+2,2,No Strict Eval,1.0,0.675,measurement_only_fixed_outputs_not_full_loop
+2,3,Direct LLM,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+2,3,Full,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+2,3,No Regression Guard,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+2,3,No Ensemble,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+2,3,No Strict Eval,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+3,1,Direct LLM,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+3,1,Full,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+3,1,No Ensemble,1.0,0.6,measurement_only_fixed_outputs_not_full_loop
+3,1,No Regression Guard,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+3,1,No Strict Eval,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+3,2,Direct LLM,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+3,2,No Strict Eval,1.0,0.75,measurement_only_fixed_outputs_not_full_loop
+3,2,No Ensemble,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+3,2,No Regression Guard,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+3,2,Full,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+3,3,Direct LLM,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+3,3,No Regression Guard,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+3,3,No Ensemble,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+3,3,No Strict Eval,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+3,3,Full,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+4,1,Direct LLM,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+4,1,No Strict Eval,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+4,1,No Ensemble,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+4,1,No Regression Guard,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+4,1,Full,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+4,2,Direct LLM,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+4,2,No Ensemble,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+4,2,Full,1.0,0.8,measurement_only_fixed_outputs_not_full_loop
+4,2,No Regression Guard,1.0,0.75,measurement_only_fixed_outputs_not_full_loop
+4,2,No Strict Eval,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+4,3,Direct LLM,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+4,3,No Strict Eval,1.0,0.85,measurement_only_fixed_outputs_not_full_loop
+4,3,No Ensemble,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+4,3,No Regression Guard,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+4,3,Full,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+5,1,Direct LLM,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+5,1,No Regression Guard,1.0,0.6,measurement_only_fixed_outputs_not_full_loop
+5,1,No Strict Eval,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+5,1,No Ensemble,1.0,0.6,measurement_only_fixed_outputs_not_full_loop
+5,1,Full,1.0,0.6,measurement_only_fixed_outputs_not_full_loop
+5,2,Direct LLM,1.0,0.5375,measurement_only_fixed_outputs_not_full_loop
+5,2,No Regression Guard,1.0,0.5875,measurement_only_fixed_outputs_not_full_loop
+5,2,No Strict Eval,1.0,0.5375,measurement_only_fixed_outputs_not_full_loop
+5,2,No Ensemble,1.0,0.5375,measurement_only_fixed_outputs_not_full_loop
+5,2,Full,1.0,0.5375,measurement_only_fixed_outputs_not_full_loop
+5,3,Direct LLM,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+5,3,Full,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+5,3,No Regression Guard,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+5,3,No Ensemble,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+5,3,No Strict Eval,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+6,1,Direct LLM,1.0,0.65,measurement_only_fixed_outputs_not_full_loop
+6,1,No Strict Eval,1.0,0.65,measurement_only_fixed_outputs_not_full_loop
+6,1,No Regression Guard,1.0,0.65,measurement_only_fixed_outputs_not_full_loop
+6,1,Full,1.0,0.65,measurement_only_fixed_outputs_not_full_loop
+6,1,No Ensemble,1.0,0.65,measurement_only_fixed_outputs_not_full_loop
+6,2,Direct LLM,1.0,0.65,measurement_only_fixed_outputs_not_full_loop
+6,2,No Strict Eval,1.0,0.65,measurement_only_fixed_outputs_not_full_loop
+6,2,No Regression Guard,1.0,0.65,measurement_only_fixed_outputs_not_full_loop
+6,2,Full,1.0,0.65,measurement_only_fixed_outputs_not_full_loop
+6,2,No Ensemble,1.0,0.65,measurement_only_fixed_outputs_not_full_loop
+6,3,Direct LLM,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+6,3,No Strict Eval,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+6,3,No Regression Guard,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+6,3,Full,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+6,3,No Ensemble,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+7,1,Direct LLM,1.0,0.575,measurement_only_fixed_outputs_not_full_loop
+7,1,No Strict Eval,1.0,0.6224999999999999,measurement_only_fixed_outputs_not_full_loop
+7,1,Full,1.0,0.79,measurement_only_fixed_outputs_not_full_loop
+7,1,No Regression Guard,1.0,0.79,measurement_only_fixed_outputs_not_full_loop
+7,1,No Ensemble,1.0,0.65,measurement_only_fixed_outputs_not_full_loop
+7,2,Direct LLM,1.0,0.575,measurement_only_fixed_outputs_not_full_loop
+7,2,No Ensemble,1.0,0.75,measurement_only_fixed_outputs_not_full_loop
+7,2,No Strict Eval,1.0,0.6625,measurement_only_fixed_outputs_not_full_loop
+7,2,Full,1.0,0.575,measurement_only_fixed_outputs_not_full_loop
+7,2,No Regression Guard,1.0,0.75,measurement_only_fixed_outputs_not_full_loop
+7,3,Direct LLM,1.0,0.75,measurement_only_fixed_outputs_not_full_loop
+7,3,No Regression Guard,1.0,0.75,measurement_only_fixed_outputs_not_full_loop
+7,3,No Strict Eval,1.0,0.75,measurement_only_fixed_outputs_not_full_loop
+7,3,Full,1.0,0.75,measurement_only_fixed_outputs_not_full_loop
+7,3,No Ensemble,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+8,1,Direct LLM,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+8,1,No Ensemble,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+8,1,No Regression Guard,1.0,0.6875,measurement_only_fixed_outputs_not_full_loop
+8,1,Full,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+8,1,No Strict Eval,1.0,0.6875,measurement_only_fixed_outputs_not_full_loop
+8,2,Direct LLM,1.0,0.65,measurement_only_fixed_outputs_not_full_loop
+8,2,Full,1.0,0.65,measurement_only_fixed_outputs_not_full_loop
+8,2,No Ensemble,1.0,0.65,measurement_only_fixed_outputs_not_full_loop
+8,2,No Regression Guard,1.0,0.65,measurement_only_fixed_outputs_not_full_loop
+8,2,No Strict Eval,1.0,0.75,measurement_only_fixed_outputs_not_full_loop
+8,3,Direct LLM,1.0,0.6375,measurement_only_fixed_outputs_not_full_loop
+8,3,No Regression Guard,1.0,0.65,measurement_only_fixed_outputs_not_full_loop
+8,3,Full,1.0,0.65,measurement_only_fixed_outputs_not_full_loop
+8,3,No Ensemble,1.0,0.65,measurement_only_fixed_outputs_not_full_loop
+8,3,No Strict Eval,1.0,0.65,measurement_only_fixed_outputs_not_full_loop
+9,1,Direct LLM,1.0,0.525,measurement_only_fixed_outputs_not_full_loop
+9,1,No Regression Guard,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+9,1,Full,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+9,1,No Strict Eval,1.0,0.65,measurement_only_fixed_outputs_not_full_loop
+9,1,No Ensemble,1.0,0.6,measurement_only_fixed_outputs_not_full_loop
+9,2,Direct LLM,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+9,2,No Strict Eval,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+9,2,No Ensemble,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+9,2,Full,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+9,2,No Regression Guard,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+9,3,Direct LLM,1.0,0.75,measurement_only_fixed_outputs_not_full_loop
+9,3,No Regression Guard,1.0,0.75,measurement_only_fixed_outputs_not_full_loop
+9,3,Full,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+9,3,No Ensemble,1.0,0.6375,measurement_only_fixed_outputs_not_full_loop
+9,3,No Strict Eval,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+10,1,Direct LLM,1.0,0.65,measurement_only_fixed_outputs_not_full_loop
+10,1,No Ensemble,1.0,0.8300000000000001,measurement_only_fixed_outputs_not_full_loop
+10,1,Full,1.0,0.65,measurement_only_fixed_outputs_not_full_loop
+10,1,No Regression Guard,1.0,0.65,measurement_only_fixed_outputs_not_full_loop
+10,1,No Strict Eval,1.0,0.65,measurement_only_fixed_outputs_not_full_loop
+10,2,Direct LLM,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+10,2,Full,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+10,2,No Regression Guard,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+10,2,No Strict Eval,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+10,2,No Ensemble,1.0,0.725,measurement_only_fixed_outputs_not_full_loop
+10,3,Direct LLM,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+10,3,No Regression Guard,1.0,0.75,measurement_only_fixed_outputs_not_full_loop
+10,3,Full,1.0,0.75,measurement_only_fixed_outputs_not_full_loop
+10,3,No Ensemble,1.0,0.75,measurement_only_fixed_outputs_not_full_loop
+10,3,No Strict Eval,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+11,1,Direct LLM,1.0,0.6,measurement_only_fixed_outputs_not_full_loop
+11,1,No Ensemble,1.0,0.8150000000000001,measurement_only_fixed_outputs_not_full_loop
+11,1,No Strict Eval,1.0,0.75,measurement_only_fixed_outputs_not_full_loop
+11,1,Full,1.0,0.7700000000000001,measurement_only_fixed_outputs_not_full_loop
+11,1,No Regression Guard,1.0,0.75,measurement_only_fixed_outputs_not_full_loop
+11,2,Direct LLM,1.0,0.75,measurement_only_fixed_outputs_not_full_loop
+11,2,No Strict Eval,1.0,0.75,measurement_only_fixed_outputs_not_full_loop
+11,2,No Ensemble,1.0,0.79,measurement_only_fixed_outputs_not_full_loop
+11,2,Full,1.0,0.75,measurement_only_fixed_outputs_not_full_loop
+11,2,No Regression Guard,1.0,0.75,measurement_only_fixed_outputs_not_full_loop
+11,3,Direct LLM,1.0,0.75,measurement_only_fixed_outputs_not_full_loop
+11,3,No Regression Guard,1.0,0.75,measurement_only_fixed_outputs_not_full_loop
+11,3,No Strict Eval,1.0,0.79,measurement_only_fixed_outputs_not_full_loop
+11,3,Full,1.0,0.75,measurement_only_fixed_outputs_not_full_loop
+11,3,No Ensemble,1.0,0.775,measurement_only_fixed_outputs_not_full_loop
+12,1,Direct LLM,1.0,0.775,measurement_only_fixed_outputs_not_full_loop
+12,1,No Regression Guard,1.0,0.775,measurement_only_fixed_outputs_not_full_loop
+12,1,No Ensemble,1.0,0.775,measurement_only_fixed_outputs_not_full_loop
+12,1,Full,1.0,0.775,measurement_only_fixed_outputs_not_full_loop
+12,1,No Strict Eval,1.0,0.79,measurement_only_fixed_outputs_not_full_loop
+12,2,Direct LLM,1.0,0.75,measurement_only_fixed_outputs_not_full_loop
+12,2,No Regression Guard,1.0,0.75,measurement_only_fixed_outputs_not_full_loop
+12,2,No Strict Eval,1.0,0.75,measurement_only_fixed_outputs_not_full_loop
+12,2,Full,1.0,0.75,measurement_only_fixed_outputs_not_full_loop
+12,2,No Ensemble,1.0,0.8,measurement_only_fixed_outputs_not_full_loop
+12,3,Direct LLM,1.0,0.75,measurement_only_fixed_outputs_not_full_loop
+12,3,No Ensemble,1.0,0.75,measurement_only_fixed_outputs_not_full_loop
+12,3,Full,1.0,0.74,measurement_only_fixed_outputs_not_full_loop
+12,3,No Strict Eval,1.0,0.75,measurement_only_fixed_outputs_not_full_loop
+12,3,No Regression Guard,1.0,0.74,measurement_only_fixed_outputs_not_full_loop
+13,1,Direct LLM,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+13,1,No Regression Guard,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+13,1,No Strict Eval,1.0,0.6875,measurement_only_fixed_outputs_not_full_loop
+13,1,No Ensemble,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+13,1,Full,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+13,2,Direct LLM,1.0,0.6875,measurement_only_fixed_outputs_not_full_loop
+13,2,Full,1.0,0.6875,measurement_only_fixed_outputs_not_full_loop
+13,2,No Ensemble,1.0,0.6875,measurement_only_fixed_outputs_not_full_loop
+13,2,No Regression Guard,1.0,0.6875,measurement_only_fixed_outputs_not_full_loop
+13,2,No Strict Eval,1.0,0.6875,measurement_only_fixed_outputs_not_full_loop
+13,3,Direct LLM,1.0,0.8,measurement_only_fixed_outputs_not_full_loop
+13,3,No Regression Guard,1.0,0.8,measurement_only_fixed_outputs_not_full_loop
+13,3,No Ensemble,1.0,0.79,measurement_only_fixed_outputs_not_full_loop
+13,3,No Strict Eval,1.0,0.79,measurement_only_fixed_outputs_not_full_loop
+13,3,Full,1.0,0.8,measurement_only_fixed_outputs_not_full_loop
+14,1,Direct LLM,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+14,1,Full,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+14,1,No Strict Eval,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+14,1,No Ensemble,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+14,1,No Regression Guard,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+14,2,Direct LLM,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+14,2,No Ensemble,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+14,2,No Regression Guard,1.0,0.65,measurement_only_fixed_outputs_not_full_loop
+14,2,No Strict Eval,1.0,0.6799999999999999,measurement_only_fixed_outputs_not_full_loop
+14,2,Full,1.0,0.65,measurement_only_fixed_outputs_not_full_loop
+14,3,Direct LLM,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+14,3,No Strict Eval,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+14,3,Full,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+14,3,No Regression Guard,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+14,3,No Ensemble,1.0,0.6,measurement_only_fixed_outputs_not_full_loop
+15,1,Direct LLM,1.0,0.6,measurement_only_fixed_outputs_not_full_loop
+15,1,No Ensemble,1.0,0.6,measurement_only_fixed_outputs_not_full_loop
+15,1,No Regression Guard,1.0,0.6,measurement_only_fixed_outputs_not_full_loop
+15,1,No Strict Eval,1.0,0.6,measurement_only_fixed_outputs_not_full_loop
+15,1,Full,1.0,0.6,measurement_only_fixed_outputs_not_full_loop
+15,2,Direct LLM,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+15,2,Full,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+15,2,No Regression Guard,1.0,0.79,measurement_only_fixed_outputs_not_full_loop
+15,2,No Ensemble,1.0,0.6699999999999999,measurement_only_fixed_outputs_not_full_loop
+15,2,No Strict Eval,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+15,3,Direct LLM,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+15,3,No Ensemble,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+15,3,No Strict Eval,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+15,3,No Regression Guard,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+15,3,Full,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+16,1,Direct LLM,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+16,1,No Ensemble,1.0,0.635,measurement_only_fixed_outputs_not_full_loop
+16,1,No Strict Eval,1.0,0.635,measurement_only_fixed_outputs_not_full_loop
+16,1,Full,1.0,0.625,measurement_only_fixed_outputs_not_full_loop
+16,1,No Regression Guard,1.0,0.575,measurement_only_fixed_outputs_not_full_loop
+16,2,Direct LLM,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+16,2,Full,1.0,0.6,measurement_only_fixed_outputs_not_full_loop
+16,2,No Regression Guard,1.0,0.6,measurement_only_fixed_outputs_not_full_loop
+16,2,No Ensemble,1.0,0.6,measurement_only_fixed_outputs_not_full_loop
+16,2,No Strict Eval,1.0,0.625,measurement_only_fixed_outputs_not_full_loop
+16,3,Direct LLM,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+16,3,No Regression Guard,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+16,3,No Ensemble,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+16,3,Full,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+16,3,No Strict Eval,1.0,0.625,measurement_only_fixed_outputs_not_full_loop
+17,1,Direct LLM,1.0,0.525,measurement_only_fixed_outputs_not_full_loop
+17,1,No Strict Eval,1.0,0.6,measurement_only_fixed_outputs_not_full_loop
+17,1,No Ensemble,1.0,0.6,measurement_only_fixed_outputs_not_full_loop
+17,1,Full,1.0,0.525,measurement_only_fixed_outputs_not_full_loop
+17,1,No Regression Guard,1.0,0.525,measurement_only_fixed_outputs_not_full_loop
+17,2,Direct LLM,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+17,2,Full,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+17,2,No Strict Eval,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+17,2,No Ensemble,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+17,2,No Regression Guard,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+17,3,Direct LLM,1.0,0.75,measurement_only_fixed_outputs_not_full_loop
+17,3,No Ensemble,1.0,0.75,measurement_only_fixed_outputs_not_full_loop
+17,3,No Regression Guard,1.0,0.75,measurement_only_fixed_outputs_not_full_loop
+17,3,Full,1.0,0.75,measurement_only_fixed_outputs_not_full_loop
+17,3,No Strict Eval,1.0,0.75,measurement_only_fixed_outputs_not_full_loop
+18,1,Direct LLM,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+18,1,No Ensemble,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+18,1,No Strict Eval,1.0,0.75,measurement_only_fixed_outputs_not_full_loop
+18,1,No Regression Guard,1.0,0.6,measurement_only_fixed_outputs_not_full_loop
+18,1,Full,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+18,2,Direct LLM,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+18,2,No Ensemble,1.0,0.6,measurement_only_fixed_outputs_not_full_loop
+18,2,Full,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+18,2,No Strict Eval,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+18,2,No Regression Guard,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+18,3,Direct LLM,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+18,3,No Regression Guard,1.0,0.725,measurement_only_fixed_outputs_not_full_loop
+18,3,No Ensemble,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+18,3,No Strict Eval,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+18,3,Full,1.0,0.725,measurement_only_fixed_outputs_not_full_loop
+19,1,Direct LLM,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+19,1,Full,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+19,1,No Ensemble,1.0,0.7375,measurement_only_fixed_outputs_not_full_loop
+19,1,No Regression Guard,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+19,1,No Strict Eval,1.0,0.5625,measurement_only_fixed_outputs_not_full_loop
+19,2,Direct LLM,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+19,2,Full,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+19,2,No Strict Eval,1.0,0.75,measurement_only_fixed_outputs_not_full_loop
+19,2,No Regression Guard,1.0,0.625,measurement_only_fixed_outputs_not_full_loop
+19,2,No Ensemble,1.0,0.75,measurement_only_fixed_outputs_not_full_loop
+19,3,Direct LLM,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+19,3,No Regression Guard,1.0,0.575,measurement_only_fixed_outputs_not_full_loop
+19,3,No Ensemble,1.0,0.79,measurement_only_fixed_outputs_not_full_loop
+19,3,Full,1.0,0.575,measurement_only_fixed_outputs_not_full_loop
+19,3,No Strict Eval,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+20,1,Direct LLM,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+20,1,No Regression Guard,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+20,1,No Strict Eval,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+20,1,No Ensemble,1.0,0.55,measurement_only_fixed_outputs_not_full_loop
+20,1,Full,1.0,0.7,measurement_only_fixed_outputs_not_full_loop
+20,2,Direct LLM,1.0,0.5375,measurement_only_fixed_outputs_not_full_loop
+20,2,Full,1.0,0.5375,measurement_only_fixed_outputs_not_full_loop
+20,2,No Strict Eval,1.0,0.5375,measurement_only_fixed_outputs_not_full_loop
+20,2,No Ensemble,1.0,0.5375,measurement_only_fixed_outputs_not_full_loop
+20,2,No Regression Guard,1.0,0.5375,measurement_only_fixed_outputs_not_full_loop
+20,3,Direct LLM,1.0,0.65,measurement_only_fixed_outputs_not_full_loop
+20,3,No Ensemble,1.0,0.65,measurement_only_fixed_outputs_not_full_loop
+20,3,Full,1.0,0.65,measurement_only_fixed_outputs_not_full_loop
+20,3,No Strict Eval,1.0,0.65,measurement_only_fixed_outputs_not_full_loop
+20,3,No Regression Guard,1.0,0.65,measurement_only_fixed_outputs_not_full_loop
+1,1,Direct LLM,1.5,0.7,measurement_only_fixed_outputs_not_full_loop
+1,1,No Strict Eval,1.5,0.75,measurement_only_fixed_outputs_not_full_loop
+1,1,No Ensemble,1.5,0.8400000000000001,measurement_only_fixed_outputs_not_full_loop
+1,1,Full,1.5,0.8400000000000001,measurement_only_fixed_outputs_not_full_loop
+1,1,No Regression Guard,1.5,0.75,measurement_only_fixed_outputs_not_full_loop
+1,2,Direct LLM,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+1,2,Full,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+1,2,No Ensemble,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+1,2,No Strict Eval,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+1,2,No Regression Guard,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+1,3,Direct LLM,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+1,3,No Strict Eval,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+1,3,No Ensemble,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+1,3,Full,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+1,3,No Regression Guard,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+2,1,Direct LLM,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+2,1,No Regression Guard,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+2,1,Full,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+2,1,No Ensemble,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+2,1,No Strict Eval,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+2,2,Direct LLM,1.5,0.65,measurement_only_fixed_outputs_not_full_loop
+2,2,Full,1.5,0.65,measurement_only_fixed_outputs_not_full_loop
+2,2,No Regression Guard,1.5,0.65,measurement_only_fixed_outputs_not_full_loop
+2,2,No Ensemble,1.5,0.75625,measurement_only_fixed_outputs_not_full_loop
+2,2,No Strict Eval,1.5,0.65,measurement_only_fixed_outputs_not_full_loop
+2,3,Direct LLM,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+2,3,Full,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+2,3,No Regression Guard,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+2,3,No Ensemble,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+2,3,No Strict Eval,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+3,1,Direct LLM,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+3,1,Full,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+3,1,No Ensemble,1.5,0.575,measurement_only_fixed_outputs_not_full_loop
+3,1,No Regression Guard,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+3,1,No Strict Eval,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+3,2,Direct LLM,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+3,2,No Strict Eval,1.5,0.75,measurement_only_fixed_outputs_not_full_loop
+3,2,No Ensemble,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+3,2,No Regression Guard,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+3,2,Full,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+3,3,Direct LLM,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+3,3,No Regression Guard,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+3,3,No Ensemble,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+3,3,No Strict Eval,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+3,3,Full,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+4,1,Direct LLM,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+4,1,No Strict Eval,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+4,1,No Ensemble,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+4,1,No Regression Guard,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+4,1,Full,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+4,2,Direct LLM,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+4,2,No Ensemble,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+4,2,Full,1.5,0.8,measurement_only_fixed_outputs_not_full_loop
+4,2,No Regression Guard,1.5,0.75,measurement_only_fixed_outputs_not_full_loop
+4,2,No Strict Eval,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+4,3,Direct LLM,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+4,3,No Strict Eval,1.5,0.85,measurement_only_fixed_outputs_not_full_loop
+4,3,No Ensemble,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+4,3,No Regression Guard,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+4,3,Full,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+5,1,Direct LLM,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+5,1,No Regression Guard,1.5,0.575,measurement_only_fixed_outputs_not_full_loop
+5,1,No Strict Eval,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+5,1,No Ensemble,1.5,0.575,measurement_only_fixed_outputs_not_full_loop
+5,1,Full,1.5,0.575,measurement_only_fixed_outputs_not_full_loop
+5,2,Direct LLM,1.5,0.50625,measurement_only_fixed_outputs_not_full_loop
+5,2,No Regression Guard,1.5,0.55625,measurement_only_fixed_outputs_not_full_loop
+5,2,No Strict Eval,1.5,0.50625,measurement_only_fixed_outputs_not_full_loop
+5,2,No Ensemble,1.5,0.50625,measurement_only_fixed_outputs_not_full_loop
+5,2,Full,1.5,0.50625,measurement_only_fixed_outputs_not_full_loop
+5,3,Direct LLM,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+5,3,Full,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+5,3,No Regression Guard,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+5,3,No Ensemble,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+5,3,No Strict Eval,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+6,1,Direct LLM,1.5,0.625,measurement_only_fixed_outputs_not_full_loop
+6,1,No Strict Eval,1.5,0.625,measurement_only_fixed_outputs_not_full_loop
+6,1,No Regression Guard,1.5,0.625,measurement_only_fixed_outputs_not_full_loop
+6,1,Full,1.5,0.625,measurement_only_fixed_outputs_not_full_loop
+6,1,No Ensemble,1.5,0.625,measurement_only_fixed_outputs_not_full_loop
+6,2,Direct LLM,1.5,0.625,measurement_only_fixed_outputs_not_full_loop
+6,2,No Strict Eval,1.5,0.625,measurement_only_fixed_outputs_not_full_loop
+6,2,No Regression Guard,1.5,0.625,measurement_only_fixed_outputs_not_full_loop
+6,2,Full,1.5,0.625,measurement_only_fixed_outputs_not_full_loop
+6,2,No Ensemble,1.5,0.625,measurement_only_fixed_outputs_not_full_loop
+6,3,Direct LLM,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+6,3,No Strict Eval,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+6,3,No Regression Guard,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+6,3,Full,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+6,3,No Ensemble,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+7,1,Direct LLM,1.5,0.55,measurement_only_fixed_outputs_not_full_loop
+7,1,No Strict Eval,1.5,0.5912499999999999,measurement_only_fixed_outputs_not_full_loop
+7,1,Full,1.5,0.79,measurement_only_fixed_outputs_not_full_loop
+7,1,No Regression Guard,1.5,0.79,measurement_only_fixed_outputs_not_full_loop
+7,1,No Ensemble,1.5,0.625,measurement_only_fixed_outputs_not_full_loop
+7,2,Direct LLM,1.5,0.55,measurement_only_fixed_outputs_not_full_loop
+7,2,No Ensemble,1.5,0.75,measurement_only_fixed_outputs_not_full_loop
+7,2,No Strict Eval,1.5,0.63125,measurement_only_fixed_outputs_not_full_loop
+7,2,Full,1.5,0.55,measurement_only_fixed_outputs_not_full_loop
+7,2,No Regression Guard,1.5,0.75,measurement_only_fixed_outputs_not_full_loop
+7,3,Direct LLM,1.5,0.75,measurement_only_fixed_outputs_not_full_loop
+7,3,No Regression Guard,1.5,0.75,measurement_only_fixed_outputs_not_full_loop
+7,3,No Strict Eval,1.5,0.75,measurement_only_fixed_outputs_not_full_loop
+7,3,Full,1.5,0.75,measurement_only_fixed_outputs_not_full_loop
+7,3,No Ensemble,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+8,1,Direct LLM,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+8,1,No Ensemble,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+8,1,No Regression Guard,1.5,0.68125,measurement_only_fixed_outputs_not_full_loop
+8,1,Full,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+8,1,No Strict Eval,1.5,0.68125,measurement_only_fixed_outputs_not_full_loop
+8,2,Direct LLM,1.5,0.625,measurement_only_fixed_outputs_not_full_loop
+8,2,Full,1.5,0.625,measurement_only_fixed_outputs_not_full_loop
+8,2,No Ensemble,1.5,0.625,measurement_only_fixed_outputs_not_full_loop
+8,2,No Regression Guard,1.5,0.625,measurement_only_fixed_outputs_not_full_loop
+8,2,No Strict Eval,1.5,0.75,measurement_only_fixed_outputs_not_full_loop
+8,3,Direct LLM,1.5,0.60625,measurement_only_fixed_outputs_not_full_loop
+8,3,No Regression Guard,1.5,0.625,measurement_only_fixed_outputs_not_full_loop
+8,3,Full,1.5,0.625,measurement_only_fixed_outputs_not_full_loop
+8,3,No Ensemble,1.5,0.625,measurement_only_fixed_outputs_not_full_loop
+8,3,No Strict Eval,1.5,0.625,measurement_only_fixed_outputs_not_full_loop
+9,1,Direct LLM,1.5,0.5,measurement_only_fixed_outputs_not_full_loop
+9,1,No Regression Guard,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+9,1,Full,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+9,1,No Strict Eval,1.5,0.625,measurement_only_fixed_outputs_not_full_loop
+9,1,No Ensemble,1.5,0.575,measurement_only_fixed_outputs_not_full_loop
+9,2,Direct LLM,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+9,2,No Strict Eval,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+9,2,No Ensemble,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+9,2,Full,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+9,2,No Regression Guard,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+9,3,Direct LLM,1.5,0.75,measurement_only_fixed_outputs_not_full_loop
+9,3,No Regression Guard,1.5,0.75,measurement_only_fixed_outputs_not_full_loop
+9,3,Full,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+9,3,No Ensemble,1.5,0.60625,measurement_only_fixed_outputs_not_full_loop
+9,3,No Strict Eval,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+10,1,Direct LLM,1.5,0.625,measurement_only_fixed_outputs_not_full_loop
+10,1,No Ensemble,1.5,0.8300000000000001,measurement_only_fixed_outputs_not_full_loop
+10,1,Full,1.5,0.625,measurement_only_fixed_outputs_not_full_loop
+10,1,No Regression Guard,1.5,0.625,measurement_only_fixed_outputs_not_full_loop
+10,1,No Strict Eval,1.5,0.625,measurement_only_fixed_outputs_not_full_loop
+10,2,Direct LLM,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+10,2,Full,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+10,2,No Regression Guard,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+10,2,No Strict Eval,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+10,2,No Ensemble,1.5,0.7,measurement_only_fixed_outputs_not_full_loop
+10,3,Direct LLM,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+10,3,No Regression Guard,1.5,0.75,measurement_only_fixed_outputs_not_full_loop
+10,3,Full,1.5,0.75,measurement_only_fixed_outputs_not_full_loop
+10,3,No Ensemble,1.5,0.75,measurement_only_fixed_outputs_not_full_loop
+10,3,No Strict Eval,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+11,1,Direct LLM,1.5,0.575,measurement_only_fixed_outputs_not_full_loop
+11,1,No Ensemble,1.5,0.8150000000000001,measurement_only_fixed_outputs_not_full_loop
+11,1,No Strict Eval,1.5,0.75,measurement_only_fixed_outputs_not_full_loop
+11,1,Full,1.5,0.7700000000000001,measurement_only_fixed_outputs_not_full_loop
+11,1,No Regression Guard,1.5,0.75,measurement_only_fixed_outputs_not_full_loop
+11,2,Direct LLM,1.5,0.75,measurement_only_fixed_outputs_not_full_loop
+11,2,No Strict Eval,1.5,0.75,measurement_only_fixed_outputs_not_full_loop
+11,2,No Ensemble,1.5,0.79,measurement_only_fixed_outputs_not_full_loop
+11,2,Full,1.5,0.75,measurement_only_fixed_outputs_not_full_loop
+11,2,No Regression Guard,1.5,0.75,measurement_only_fixed_outputs_not_full_loop
+11,3,Direct LLM,1.5,0.75,measurement_only_fixed_outputs_not_full_loop
+11,3,No Regression Guard,1.5,0.75,measurement_only_fixed_outputs_not_full_loop
+11,3,No Strict Eval,1.5,0.79,measurement_only_fixed_outputs_not_full_loop
+11,3,Full,1.5,0.75,measurement_only_fixed_outputs_not_full_loop
+11,3,No Ensemble,1.5,0.775,measurement_only_fixed_outputs_not_full_loop
+12,1,Direct LLM,1.5,0.775,measurement_only_fixed_outputs_not_full_loop
+12,1,No Regression Guard,1.5,0.775,measurement_only_fixed_outputs_not_full_loop
+12,1,No Ensemble,1.5,0.775,measurement_only_fixed_outputs_not_full_loop
+12,1,Full,1.5,0.775,measurement_only_fixed_outputs_not_full_loop
+12,1,No Strict Eval,1.5,0.79,measurement_only_fixed_outputs_not_full_loop
+12,2,Direct LLM,1.5,0.75,measurement_only_fixed_outputs_not_full_loop
+12,2,No Regression Guard,1.5,0.75,measurement_only_fixed_outputs_not_full_loop
+12,2,No Strict Eval,1.5,0.75,measurement_only_fixed_outputs_not_full_loop
+12,2,Full,1.5,0.75,measurement_only_fixed_outputs_not_full_loop
+12,2,No Ensemble,1.5,0.8,measurement_only_fixed_outputs_not_full_loop
+12,3,Direct LLM,1.5,0.75,measurement_only_fixed_outputs_not_full_loop
+12,3,No Ensemble,1.5,0.75,measurement_only_fixed_outputs_not_full_loop
+12,3,Full,1.5,0.7150000000000001,measurement_only_fixed_outputs_not_full_loop
+12,3,No Strict Eval,1.5,0.75,measurement_only_fixed_outputs_not_full_loop
+12,3,No Regression Guard,1.5,0.7150000000000001,measurement_only_fixed_outputs_not_full_loop
+13,1,Direct LLM,1.5,0.7,measurement_only_fixed_outputs_not_full_loop
+13,1,No Regression Guard,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+13,1,No Strict Eval,1.5,0.68125,measurement_only_fixed_outputs_not_full_loop
+13,1,No Ensemble,1.5,0.7,measurement_only_fixed_outputs_not_full_loop
+13,1,Full,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+13,2,Direct LLM,1.5,0.65625,measurement_only_fixed_outputs_not_full_loop
+13,2,Full,1.5,0.65625,measurement_only_fixed_outputs_not_full_loop
+13,2,No Ensemble,1.5,0.65625,measurement_only_fixed_outputs_not_full_loop
+13,2,No Regression Guard,1.5,0.65625,measurement_only_fixed_outputs_not_full_loop
+13,2,No Strict Eval,1.5,0.65625,measurement_only_fixed_outputs_not_full_loop
+13,3,Direct LLM,1.5,0.8,measurement_only_fixed_outputs_not_full_loop
+13,3,No Regression Guard,1.5,0.8,measurement_only_fixed_outputs_not_full_loop
+13,3,No Ensemble,1.5,0.79,measurement_only_fixed_outputs_not_full_loop
+13,3,No Strict Eval,1.5,0.79,measurement_only_fixed_outputs_not_full_loop
+13,3,Full,1.5,0.8,measurement_only_fixed_outputs_not_full_loop
+14,1,Direct LLM,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+14,1,Full,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+14,1,No Strict Eval,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+14,1,No Ensemble,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+14,1,No Regression Guard,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+14,2,Direct LLM,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+14,2,No Ensemble,1.5,0.7,measurement_only_fixed_outputs_not_full_loop
+14,2,No Regression Guard,1.5,0.625,measurement_only_fixed_outputs_not_full_loop
+14,2,No Strict Eval,1.5,0.655,measurement_only_fixed_outputs_not_full_loop
+14,2,Full,1.5,0.625,measurement_only_fixed_outputs_not_full_loop
+14,3,Direct LLM,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+14,3,No Strict Eval,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+14,3,Full,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+14,3,No Regression Guard,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+14,3,No Ensemble,1.5,0.575,measurement_only_fixed_outputs_not_full_loop
+15,1,Direct LLM,1.5,0.575,measurement_only_fixed_outputs_not_full_loop
+15,1,No Ensemble,1.5,0.575,measurement_only_fixed_outputs_not_full_loop
+15,1,No Regression Guard,1.5,0.575,measurement_only_fixed_outputs_not_full_loop
+15,1,No Strict Eval,1.5,0.575,measurement_only_fixed_outputs_not_full_loop
+15,1,Full,1.5,0.575,measurement_only_fixed_outputs_not_full_loop
+15,2,Direct LLM,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+15,2,Full,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+15,2,No Regression Guard,1.5,0.79,measurement_only_fixed_outputs_not_full_loop
+15,2,No Ensemble,1.5,0.6449999999999999,measurement_only_fixed_outputs_not_full_loop
+15,2,No Strict Eval,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+15,3,Direct LLM,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+15,3,No Ensemble,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+15,3,No Strict Eval,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+15,3,No Regression Guard,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+15,3,Full,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+16,1,Direct LLM,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+16,1,No Ensemble,1.5,0.61,measurement_only_fixed_outputs_not_full_loop
+16,1,No Strict Eval,1.5,0.61,measurement_only_fixed_outputs_not_full_loop
+16,1,Full,1.5,0.6,measurement_only_fixed_outputs_not_full_loop
+16,1,No Regression Guard,1.5,0.55,measurement_only_fixed_outputs_not_full_loop
+16,2,Direct LLM,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+16,2,Full,1.5,0.575,measurement_only_fixed_outputs_not_full_loop
+16,2,No Regression Guard,1.5,0.575,measurement_only_fixed_outputs_not_full_loop
+16,2,No Ensemble,1.5,0.575,measurement_only_fixed_outputs_not_full_loop
+16,2,No Strict Eval,1.5,0.6,measurement_only_fixed_outputs_not_full_loop
+16,3,Direct LLM,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+16,3,No Regression Guard,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+16,3,No Ensemble,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+16,3,Full,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+16,3,No Strict Eval,1.5,0.6,measurement_only_fixed_outputs_not_full_loop
+17,1,Direct LLM,1.5,0.5,measurement_only_fixed_outputs_not_full_loop
+17,1,No Strict Eval,1.5,0.575,measurement_only_fixed_outputs_not_full_loop
+17,1,No Ensemble,1.5,0.575,measurement_only_fixed_outputs_not_full_loop
+17,1,Full,1.5,0.5,measurement_only_fixed_outputs_not_full_loop
+17,1,No Regression Guard,1.5,0.5,measurement_only_fixed_outputs_not_full_loop
+17,2,Direct LLM,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+17,2,Full,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+17,2,No Strict Eval,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+17,2,No Ensemble,1.5,0.5,measurement_only_fixed_outputs_not_full_loop
+17,2,No Regression Guard,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+17,3,Direct LLM,1.5,0.75,measurement_only_fixed_outputs_not_full_loop
+17,3,No Ensemble,1.5,0.75,measurement_only_fixed_outputs_not_full_loop
+17,3,No Regression Guard,1.5,0.75,measurement_only_fixed_outputs_not_full_loop
+17,3,Full,1.5,0.75,measurement_only_fixed_outputs_not_full_loop
+17,3,No Strict Eval,1.5,0.75,measurement_only_fixed_outputs_not_full_loop
+18,1,Direct LLM,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+18,1,No Ensemble,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+18,1,No Strict Eval,1.5,0.75,measurement_only_fixed_outputs_not_full_loop
+18,1,No Regression Guard,1.5,0.575,measurement_only_fixed_outputs_not_full_loop
+18,1,Full,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+18,2,Direct LLM,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+18,2,No Ensemble,1.5,0.575,measurement_only_fixed_outputs_not_full_loop
+18,2,Full,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+18,2,No Strict Eval,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+18,2,No Regression Guard,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+18,3,Direct LLM,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+18,3,No Regression Guard,1.5,0.7,measurement_only_fixed_outputs_not_full_loop
+18,3,No Ensemble,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+18,3,No Strict Eval,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+18,3,Full,1.5,0.7,measurement_only_fixed_outputs_not_full_loop
+19,1,Direct LLM,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+19,1,Full,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+19,1,No Ensemble,1.5,0.73125,measurement_only_fixed_outputs_not_full_loop
+19,1,No Regression Guard,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+19,1,No Strict Eval,1.5,0.53125,measurement_only_fixed_outputs_not_full_loop
+19,2,Direct LLM,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+19,2,Full,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+19,2,No Strict Eval,1.5,0.75,measurement_only_fixed_outputs_not_full_loop
+19,2,No Regression Guard,1.5,0.6,measurement_only_fixed_outputs_not_full_loop
+19,2,No Ensemble,1.5,0.75,measurement_only_fixed_outputs_not_full_loop
+19,3,Direct LLM,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+19,3,No Regression Guard,1.5,0.55,measurement_only_fixed_outputs_not_full_loop
+19,3,No Ensemble,1.5,0.79,measurement_only_fixed_outputs_not_full_loop
+19,3,Full,1.5,0.55,measurement_only_fixed_outputs_not_full_loop
+19,3,No Strict Eval,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+20,1,Direct LLM,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+20,1,No Regression Guard,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+20,1,No Strict Eval,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+20,1,No Ensemble,1.5,0.525,measurement_only_fixed_outputs_not_full_loop
+20,1,Full,1.5,0.675,measurement_only_fixed_outputs_not_full_loop
+20,2,Direct LLM,1.5,0.50625,measurement_only_fixed_outputs_not_full_loop
+20,2,Full,1.5,0.50625,measurement_only_fixed_outputs_not_full_loop
+20,2,No Strict Eval,1.5,0.50625,measurement_only_fixed_outputs_not_full_loop
+20,2,No Ensemble,1.5,0.50625,measurement_only_fixed_outputs_not_full_loop
+20,2,No Regression Guard,1.5,0.50625,measurement_only_fixed_outputs_not_full_loop
+20,3,Direct LLM,1.5,0.625,measurement_only_fixed_outputs_not_full_loop
+20,3,No Ensemble,1.5,0.625,measurement_only_fixed_outputs_not_full_loop
+20,3,Full,1.5,0.625,measurement_only_fixed_outputs_not_full_loop
+20,3,No Strict Eval,1.5,0.625,measurement_only_fixed_outputs_not_full_loop
+20,3,No Regression Guard,1.5,0.625,measurement_only_fixed_outputs_not_full_loop

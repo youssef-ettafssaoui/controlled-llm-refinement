@@ -1,0 +1,1 @@
+"Clearly, an amplifier within a current sensor is used to control the rate that a switch can charge an external capacitor...."

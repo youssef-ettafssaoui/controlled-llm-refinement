@@ -1,0 +1,16 @@
+The CAP theorem, proposed by Eric Brewer in 2000 and later proven by Seth Gilbert and Nancy Lynch, states that a distributed system can exhibit at most two out of three desirable properties: Consistency (C), Availability (A), and Partition Tolerance (P). Amazon DynamoDB and Google Spanner approach these trade-offs differently to provide optimal performance for their respective use cases.
+
+### Amazon DynamoDB
+
+DynamoDB primarily focuses on **Availability** and **Partition Tolerance**, often sacrificing **Consistency**. This is achieved through a distributed hash table architecture that ensures high availability by replicating data across multiple AWS regions, allowing it to maintain service even if some nodes fail or partitions occur. While strong consistency is not always guaranteed, DynamoDB offers eventual consistency for many use cases and provides strongly consistent reads and writes within the same partition.
+
+### Google Spanner
+
+Google Spanner takes a different approach by balancing **Availability** and **Partition Tolerance** while offering **Eventual Consistency** as its default mode. Spanner achieves high availability through global distribution, automatic failover, and distributed transactions that can span multiple regions. It uses a logical timestamp to ensure eventual consistency across the system, allowing for very low latency and high availability even in the presence of network partitions.
+
+### Summary
+
+- **Amazon DynamoDB**: Prioritizes Availability and Partition Tolerance with Eventual Consistency.
+- **Google Spanner**: Balances Availability and Partition Tolerance through Eventual Consistency, ensuring robustness across a global network.
+
+Both services navigate the CAP theorem by making strategic compromises to meet their specific operational needs.

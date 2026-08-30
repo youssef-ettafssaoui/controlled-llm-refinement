@@ -1,0 +1,21 @@
+Shor's quantum factoring algorithm is a polynomial-time quantum algorithm that solves the problem of integer factorization, which is believed to be computationally infeasible for classical computers with current technology. The algorithm was proposed by Peter Shor in 1994 and has significant implications for cryptographic systems like RSA.
+
+### Algorithm Overview
+Shor's algorithm works as follows:
+1. **Classical Preprocessing**: Given an integer \( N \) to be factored, the algorithm first uses a classical probabilistic polynomial-time (BPP) algorithm to find good initial guesses for the period \( r \) of the function \( f(x) = a^x \mod N \), where \( a \) is a random number chosen such that it is coprime with \( N \).
+2. **Quantum Computation**: The quantum part involves constructing and measuring a quantum state corresponding to the periodicity register, which encodes information about the period \( r \). This is achieved using a quantum Fourier transform.
+3. **Classical Postprocessing**: Once the period \( r \) is obtained, it can be used to factorize \( N \) if \( r \) is even and greater than 1, by checking whether \( a^{r/2} + 1 \equiv 0 \mod N \). If this condition holds, then \( d = \gcd(a^{r/2} - 1, N) \) or \( N/d \) are non-trivial factors of \( N \).
+
+### Implications for RSA Encryption
+RSA encryption relies on the difficulty of factoring large integers. The security of RSA is based on the assumption that factoring a product of two large primes is computationally infeasible with classical computers. Shor's algorithm breaks this assumption by providing a polynomial-time solution to integer factorization, thus posing a significant threat to RSA and other public-key cryptosystems.
+
+### Implications for Post-Quantum Cryptography
+Post-quantum cryptography aims to develop cryptographic algorithms that are secure against both classical and quantum attacks. The advent of Shor's algorithm has spurred research into alternative cryptographic techniques that can withstand quantum attacks. Some promising areas include:
+
+1. **Lattice-Based Cryptography**: These schemes rely on the hardness of problems related to lattices, such as the Shortest Vector Problem (SVP) and the Closest Vector Problem (CVP). Examples include NTRU and LWE-based cryptosystems.
+2. **Code-Based Cryptography**: Based on error-correcting codes, particularly those that are hard for quantum computers to decode efficiently.
+3. **Hash-Based Signatures**: Utilize hash functions in a way that ensures security even against quantum adversaries.
+4. **Multivariate Polynomial Systems**: Involves solving systems of multivariate polynomial equations over finite fields.
+
+### Conclusion
+Shor's algorithm fundamentally changes the landscape of cryptography by potentially rendering many current public-key cryptosystems, including RSA, insecure. This has driven the development of post-quantum cryptographic techniques that are designed to be resistant to both classical and quantum attacks. The security of these new systems is based on problems believed to be hard for quantum computers but may still require further research and validation before widespread adoption.

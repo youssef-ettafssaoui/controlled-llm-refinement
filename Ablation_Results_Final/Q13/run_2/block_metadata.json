@@ -1,0 +1,38 @@
+{
+  "question_index": 13,
+  "run_id": 2,
+  "domain": "Climate / Environment",
+  "split": "confirmatory",
+  "question": "Compare carbon taxes and cap-and-trade, evaluating empirical emissions effects, distributional consequences and political-economy obstacles.",
+  "block_seed": 13044,
+  "comparison_seed_requested": 23345,
+  "config_execution_order": [
+    "Full",
+    "No Ensemble",
+    "No Regression Guard",
+    "No Strict Eval"
+  ],
+  "comparison_seed_effective": 23345,
+  "measurement_round": 1,
+  "measurement_round_audit": [
+    {
+      "round": 1,
+      "seed": 23345,
+      "successful_labels": [
+        "Direct LLM",
+        "Full",
+        "No Ensemble",
+        "No Regression Guard",
+        "No Strict Eval"
+      ],
+      "failures": {}
+    }
+  ],
+  "physical_suite_usage": {
+    "total": 126335,
+    "prompt": 94771,
+    "completion": 31564,
+    "calls": 58,
+    "successful_calls": 58
+  }
+}

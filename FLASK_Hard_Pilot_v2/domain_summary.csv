@@ -1,0 +1,11 @@
+domain,config,final_score_mean,final_score_std,n_questions
+"['Math', 'Technology']",Cross Dynamic,0.7,,1
+"['Math', 'Technology']",Cross Hard-Cap,0.7,,1
+"['Math', 'Technology']",Direct LLM,0.45,,1
+"['Math', 'Technology']",Same Dynamic,0.675,,1
+"['Math', 'Technology']",Same Hard-Cap,0.675,,1
+"['Technology', 'Coding']",Cross Dynamic,0.55,,1
+"['Technology', 'Coding']",Cross Hard-Cap,0.55,,1
+"['Technology', 'Coding']",Direct LLM,0.55,,1
+"['Technology', 'Coding']",Same Dynamic,0.8,,1
+"['Technology', 'Coding']",Same Hard-Cap,0.8,,1

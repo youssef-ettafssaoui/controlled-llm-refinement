@@ -1,0 +1,171 @@
+{
+  "framework": "Strict Cross-Model Evaluation Framework",
+  "created_utc": "2026-08-18T16:11:51Z",
+  "python_version": "3.12.2 | packaged by conda-forge | (main, Feb 16 2024, 20:54:21) [Clang 16.0.6 ]",
+  "platform": "macOS-14.7.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "processor": "arm",
+  "package_versions": {
+    "ollama": "0.6.2",
+    "numpy": "2.5.2",
+    "pandas": "3.0.5",
+    "matplotlib": "3.11.1",
+    "seaborn": "0.13.2",
+    "scipy": "1.18.0"
+  },
+  "responder_model": "qwen2.5:7b",
+  "evaluator_model": "mistral-nemo:12b",
+  "cross_evaluator_model": "mistral-nemo:12b",
+  "same_evaluator_model": "qwen2.5:7b",
+  "blind_eval_model": "gemma3:12b",
+  "responder_model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "evaluator_model_digest": "e7e06d107c6c86ed0cf45445f1790720b5092149c4c95f4d965844e9afbfdc89",
+  "cross_evaluator_model_digest": "e7e06d107c6c86ed0cf45445f1790720b5092149c4c95f4d965844e9afbfdc89",
+  "same_evaluator_model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "blind_eval_model_digest": "f4031aab637d1ffa37b42570452ae0e4fad0314754d17ded67322e4b95836f8a",
+  "installed_models": [
+    {
+      "name": "gemma3:12b",
+      "digest": "f4031aab637d1ffa37b42570452ae0e4fad0314754d17ded67322e4b95836f8a",
+      "size": 8149190253,
+      "modified_at": "2026-08-18 06:06:40.422312+01:00"
+    },
+    {
+      "name": "mistral-nemo:12b",
+      "digest": "e7e06d107c6c86ed0cf45445f1790720b5092149c4c95f4d965844e9afbfdc89",
+      "size": 7071713227,
+      "modified_at": "2026-08-18 06:06:39.504543+01:00"
+    },
+    {
+      "name": "qwen2.5:7b",
+      "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+      "size": 4683087332,
+      "modified_at": "2026-08-18 06:06:38.452479+01:00"
+    },
+    {
+      "name": "llama3.1:8b",
+      "digest": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
+      "size": 4920753328,
+      "modified_at": "2026-08-17 11:22:38.222306+01:00"
+    },
+    {
+      "name": "mistral:7b",
+      "digest": "6577803aa9a036369e481d648a2baebb381ebc6e897f2bb9a766a2aa7bfbc1cf",
+      "size": 4372824384,
+      "modified_at": "2026-08-17 11:22:37.389171+01:00"
+    },
+    {
+      "name": "llama3.2:3b",
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "size": 2019393189,
+      "modified_at": "2026-08-12 02:32:36.532317+01:00"
+    },
+    {
+      "name": "phi3:mini",
+      "digest": "4f222292793889a9a40a020799cfd28d53f3e01af25d48e06c5e708610fc47e9",
+      "size": 2176178913,
+      "modified_at": "2026-07-26 23:40:45.791090+01:00"
+    },
+    {
+      "name": "mistral:latest",
+      "digest": "6577803aa9a036369e481d648a2baebb381ebc6e897f2bb9a766a2aa7bfbc1cf",
+      "size": 4372824384,
+      "modified_at": "2026-03-28 14:30:37.903784+01:00"
+    }
+  ],
+  "ollama_seed": 42,
+  "ollama_num_ctx": 8192,
+  "max_iterations": 8,
+  "gamma": 0.02,
+  "epsilon": 0.01,
+  "k_window": 3,
+  "r_max": 3,
+  "min_iterations": 3,
+  "ensemble_temperatures": [
+    0.1,
+    0.3,
+    0.5
+  ],
+  "ensemble_min_successful": 3,
+  "critical_criteria": [
+    "Factuality",
+    "Evidentiary Support"
+  ],
+  "critical_criteria_tolerance": 0.05,
+  "penalty_schedule": {
+    "has_meta_commentary": {
+      "Linguistic Robustness": 0.5,
+      "Coherence": 0.25
+    },
+    "citation_mismatch_detected": {
+      "Factuality": 0.5,
+      "Evidentiary Support": 0.5
+    },
+    "unsupported_claims_detected": {
+      "Factuality": 0.5,
+      "Evidentiary Support": 0.5
+    },
+    "redundancy_detected": {
+      "Linguistic Robustness": 0.25
+    }
+  },
+  "code_sha256": "d15331ec8ab65122f07165dab5a4597806a91acd5fea89f43a3d8f84ef593327",
+  "questions_sha256": "c6ed9841c76c09e1c15090aa3a6abc68cf080eccce89d240a3d4f7f809c35a0f",
+  "n_questions": 2,
+  "git_commit": "fatal: not a git repository (or any of the parent directories): .git",
+  "git_status": "fatal: not a git repository (or any of the parent directories): .git",
+  "gpu_inventory": null,
+  "metric_definitions": {
+    "refinement_attempts": "number of proposed revisions evaluated after A0",
+    "evaluated_versions": "A0 plus every evaluated proposal",
+    "accepted_states": "A0 plus accepted revisions retained in history",
+    "accepted_revisions": "accepted states minus A0",
+    "best_iteration": "proposal index at which the internally best retained state appeared",
+    "operational_tokens": "shared A0 generation plus generator and loop-evaluator tokens; excludes research-only blind measurement"
+  },
+  "extra": {
+    "suite": "factorial_cross_same_by_dynamic_hard_cap",
+    "cross_evaluator_model": "mistral-nemo:12b",
+    "same_evaluator_model": "qwen2.5:7b",
+    "factorial_use_ensemble": false,
+    "require_prefix_match": true,
+    "factorial_configurations": [
+      {
+        "name": "Cross Dynamic",
+        "evaluator_model": "mistral-nemo:12b",
+        "evaluator_mode": "cross_model",
+        "stopping_policy": "dynamic",
+        "use_regression_guard": true,
+        "use_ensemble": false,
+        "strict_mode": true
+      },
+      {
+        "name": "Same Dynamic",
+        "evaluator_model": "qwen2.5:7b",
+        "evaluator_mode": "same_model",
+        "stopping_policy": "dynamic",
+        "use_regression_guard": true,
+        "use_ensemble": false,
+        "strict_mode": true
+      },
+      {
+        "name": "Cross Hard-Cap",
+        "evaluator_model": "mistral-nemo:12b",
+        "evaluator_mode": "cross_model",
+        "stopping_policy": "hard_cap_only",
+        "use_regression_guard": true,
+        "use_ensemble": false,
+        "strict_mode": true
+      },
+      {
+        "name": "Same Hard-Cap",
+        "evaluator_model": "qwen2.5:7b",
+        "evaluator_mode": "same_model",
+        "stopping_policy": "hard_cap_only",
+        "use_regression_guard": true,
+        "use_ensemble": false,
+        "strict_mode": true
+      }
+    ]
+  }
+}

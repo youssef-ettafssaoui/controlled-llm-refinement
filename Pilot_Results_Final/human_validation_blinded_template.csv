@@ -1,0 +1,11 @@
+answer_id,rater_slot,question,answer_text,human_factuality_1_to_5,human_coherence_1_to_5,human_evidentiary_support_1_to_5,human_depth_of_analysis_1_to_5,human_linguistic_robustness_1_to_5,human_overall_comment
+739af5cdc926f75f,1,Explain how generative adversarial networks work and describe the main strategies used to mitigate mode collapse during training.,FILL_FROM_final_outputs.jsonl_BY_answer_id_mapping,,,,,,
+739af5cdc926f75f,2,Explain how generative adversarial networks work and describe the main strategies used to mitigate mode collapse during training.,FILL_FROM_final_outputs.jsonl_BY_answer_id_mapping,,,,,,
+b4f0f9e78f11c7d8,1,Explain how generative adversarial networks work and describe the main strategies used to mitigate mode collapse during training.,FILL_FROM_final_outputs.jsonl_BY_answer_id_mapping,,,,,,
+b4f0f9e78f11c7d8,2,Explain how generative adversarial networks work and describe the main strategies used to mitigate mode collapse during training.,FILL_FROM_final_outputs.jsonl_BY_answer_id_mapping,,,,,,
+3fa42b13d27701db,1,Explain how generative adversarial networks work and describe the main strategies used to mitigate mode collapse during training.,FILL_FROM_final_outputs.jsonl_BY_answer_id_mapping,,,,,,
+3fa42b13d27701db,2,Explain how generative adversarial networks work and describe the main strategies used to mitigate mode collapse during training.,FILL_FROM_final_outputs.jsonl_BY_answer_id_mapping,,,,,,
+b73dbfb6bb317792,1,Explain how generative adversarial networks work and describe the main strategies used to mitigate mode collapse during training.,FILL_FROM_final_outputs.jsonl_BY_answer_id_mapping,,,,,,
+b73dbfb6bb317792,2,Explain how generative adversarial networks work and describe the main strategies used to mitigate mode collapse during training.,FILL_FROM_final_outputs.jsonl_BY_answer_id_mapping,,,,,,
+d188e33f998c19c3,1,Explain how generative adversarial networks work and describe the main strategies used to mitigate mode collapse during training.,FILL_FROM_final_outputs.jsonl_BY_answer_id_mapping,,,,,,
+d188e33f998c19c3,2,Explain how generative adversarial networks work and describe the main strategies used to mitigate mode collapse during training.,FILL_FROM_final_outputs.jsonl_BY_answer_id_mapping,,,,,,

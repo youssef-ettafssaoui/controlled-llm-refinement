@@ -1,0 +1,6 @@
+config,best_or_tied_count,n_questions,fraction
+Cross Hard-Cap,26,50,0.52
+Same Dynamic,10,50,0.2
+Same Hard-Cap,10,50,0.2
+Cross Dynamic,8,50,0.16
+Direct LLM,5,50,0.1

@@ -1,0 +1,61 @@
+Here is an example of a GitHub Actions workflow that demonstrates Continuous Integration (CI) and Continuous Deployment (CD) features:
+
+```yaml
+name: CI/CD Example
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  schedule:
+    - cron: '0 0 * * *' # Runs every day at midnight
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v2
+
+    - name: Set up Node.js
+      uses: actions/setup-node@v2
+      with:
+        node-version: '14'
+
+    - name: Install dependencies
+      run: npm install
+
+    - name: Lint code
+      run: npm run lint
+
+    - name: Test code
+      run: npm run test
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
+
+    steps:
+    - name: Deploy to production
+      run: |
+        echo "Deploying to production..."
+        # Add deployment commands here
+```
+
+### Explanation:
+- **Trigger Events:**
+  - `push`: Triggers the workflow when changes are pushed to the `main` branch.
+  - `pull_request`: Triggers the workflow when a pull request is opened, closed, or updated on the `main` branch.
+  - `schedule`: Triggers the workflow every day at midnight.
+
+- **Jobs:**
+  - `build`: This job runs the CI process, including checking out the code, setting up Node.js, installing dependencies, linting, and testing the code.
+  - `deploy`: This job runs the CD process, which deploys the code to production if the `main` branch is updated.
+
+- **Dependencies:**
+  - The `deploy` job depends on the `build` job to ensure that the code is built and tested before deployment.
+
+This workflow demonstrates how GitHub Actions can automate both the CI and CD processes, ensuring that code is continuously integrated and deployed in a controlled and automated manner.

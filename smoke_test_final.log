@@ -1,0 +1,104 @@
+Matplotlib is building the font cache; this may take a moment.
+Smoke-test workspace: /var/folders/hc/85qswm710ljc7pr1_v3v9c980000gn/T/nash_final_smoke_w52clyux
+==============================================================================
+STEP 1 — modern Ollama object responses and model metadata
+==============================================================================
+[OK  ] object-shaped ollama.list() is supported
+[OK  ] model digest comes from the list record
+[OK  ] object-shaped chat response is supported without response.get()
+[OK  ] call attempts and successful calls are both journalled
+[OK  ] num_ctx is explicit in the call journal
+
+==============================================================================
+STEP 2 — complete paired ablation block
+==============================================================================
+[OK  ] summary contains Direct LLM plus four ablations
+[OK  ] public configuration names are final
+[OK  ] all four ablations reuse the exact same A0
+[OK  ] all five rows share one blind initial score
+[OK  ] all five reported measurements use one effective seed
+[OK  ] Direct LLM has zero refinement attempts
+[OK  ] Direct LLM has exactly one evaluated version
+[OK  ] operational cost excludes blind-measurement tokens
+[OK  ] deprecated use_pareto is absent from the public CSV
+[OK  ] question and domain metadata are preserved
+[OK  ] No Strict Eval: at least one candidate was evaluated
+[OK  ] No Strict Eval: explicit decision_reason is journalled
+[OK  ] No Strict Eval: raw scores and penalties are journalled
+[OK  ] No Strict Eval: ensemble provenance is journalled
+[OK  ] No Ensemble: at least one candidate was evaluated
+[OK  ] No Ensemble: explicit decision_reason is journalled
+[OK  ] No Ensemble: raw scores and penalties are journalled
+[OK  ] No Ensemble: ensemble provenance is journalled
+[OK  ] No Regression Guard: at least one candidate was evaluated
+[OK  ] No Regression Guard: explicit decision_reason is journalled
+[OK  ] No Regression Guard: raw scores and penalties are journalled
+[OK  ] No Regression Guard: ensemble provenance is journalled
+[OK  ] Full: at least one candidate was evaluated
+[OK  ] Full: explicit decision_reason is journalled
+[OK  ] Full: raw scores and penalties are journalled
+[OK  ] Full: ensemble provenance is journalled
+[OK  ] final_outputs.jsonl exists
+[OK  ] final_outputs.jsonl has exactly 5 records
+[OK  ] iteration_logs.jsonl exists
+[OK  ] iteration_logs.jsonl has exactly 4 records
+[OK  ] candidate_logs.jsonl exists
+[OK  ] candidate_logs.jsonl has exactly 4 records
+[OK  ] call_journal.jsonl exists
+[OK  ] one successful blind call was made for each of five answers
+[OK  ] all five blind calls used exactly one common seed
+
+==============================================================================
+STEP 3 — acceptance and stopping semantics
+==============================================================================
+[OK  ] critical regression is rejected despite scalar improvement
+[OK  ] critical regression details name Factuality
+[OK  ] No Regression Guard uses the scalar gain rule
+[OK  ] SC2 reports rejection_streak specifically
+[OK  ] SC2 reports low_moving_average specifically
+[OK  ] SC1 returns None only at complete 5/5 saturation
+
+==============================================================================
+STEP 4 — strict ensemble and synchronized blind retries
+==============================================================================
+[OK  ] confirmatory ensemble refuses a 1/3 partial result
+[OK  ] a partial first round causes a complete second round
+[OK  ] reported outputs all use the second round's common seed
+[OK  ] every answer was measured in both rounds
+[OK  ] round seeds are synchronized across all answers
+[OK  ] persistent internal-evaluator failure raises instead of imputing 3/5
+
+==============================================================================
+STEP 5 — explicit roles under a model-name collision
+==============================================================================
+[OK  ] generator calls remain in the generator bucket
+[OK  ] evaluator calls remain in the loop-evaluator bucket
+
+==============================================================================
+STEP 6 — atomic persistence
+==============================================================================
+[OK  ] atomic write surfaces a replacement failure
+[OK  ] a failed atomic replacement preserves the previous file
+[OK  ] a failed rerun leaves the prior successful JSONL untouched
+
+==============================================================================
+STEP 7 — question-level statistics, sensitivity and manifest
+==============================================================================
+[OK  ] descriptive summary declares question-level statistical units
+[OK  ] three primary pre-specified comparisons are present
+[OK  ] primary tests use four question-level pairs, not eight run rows
+[OK  ] Holm p-values are populated only for primary tests
+[OK  ] effect sizes and bootstrap intervals are emitted
+[OK  ] penalty sensitivity is explicitly measurement-only
+[OK  ] domain summary preserves both synthetic domains
+[OK  ] best-count and efficiency tables contain all five conditions
+[OK  ] global quality and cost plots are generated
+[OK  ] blinded human-validation template is generated
+[OK  ] manifest records source and question hashes
+[OK  ] manifest records model digest from ollama.list()
+[OK  ] manifest records package and hardware fields
+
+==============================================================================
+RESULT: 0 failure(s)
+==============================================================================
+All checks passed.
